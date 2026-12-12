@@ -1,0 +1,15 @@
+{
+  "name": "raptors-stats",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Unofficial Toronto Raptors fan stats site: per-game player stat lines, roster, schedule, standings and highlights. Static site in /docs, data refreshed by a scheduled scraper.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "scrape": "node scripts/scrape.mjs",
+    "scrape:full": "node scripts/scrape.mjs --mode full",
+    "test": "node --test tests/",
+    "dev": "node scripts/dev-server.mjs"
+  },
+  "license": "MIT"
+}
