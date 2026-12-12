@@ -8,7 +8,7 @@ import { live } from './live.js';
 import { $, h, clear, wait, dates } from './util.js';
 import { vsLabelLong } from './model.js';
 import { emptyState } from './ui.js';
-import { mountShell, setStatus, setUpdated, chant } from './shell.js';
+import { mountShell, setStatus, setUpdated } from './shell.js';
 import { buildPages, startPages } from './pages.js';
 import { createHero } from './sections/hero.js';
 import { createGame } from './sections/game.js';
@@ -67,11 +67,11 @@ async function start() {
   const main = $('#main');
   clear(main).append(
     ...buildPages({
-      home: [hero.el, game.el, chant(['We the North', 'Let’s go Raptors', 'We the North', 'Defence'])],
+      home: [hero.el, game.el],
       roster: [byId.roster.el],
       stats: [byId.leaders.el, byId.season.el],
       schedule: [byId.schedule.el],
-      standings: [byId.standings.el, chant(['Rep the 6ix', 'We the North', 'True North', 'Let’s go Raptors'], { flip: true })],
+      standings: [byId.standings.el],
       clips: [byId.highlights.el, byId.news.el],
     }),
   );
