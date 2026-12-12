@@ -241,8 +241,9 @@ function formerPlayer(previous, box) {
  * @param {object[]} input.playoffs  playoff games, oldest first
  * @param {object[]} input.roster    identity entries of the current roster (sources.rosterPlayers)
  * @param {object[]} [input.previous]  players of the stored players.json (keeps the bio of players who left)
+ * @param {object} [input.jerseys]  player id → number, for numbers ESPN gets wrong (scripts/jerseys.json)
  */
-export function buildPlayers({ regular, playoffs, roster, previous = [] }) {
+export function buildPlayers({ regular, playoffs, roster, previous = [], jerseys = {} }) {
   const season = collect(regular);
   const post = collect(playoffs);
   const statsOf = (source, id) => seasonStats(source.logs.get(id) || [], source.team, source.zones.get(id));
@@ -257,7 +258,7 @@ export function buildPlayers({ regular, playoffs, roster, previous = [] }) {
   // ESPN's roster feed is slow to pick up a number change; the box score of the latest game a
   // player dressed for already shows the number he wears now.
   const latestJersey = (id) => (post.boxes.get(id) || season.boxes.get(id))?.jersey;
-  const players = [...roster, ...former].map((p) => ({ ...p, jersey: latestJersey(p.id) || p.jersey, stats: statsOf(season, p.id), playoffs: statsOf(post, p.id) }));
+  const players = [...roster, ...former].map((p) => ({ ...p, jersey: jerseys[p.id] || latestJersey(p.id) || p.jersey, stats: statsOf(season, p.id), playoffs: statsOf(post, p.id) }));
   const points = (p) => (p.stats ? p.stats.totals.pts / p.stats.gp : -1);
   return withTeamRanks(withTeamRanks(players, 'stats'), 'playoffs').sort((a, b) => points(b) - points(a) || a.name.localeCompare(b.name));
 }

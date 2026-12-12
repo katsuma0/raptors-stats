@@ -14,6 +14,7 @@
 // A run goes: schedule → games → roster and standings → highlights → write. Files are only
 // rewritten when their content changed, and a failed request never replaces good data.
 
+import { readFileSync } from 'node:fs';
 import { appendFile, mkdir, readdir, rename } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -373,7 +374,8 @@ async function publish(run) {
 
   const games = currentGames(run);
   const { regular, playoffs } = seasonGames(run.details.values());
-  const players = buildPlayers({ regular, playoffs, roster: run.roster, previous: run.stored.players?.players });
+  const jerseys = JSON.parse(readFileSync(new URL('./jerseys.json', import.meta.url), 'utf8')).numbers;
+  const players = buildPlayers({ regular, playoffs, roster: run.roster, previous: run.stored.players?.players, jerseys });
   const team = run.teams[TEAM_ID];
 
   await store.writeJson('schedule.json', { ...stamp, games });

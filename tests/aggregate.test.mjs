@@ -92,3 +92,9 @@ test('a player shows the number from his latest box score, not a stale roster en
   const rebuilt = buildPlayers({ regular, playoffs, roster: stale, previous: stored.players.players });
   assert.equal(rebuilt.find((p) => p.id === last.id).jersey, last.jersey);
 });
+
+test('numbers fixed by hand win over every feed', () => {
+  const id = roster[0].id;
+  const rebuilt = buildPlayers({ regular, playoffs, roster, previous: stored.players.players, jerseys: { [id]: '00' } });
+  assert.equal(rebuilt.find((p) => p.id === id).jersey, '00');
+});

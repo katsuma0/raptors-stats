@@ -1,0 +1,8 @@
+{
+  "about": "Jersey numbers that ESPN gets wrong, by ESPN player id. These win over every feed. Remove an entry once ESPN shows the right number.",
+  "numbers": {
+    "4411057": "11",
+    "4432586": "12",
+    "2993874": "13"
+  }
+}

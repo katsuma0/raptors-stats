@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T17:33:24Z",
+ "generatedAt": "2026-12-12T17:39:06Z",
  "players": [
   {
    "bio": {
@@ -11354,7 +11354,7 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2993874.png",
    "id": "2993874",
    "injury": null,
-   "jersey": "12",
+   "jersey": "13",
    "last": "Anderson",
    "links": {
     "espn": "https://www.espn.com/nba/player/_/id/2993874/kyle-anderson"
@@ -12561,7 +12561,7 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4411057.png",
    "id": "4411057",
    "injury": null,
-   "jersey": "9",
+   "jersey": "11",
    "last": "McCullar Jr.",
    "links": {
     "espn": "https://www.espn.com/nba/player/_/id/4411057/kevin-mccullar-jr"
