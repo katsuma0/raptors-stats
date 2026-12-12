@@ -17,6 +17,8 @@ export function setStatus(db, liveState = null) {
   const detail = liveState?.detail;
   const live = liveState?.phase === 'live' && detail;
   el.classList.toggle('is-live', !!live);
+  // on a phone the wordmark steps aside while the pill is carrying a score
+  el.closest('.nav')?.classList.toggle('has-score', !!detail && (liveState.phase === 'live' || liveState.phase === 'final'));
   if (live) {
     const { tor, opp } = detail.teams;
     const p = detail.status.period;
@@ -41,7 +43,7 @@ export function setStatus(db, liveState = null) {
     return;
   }
   const when = next.timeTBD ? `${dates.weekday(next.date)} ${dates.monthDay(next.date)}` : `${dates.relativeDay(next.date).replace(/,.*/, '')} ${dates.time(next.date)}`;
-  el.append(h('i.pip'), h('span.long', 'No game live /'), h('span', 'Next tip ', h('b', when)), h('span.long', `${next.home ? 'vs' : '@'} ${next.opp.abbr}`));
+  el.append(h('i.pip'), h('span.long', 'No game live /'), h('span', h('span.nav__lbl', 'Next tip '), h('b', when)), h('span.long', `${next.home ? 'vs' : '@'} ${next.opp.abbr}`));
 }
 
 export function setUpdated(db) {

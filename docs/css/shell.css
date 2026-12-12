@@ -314,6 +314,9 @@
     font-size: 13px;
   }
   .nav__status {
+    flex: 0 1 auto;
+    min-width: 0;
+    overflow: hidden;
     padding: 9px 10px;
     font-size: 9.5px;
     gap: 7px;
@@ -325,6 +328,27 @@
   /* the top bar steps aside while reading down a phone screen; the tab bar stays */
   .is-scrolling-down .nav {
     transform: translateY(-101%);
+  }
+}
+@media (max-width: 559px) {
+  /* a phone has room for the wordmark or a score line, not both */
+  .nav__lbl {
+    display: none;
+  }
+  .nav.has-score .brand__text {
+    display: none;
+  }
+  .nav.has-score .nav__status .long {
+    display: inline;
+  }
+}
+@media (max-width: 359px) {
+  .brand__text {
+    font-size: 11.5px;
+    letter-spacing: 0.04em;
+  }
+  .nav__status {
+    letter-spacing: 0.05em;
   }
 }
 

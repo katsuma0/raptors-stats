@@ -356,6 +356,9 @@
   .roster__grid--five > .pc:nth-child(5):last-child {
     grid-column: 1 / -1;
   }
+  .roster__grid--five > .pc:nth-child(5):last-child .pc__img {
+    width: min(62%, 236px);
+  }
   .pc__photo,
   .pc--sm .pc__photo {
     height: 158px;

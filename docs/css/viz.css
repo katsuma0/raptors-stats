@@ -470,6 +470,8 @@ button.viz-meter:focus-visible {
   letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--viz-ink-3);
+  /* the qualifier may take a second line; the name above it never does */
+  white-space: normal;
 }
 .viz-meter__track {
   position: relative;

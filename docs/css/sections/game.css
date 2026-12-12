@@ -249,6 +249,12 @@
 .game__facts {
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
 }
+@container game (min-width: 600px) and (max-width: 959px) {
+  /* six tiles read better as two even rows than as five and a straggler */
+  .game__facts[data-n='6'] {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
 @container game (max-width: 599px) {
   .game__facts {
     grid-template-columns: repeat(2, minmax(0, 1fr));

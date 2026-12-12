@@ -593,6 +593,10 @@
 
 /* ───────────── tablet ───────────── */
 @media (max-width: 1179px) {
+  /* the venue stamp in the corner already says Toronto, and the two would meet */
+  .hero__eyebrow .is-opt {
+    display: none;
+  }
   .board {
     grid-template-columns: 1fr 1.5fr;
   }

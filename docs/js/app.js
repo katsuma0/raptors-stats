@@ -5,7 +5,8 @@ import { loadData, db, bus, startAutoRefresh } from './data.js';
 import { motion } from './motion.js';
 import { startRouter, register, parse } from './router.js';
 import { live } from './live.js';
-import { $, h, clear, wait } from './util.js';
+import { $, h, clear, wait, dates } from './util.js';
+import { vsLabelLong } from './model.js';
 import { emptyState } from './ui.js';
 import { mountShell, setStatus, setUpdated, watchSections, chant } from './shell.js';
 import { createHero } from './sections/hero.js';
@@ -20,6 +21,7 @@ import { createPlayerOverlay } from './overlays/player.js';
 import { createGameOverlay } from './overlays/game.js';
 
 const BASE_TITLE = document.title;
+const SHORT_TITLE = BASE_TITLE.split(' — ')[0];
 
 function fail(err) {
   console.error('[app] could not start', err);
@@ -103,8 +105,26 @@ async function start() {
       }
     }
     setStatus(db(), state);
-    const d = state.detail;
-    document.title = state.phase === 'live' && d ? `● ${d.teams.tor.team.abbr} ${d.teams.tor.score}–${d.teams.opp.score} ${d.teams.opp.team.abbr} · ${BASE_TITLE}` : BASE_TITLE;
+    retitle();
+  });
+
+  // The tab title follows what is on screen: an open player or game page first, then a live score.
+  let route = parse();
+  function retitle() {
+    const data = db();
+    const d = liveState.detail;
+    const score = liveState.phase === 'live' && d ? `● ${d.teams.tor.team.abbr} ${d.teams.tor.score}–${d.teams.opp.score} ${d.teams.opp.team.abbr}` : '';
+    let page = '';
+    if (route?.kind === 'player') page = data?.playersById.get(route.id)?.name || '';
+    if (route?.kind === 'game') {
+      const g = data?.gamesById.get(route.id);
+      if (g) page = `Raptors ${vsLabelLong(g)}, ${dates.monthDay(g.date)}`;
+    }
+    document.title = [score, page, score || page ? SHORT_TITLE : BASE_TITLE].filter(Boolean).join(' · ');
+  }
+  bus.on('route', (e) => {
+    route = e.route;
+    retitle();
   });
 
   // Lift the boot screen once the display font is ready (never wait long for it).

@@ -127,6 +127,7 @@ function facts(detail) {
       { label: 'Best run', value: f.bestRun.tor, decimals: 0, suffix: '–0', sub: `${d.teams.opp.team.abbr} best ${f.bestRun.opp}–0` },
     ];
     if (d.attendance) items.push({ label: 'Attendance', value: d.attendance, decimals: 0, group: true, sub: d.venue?.name || null, tone: 'dim' });
+    el.dataset.n = String(items.length);
     for (const item of items) {
       const tile = statTile(item);
       tile.dataset.reveal = 'up';
