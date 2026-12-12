@@ -42,11 +42,11 @@ concurrency:
 jobs:
   test:
     name: Tests
-    # Pull requests and work-in-progress branches; the default branch is tested inside "Scrape"
-    # below, so that a failing test also stops the site from being published.
+    # Pull requests and every branch but the default one; the default branch is tested inside
+    # "Scrape" below, so that a failing test also stops the site from being published.
     if: >-
       github.event_name == 'pull_request' ||
-      (github.event_name == 'push' && github.ref_name != github.event.repository.default_branch)
+      (github.event_name != 'schedule' && github.ref_name != github.event.repository.default_branch)
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -59,13 +59,19 @@ jobs:
           package-manager-cache: false
       - run: node --test tests/*.test.mjs
       - run: node scripts/validate-data.mjs
+      - name: Say why nothing was updated
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: echo "::notice title=Nothing was updated::Stats are only updated from the default branch ($DEFAULT_BRANCH). This run checked the code on $GITHUB_REF_NAME and changed nothing."
 
   update:
     name: Scrape
-    # Scheduled and manual runs always go; pushes only publish from the default branch.
+    # Only ever from the default branch (scheduled runs always are): two branches collecting
+    # stats on their own would drift apart.
     if: >-
-      github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' ||
-      (github.event_name == 'push' && github.ref_name == github.event.repository.default_branch)
+      github.event_name == 'schedule' ||
+      (github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch)
     runs-on: ubuntu-latest
     timeout-minutes: 15
     outputs:
@@ -97,11 +103,13 @@ jobs:
           build_type="${build_type:-disabled}"
           url=$(jq -r '.html_url // ""' <<<"$pages" 2>/dev/null) || url=""
           folder=$(jq -r '.source.path // ""' <<<"$pages" 2>/dev/null) || folder=""
-          echo "Pages: $build_type · address: ${url:-unknown} · folder: ${folder:-n/a}"
+          branch=$(jq -r '.source.branch // ""' <<<"$pages" 2>/dev/null) || branch=""
+          echo "Pages: $build_type · address: ${url:-unknown} · branch: ${branch:-n/a} · folder: ${folder:-n/a}"
           {
             echo "build_type=$build_type"
             echo "url=$url"
             echo "folder=$folder"
+            echo "branch=$branch"
           } >> "$GITHUB_OUTPUT"
 
       - name: Scrape
@@ -140,6 +148,95 @@ jobs:
           done
           echo "::error::Could not push the refreshed data after 3 attempts."
           exit 1
+
+      # Normally there is one branch and this step has nothing to do. Two others may have to keep
+      # up with the default branch, though:
+      #  - the branch GitHub Pages publishes, when Pages is set to "Deploy from a branch" and that
+      #    is not the default branch: without this the site would stop showing new games;
+      #  - main, while another branch is still the default, so that making main the default is safe.
+      # Both are only ever moved forward, never overwritten. This job is not allowed to push changes
+      # to workflow files; when that (or anything else) stops a plain move forward, the published
+      # branch gets one more commit instead, holding a copy of everything outside .github.
+      - name: Bring the other branches along
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SITE_BRANCH: ${{ steps.site.outputs.build_type == 'legacy' && steps.site.outputs.branch || '' }}
+        run: |
+          default_branch=$(gh api "repos/$GITHUB_REPOSITORY" --jq '.default_branch' 2>/dev/null) || default_branch=""
+          if [ "$GITHUB_REF_NAME" != "$default_branch" ]; then
+            echo "This run is not on the default branch (${default_branch:-unknown}); nothing to bring along."
+            exit 0
+          fi
+          settings_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/settings"
+          head=$(git rev-parse HEAD)
+
+          # Is commit $1 (the tip of branch $2) part of this branch's history? The checkout holds
+          # only the latest commit, so the history in between is fetched when it is needed.
+          is_behind() {
+            local theirs=$1 branch=$2
+            if git cat-file -e "$theirs^{commit}" 2>/dev/null && git merge-base --is-ancestor "$theirs" "$head" 2>/dev/null; then
+              return 0
+            fi
+            if [ "$(git rev-parse --is-shallow-repository)" = "true" ]; then
+              git fetch --quiet --no-tags --unshallow origin "refs/heads/$GITHUB_REF_NAME" "refs/heads/$branch" || return 1
+            else
+              git fetch --quiet --no-tags origin "refs/heads/$branch" || return 1
+            fi
+            git merge-base --is-ancestor "$theirs" "$head"
+          }
+
+          # One more commit on branch $1 (whose tip is $2): everything from this branch, except
+          # .github, which stays the way it is over there.
+          publish_copy() {
+            local branch=$1 theirs=$2 ours kept tree commit
+            git cat-file -e "$theirs^{commit}" 2>/dev/null || return 1
+            ours=$(git ls-tree "$head" | awk -F'\t' '$2 != ".github"') || return 1
+            kept=$(git ls-tree "$theirs" -- .github) || return 1
+            tree=$(printf '%s\n' "$ours" ${kept:+"$kept"} | git mktree) || return 1
+            if [ "$tree" = "$(git rev-parse "$theirs^{tree}")" ]; then
+              echo "$branch already has everything."
+              return 0
+            fi
+            commit=$(git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit-tree "$tree" -p "$theirs" -m "publish: $GITHUB_REF_NAME at ${head:0:7}") || return 1
+            git push --quiet origin "$commit:refs/heads/$branch" || return 1
+            echo "$branch received a copy of $GITHUB_REF_NAME at ${head:0:7}."
+          }
+
+          status=0
+          seen=""
+          for branch in "$SITE_BRANCH" main; do
+            if [ -z "$branch" ] || [ "$branch" = "$GITHUB_REF_NAME" ] || [ "$branch" = "$seen" ]; then continue; fi
+            seen=$branch
+            if ! theirs=$(git ls-remote origin "refs/heads/$branch" | cut -f1); then
+              echo "::warning title=Could not look at $branch::The branch '$branch' could not be read just now; the next run tries again."
+              continue
+            fi
+            if [ -z "$theirs" ]; then
+              if [ "$branch" = "$SITE_BRANCH" ]; then
+                echo "::warning title=The published branch is missing::GitHub Pages is set to publish the branch '$branch', which does not exist. Choose '$GITHUB_REF_NAME' at $settings_url/pages"
+              fi
+              continue
+            fi
+            if [ "$theirs" = "$head" ]; then
+              echo "$branch is up to date."
+              continue
+            fi
+            if is_behind "$theirs" "$branch" && git push --quiet origin "$head:refs/heads/$branch"; then
+              echo "$branch moved forward to ${head:0:7}."
+              continue
+            fi
+            if [ "$branch" = "$SITE_BRANCH" ]; then
+              echo "$branch cannot simply be moved forward; giving it a copy of this branch instead."
+              if ! publish_copy "$branch" "$theirs"; then
+                echo "::error title=The site could not be updated::GitHub Pages publishes the branch '$branch', and this run could not bring it up to date with '$GITHUB_REF_NAME'. Choose '$GITHUB_REF_NAME' as the branch (or Source 'GitHub Actions') at $settings_url/pages"
+                status=1
+              fi
+            else
+              echo "::warning title=$branch is not keeping up::'$branch' could not be moved forward to match '$GITHUB_REF_NAME': either it has changes of its own, or the latest change touches the workflow file, which this job is not allowed to push. Make it the default branch at $settings_url (General, then Default branch) or bring it up to date by hand."
+            fi
+          done
+          exit $status
 
       - name: Plan deployment
         id: plan
