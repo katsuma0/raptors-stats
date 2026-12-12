@@ -160,8 +160,18 @@ jobs:
           echo "deploy=$deploy" >> "$GITHUB_OUTPUT"
 
       - name: Configure Pages
+        id: pages
         if: steps.plan.outputs.deploy == 'true'
         uses: actions/configure-pages@v6
+
+      # Link previews (iMessage, WhatsApp, Discord…) need the share image as a full address, which
+      # is only known here. Only the published copy changes; nothing from this step is committed.
+      - name: Stamp the site address into the page
+        if: steps.plan.outputs.deploy == 'true' && steps.pages.outputs.base_url != ''
+        continue-on-error: true
+        env:
+          BASE_URL: ${{ steps.pages.outputs.base_url }}
+        run: node scripts/stamp-site-url.mjs docs/index.html "$BASE_URL"
 
       - name: Upload site
         if: steps.plan.outputs.deploy == 'true'
