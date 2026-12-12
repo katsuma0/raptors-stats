@@ -1,1 +1,473 @@
-/* placeholder */
+/* Schedule: month calendar, list rows, "next up", subscribe box. */
+
+.section--schedule {
+  --wash: radial-gradient(40% 24% at 96% 18%, rgba(206, 17, 65, 0.16), transparent 70%);
+}
+.sched {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 392px);
+  gap: 24px;
+  align-items: start;
+}
+.sched__cal {
+  min-width: 0;
+  padding: clamp(14px, 2vw, 24px);
+}
+.sched__cal-head {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px 16px;
+  margin-bottom: 16px;
+}
+.sched__nav {
+  display: flex;
+  gap: 6px;
+}
+.sched__month {
+  font-style: italic;
+  font-weight: 900;
+  font-stretch: 50%;
+  font-size: clamp(42px, 5.2vw, 68px);
+  line-height: 0.8;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.sched__month em {
+  font-style: inherit;
+  color: #000;
+  -webkit-text-stroke: 1.5px #fff;
+  paint-order: stroke fill;
+  padding-right: 0.06em;
+}
+.sched__sum {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  color: var(--ink-3);
+}
+.sched__months {
+  max-width: 100%;
+  margin-bottom: 14px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.sched__months::-webkit-scrollbar {
+  display: none;
+}
+.sched__body {
+  min-height: 200px;
+  touch-action: pan-y;
+}
+
+/* ───────────── month grid ───────────── */
+.cal {
+  display: grid;
+  gap: 4px;
+}
+.cal__week {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+}
+.cal__dow {
+  padding: 2px 0 6px;
+  text-align: center;
+  font-weight: 700;
+  font-stretch: 125%;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-4);
+}
+.cal__day {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 112px;
+  padding: 6px;
+  border: 1px solid var(--line-soft);
+  background: #08080a;
+}
+.cal__day.is-out {
+  border-color: transparent;
+  background: transparent;
+}
+.cal__num {
+  align-self: flex-start;
+  font-family: var(--f-m);
+  font-stretch: 75%;
+  font-weight: 500;
+  font-size: 11px;
+  line-height: 1;
+  padding: 2px 0;
+  color: var(--ink-4);
+}
+.cal__day.is-out .cal__num {
+  color: var(--ink-5);
+  opacity: 0.6;
+}
+.cal__day.is-today {
+  border-color: #fff;
+}
+.cal__day.is-today .cal__num {
+  padding: 2px 5px;
+  background: #fff;
+  color: #000;
+  font-weight: 700;
+}
+.cal__game {
+  position: relative;
+  flex: 1;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 3px;
+  min-width: 0;
+  margin: 4px -3px -3px;
+  padding: 8px 2px 7px;
+  color: #fff;
+  text-align: center;
+  transition: transform 0.35s var(--ease), box-shadow 0.2s, background-color 0.2s;
+}
+.cal__game.is-home {
+  background: linear-gradient(rgba(206, 17, 65, 0.36), rgba(206, 17, 65, 0.14));
+  box-shadow: inset 0 0 0 1px rgba(206, 17, 65, 0.6);
+}
+.cal__game.is-away {
+  background: #121216;
+  box-shadow: inset 0 0 0 1px var(--line-2);
+}
+.cal__game:hover,
+.cal__game:focus-visible {
+  z-index: 1;
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: inset 0 0 0 1px #fff, 0 14px 30px -12px rgba(206, 17, 65, 0.8);
+}
+.cal__game.is-next {
+  box-shadow: inset 0 0 0 2px var(--hot), 0 0 24px rgba(255, 42, 82, 0.55);
+}
+.cal__game.is-next::after {
+  content: '';
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--hot);
+  box-shadow: var(--glow-hot);
+  animation: cal-pulse 1.6s ease-in-out infinite;
+}
+@keyframes cal-pulse {
+  50% {
+    opacity: 0.25;
+  }
+}
+.cal__vs {
+  position: absolute;
+  top: 5px;
+  left: 6px;
+  font-weight: 700;
+  font-stretch: 112%;
+  font-size: 9.5px;
+  line-height: 1;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.cal__game.is-home .cal__vs {
+  color: #fff;
+}
+.cal__game .team-mark {
+  --size: 34px;
+}
+.cal__abbr {
+  font-weight: 700;
+  font-stretch: 118%;
+  font-size: 11px;
+  line-height: 1;
+  letter-spacing: 0.12em;
+}
+.cal__when,
+.cal__res {
+  font-family: var(--f-m);
+  font-stretch: 75%;
+  font-weight: 500;
+  font-size: 10px;
+  line-height: 1.1;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+.cal__res {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+}
+.cal__res b {
+  font-family: var(--f-d);
+  font-style: italic;
+  font-weight: 900;
+  font-stretch: 70%;
+  font-size: 14px;
+  line-height: 0.8;
+  color: var(--ink-3);
+}
+.cal__game.is-win .cal__res b {
+  color: #fff;
+  text-shadow: var(--glow-hot);
+}
+.cal__game.is-loss .team-mark {
+  opacity: 0.72;
+}
+
+.sched__legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin-top: 14px;
+  color: var(--ink-3);
+  font-size: 10.5px;
+}
+.sched__legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.sched__legend i {
+  width: 12px;
+  height: 12px;
+}
+.sched__legend i.is-home {
+  background: rgba(206, 17, 65, 0.5);
+  box-shadow: inset 0 0 0 1px var(--red);
+}
+.sched__legend i.is-away {
+  background: #121216;
+  box-shadow: inset 0 0 0 1px var(--line-2);
+}
+.sched__legend i.is-next {
+  box-shadow: inset 0 0 0 2px var(--hot), 0 0 8px rgba(255, 42, 82, 0.7);
+}
+.sched__legend b {
+  color: #fff;
+  font-weight: 700;
+}
+.sched__legend b.is-l {
+  color: var(--ink-3);
+}
+
+/* ───────────── list rows ───────────── */
+.sched__list {
+  display: grid;
+  gap: 8px;
+}
+.sched-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px 12px 14px;
+  border: 1px solid var(--line);
+  background: linear-gradient(90deg, #0c0c0f, #070708);
+  transition: border-color 0.2s;
+}
+.sched-row.is-home {
+  box-shadow: inset 3px 0 0 var(--red);
+}
+.sched-row:hover {
+  border-color: var(--line-2);
+}
+.sched-row.is-next {
+  border-color: rgba(255, 42, 82, 0.7);
+  background: radial-gradient(90% 160% at 100% 50%, rgba(206, 17, 65, 0.28), transparent 70%), linear-gradient(90deg, #0c0c0f, #070708);
+}
+.sched-row__main {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  color: inherit;
+  text-align: left;
+}
+.sched-row__main::after {
+  /* the whole row is the tap target */
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+.sched-row__side {
+  position: relative;
+  z-index: 1;
+}
+.sched-row__text {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+.sched-row__opp {
+  font-style: italic;
+  font-weight: 900;
+  font-stretch: 56%;
+  font-size: 27px;
+  line-height: 0.88;
+  text-transform: uppercase;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding-right: 4px;
+}
+.sched-row__opp small {
+  margin-right: 8px;
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 118%;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: var(--ink-3);
+  vertical-align: 0.5em;
+}
+.sched-row__meta {
+  color: var(--ink-3);
+  font-size: 10.5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.sched-row__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 3px;
+  padding-left: 3px;
+}
+.sched-row__tags .pill {
+  font-size: 10.5px;
+  padding: 4px 8px 3px;
+}
+.sched-row.is-done .team-mark {
+  opacity: 0.85;
+}
+.sched-row--big {
+  padding-block: 18px;
+}
+.sched-row--big .sched-row__opp {
+  font-size: 42px;
+}
+.sched-row--big .date-block__day {
+  font-size: 44px;
+}
+
+/* ───────────── next up + subscribe ───────────── */
+.sched__next {
+  min-width: 0;
+}
+.sched__sub {
+  display: grid;
+  justify-items: start;
+  gap: 10px;
+  margin-top: 16px;
+  padding: 18px;
+  border: 1px dashed var(--line-2);
+  background: var(--dots) 0 0 / var(--pitch) var(--pitch);
+}
+.sched__sub-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-style: italic;
+  font-weight: 900;
+  font-stretch: 56%;
+  font-size: 30px;
+  line-height: 0.9;
+  text-transform: uppercase;
+}
+.sched__sub-title .icon {
+  color: var(--hot);
+}
+.sched__sub-text {
+  max-width: 44ch;
+  color: var(--ink-3);
+  font-size: 14.5px;
+  line-height: 1.5;
+}
+
+@media (max-width: 1099px) {
+  .sched {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .sched__next {
+    order: -1;
+  }
+}
+@media (max-width: 759px) {
+  .cal,
+  .cal__week {
+    gap: 3px;
+  }
+  .cal__day {
+    min-height: 70px;
+    padding: 3px;
+  }
+  .cal__num {
+    font-size: 9.5px;
+  }
+  .cal__day.is-today .cal__num {
+    padding: 1px 3px;
+  }
+  .cal__game {
+    margin: 2px -1px -1px;
+    padding: 5px 0 4px;
+    gap: 2px;
+  }
+  .cal__game .team-mark {
+    --size: 26px;
+  }
+  .cal__vs,
+  .cal__abbr,
+  .cal__res span {
+    display: none;
+  }
+  .cal__when {
+    font-size: 8.5px;
+    letter-spacing: 0;
+  }
+  .cal__game.is-next::after {
+    top: 3px;
+    right: 3px;
+    width: 5px;
+    height: 5px;
+  }
+  .sched__cal-head {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .sched__nav {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .sched__month {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .sched__cal-head .seg {
+    grid-column: 2;
+    grid-row: 2;
+  }
+  .sched__sum {
+    grid-column: 1;
+  }
+  .sched-row {
+    gap: 10px;
+    padding: 11px 10px 11px 12px;
+  }
+  .sched-row__opp {
+    font-size: 24px;
+  }
+  .sched-row--big .sched-row__opp {
+    font-size: 34px;
+  }
+}
