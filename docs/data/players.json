@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T09:42:01Z",
+ "generatedAt": "2026-12-12T17:33:24Z",
  "players": [
   {
    "bio": {
@@ -1503,7 +1503,7 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6450.png",
    "id": "6450",
    "injury": {
-    "date": "2026-12-11T04:28Z",
+    "date": "2026-12-12T17:10Z",
     "detail": "Left knee inflammation",
     "status": "Out"
    },
@@ -6357,7 +6357,7 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432241.png",
    "id": "4432241",
    "injury": null,
-   "jersey": "23",
+   "jersey": "1",
    "last": "Shead",
    "links": {
     "espn": "https://www.espn.com/nba/player/_/id/4432241/jamal-shead"

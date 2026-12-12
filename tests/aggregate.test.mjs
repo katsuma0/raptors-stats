@@ -85,3 +85,10 @@ test('shot zones', () => {
   assert.equal(shotZone(25, 26, 3), 'above3');
   assert.equal(shotZone(5, 20, 3), 'above3', 'the wing');
 });
+
+test('a player shows the number from his latest box score, not a stale roster entry', () => {
+  const last = regular.at(-1).teams.tor.players[0];
+  const stale = roster.map((p) => (p.id === last.id ? { ...p, jersey: '99' } : p));
+  const rebuilt = buildPlayers({ regular, playoffs, roster: stale, previous: stored.players.players });
+  assert.equal(rebuilt.find((p) => p.id === last.id).jersey, last.jersey);
+});

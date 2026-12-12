@@ -254,7 +254,10 @@ export function buildPlayers({ regular, playoffs, roster, previous = [] }) {
     .filter((id) => !onRoster.has(id) && (played(season, id) || played(post, id)))
     .map((id) => formerPlayer(before.get(id), season.boxes.get(id) || post.boxes.get(id)));
 
-  const players = [...roster, ...former].map((p) => ({ ...p, stats: statsOf(season, p.id), playoffs: statsOf(post, p.id) }));
+  // ESPN's roster feed is slow to pick up a number change; the box score of the latest game a
+  // player dressed for already shows the number he wears now.
+  const latestJersey = (id) => (post.boxes.get(id) || season.boxes.get(id))?.jersey;
+  const players = [...roster, ...former].map((p) => ({ ...p, jersey: latestJersey(p.id) || p.jersey, stats: statsOf(season, p.id), playoffs: statsOf(post, p.id) }));
   const points = (p) => (p.stats ? p.stats.totals.pts / p.stats.gp : -1);
   return withTeamRanks(withTeamRanks(players, 'stats'), 'playoffs').sort((a, b) => points(b) - points(a) || a.name.localeCompare(b.name));
 }
