@@ -492,6 +492,27 @@ export function shareButton(data, { text = 'Share', variant = 'ghost' } = {}) {
   return h(`button.btn.btn--${variant}.btn--md`, { type: 'button', on: { click: () => share(typeof data === 'function' ? data() : data) } }, icon('share', { size: 18 }), h('span', text));
 }
 
+/* ───────────────────────── horizontal strip ───────────────────────── */
+
+/**
+ * Swipeable row with snap points and previous/next buttons (the buttons hide on touch screens).
+ * @returns {{ el: HTMLElement, nav: HTMLElement, track: HTMLElement }}  place `nav` wherever the layout wants it
+ */
+export function strip(children, { label }) {
+  const track = h('div.strip__track', { tabindex: 0, role: 'group', 'aria-label': label }, children);
+  const step = (dir) => track.scrollBy({ left: dir * Math.max(240, track.clientWidth * 0.8), behavior: motion.reduced ? 'auto' : 'smooth' });
+  const prev = h('button.btn.btn--icon.btn--sm', { type: 'button', 'aria-label': `${label}: scroll back`, on: { click: () => step(-1) } }, icon('chevron-left', { size: 16 }));
+  const next = h('button.btn.btn--icon.btn--sm', { type: 'button', 'aria-label': `${label}: scroll forward`, on: { click: () => step(1) } }, icon('chevron-right', { size: 16 }));
+  const nav = h('div.strip__nav', prev, next);
+  const sync = () => {
+    prev.disabled = track.scrollLeft < 4;
+    next.disabled = track.scrollLeft + track.clientWidth > track.scrollWidth - 4;
+  };
+  track.addEventListener('scroll', sync, { passive: true });
+  new ResizeObserver(sync).observe(track);
+  return { el: h('div.strip', track), nav, track };
+}
+
 /* ───────────────────────── small formatters with markup ───────────────────────── */
 
 /** "27 PTS · 6 REB · 11 AST" as a definition-like inline list (numbers emphasised). */
