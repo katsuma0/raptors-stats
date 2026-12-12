@@ -4,16 +4,26 @@ An unofficial, fan-made Toronto Raptors stats board. It rebuilds itself after ev
 player's stat line, the box score, shot charts, highlights, standings and the schedule, on a page
 built to feel like an arena scoreboard on a phone, a tablet or a laptop.
 
-**Site:** https://katsuma0.github.io/raptors-stats/ (after the one-time step below)
+**Site:** https://katsuma0.github.io/raptors-stats/ (GitHub forwards this to the custom domain
+when one is set up)
 
 ## Put it online (one time, about a minute)
 
-1. Open the repository's **Settings → Pages**.
-2. Under **Build and deployment → Source**, choose **GitHub Actions**.
-3. Open the **Actions** tab, pick **Update stats & deploy** and press **Run workflow**
-   (or simply wait: the next scheduled run, at most 20 minutes away, publishes the site).
+Open the repository's **Settings → Pages** and pick either source under **Build and deployment**.
+Both keep the site up to date on their own:
 
-That is all. From then on the site updates itself.
+- **GitHub Actions** (recommended). The update job publishes the site itself, right after each
+  scrape. Nothing else to choose.
+- **Deploy from a branch.** Choose the default branch and the **/docs** folder. If the folder is
+  left on **/ (root)** the site still works: its address forwards to `…/docs/`, where the board
+  lives. Switching to `/docs` later gives the shorter address, and old `…/docs/` links keep
+  working.
+
+Then open the **Actions** tab, pick **Update stats & deploy** and press **Run workflow** (or
+simply wait for the next scheduled run, at most 20 minutes away).
+
+Pick the setup before sharing the address widely: people who subscribe to the season calendar
+keep the exact address they subscribed with.
 
 ## What is on it
 
@@ -76,7 +86,7 @@ Serves the site at http://localhost:4173.
 npm test
 ```
 
-Runs the 77 tests (scheduling decisions, ESPN normalisation, aggregation, highlight matching,
+Runs the tests (scheduling decisions, ESPN normalisation, aggregation, highlight matching,
 calendar output, data validation and the site's own wiring).
 
 ```bash
@@ -100,6 +110,7 @@ Two URL switches help when working on the page:
 ## How it is built
 
 ```
+index.html             a signpost to docs/, for when Pages publishes the whole repository
 docs/                  the site (GitHub Pages serves this folder as-is; no build step)
   index.html
   css/  js/            vanilla CSS and ES modules
@@ -115,8 +126,11 @@ tests/                 node --test
 
 ## If something looks wrong
 
-- **The site is not published.** Check **Settings → Pages**: Source must be **GitHub Actions**.
-  Each run's summary says so when it is not.
+- **The site is not published.** Check **Settings → Pages**: a source must be chosen (see above).
+  Each run's summary says so when Pages is off.
+- **The address shows a plain page or this README instead of the board.** Pages is publishing a
+  branch that does not have the site yet, or an old copy. Point it at the default branch, or
+  switch Source to **GitHub Actions**.
 - **The deploy job says the branch is not allowed to deploy.** Open **Settings → Environments →
   github-pages** and add the repository's default branch under *Deployment branches*. This can
   happen after the default branch is renamed or changed.

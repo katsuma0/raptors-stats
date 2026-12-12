@@ -103,3 +103,19 @@ test('an empty folder fails loudly instead of passing', async (t) => {
   assert.ok(errors.length >= 8);
   expectError({ errors }, /schedule\.json: file is missing/);
 });
+
+test('the site address may be a custom domain without HTTPS, but not something else', async (t) => {
+  const withSiteUrl = (siteUrl) =>
+    validateMutated(t, async (read, write) => {
+      const meta = await read('meta.json');
+      meta.siteUrl = siteUrl;
+      await write('meta.json', meta);
+    });
+  for (const ok of ['', 'https://someone.github.io/raptors-stats/', 'http://fan.example/raptors-stats/', 'https://fan.example/']) {
+    const { errors } = await withSiteUrl(ok);
+    assert.deepEqual(errors.filter((e) => /siteUrl/.test(e)), [], `siteUrl ${JSON.stringify(ok)}`);
+  }
+  for (const bad of ['fan.example/raptors-stats/', 'https://fan.example/raptors-stats', 'ftp://fan.example/', 'https://fan.example/?x=1/']) {
+    expectError(await withSiteUrl(bad), /meta\.json: siteUrl .* is not a web address/);
+  }
+});

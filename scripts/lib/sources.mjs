@@ -478,7 +478,10 @@ export function buildMeta({ siteUrl, season, team, venue, coach, games, standing
 
 /** "https://owner.github.io/repo/" from the environment of a GitHub Actions run, else "". */
 export function siteUrlFromEnv(env) {
-  if (env.SITE_URL) return env.SITE_URL.endsWith('/') ? env.SITE_URL : `${env.SITE_URL}/`;
+  // SITE_URL is what GitHub Pages reports for the site (a custom domain, for instance). Anything
+  // that is not a plain web address is ignored rather than written into every calendar entry.
+  const given = String(env.SITE_URL || '').trim();
+  if (/^https?:\/\/[^\s/?#]+(\/[^\s?#]*)?$/i.test(given) && URL.canParse(given)) return given.endsWith('/') ? given : `${given}/`;
   const [owner, repo] = String(env.GITHUB_REPOSITORY || '').split('/');
   if (!owner || !repo) return '';
   const host = `${owner.toLowerCase()}.github.io`;

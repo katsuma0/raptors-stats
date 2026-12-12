@@ -124,5 +124,11 @@ test('names, links and the site address', () => {
   assert.equal(sources.siteUrlFromEnv({ GITHUB_REPOSITORY: 'SomeOne/raptors-stats' }), 'https://someone.github.io/raptors-stats/');
   assert.equal(sources.siteUrlFromEnv({ GITHUB_REPOSITORY: 'someone/someone.github.io' }), 'https://someone.github.io/');
   assert.equal(sources.siteUrlFromEnv({ SITE_URL: 'https://raptors.example.com', GITHUB_REPOSITORY: 'a/b' }), 'https://raptors.example.com/');
+  // a project site under somebody's own domain, served without HTTPS, as the Pages API reports it
+  assert.equal(sources.siteUrlFromEnv({ SITE_URL: 'http://fan.example/raptors-stats/', GITHUB_REPOSITORY: 'a/b' }), 'http://fan.example/raptors-stats/');
+  // an empty or broken answer falls back to the address GitHub gives every repository
+  for (const junk of ['', '   ', 'null', 'not a url', 'ftp://fan.example/', 'javascript:alert(1)', 'https://', 'https://fan.example/?x=1', 'https://fan.example/a b/']) {
+    assert.equal(sources.siteUrlFromEnv({ SITE_URL: junk, GITHUB_REPOSITORY: 'a/b' }), 'https://a.github.io/b/', `SITE_URL ${JSON.stringify(junk)}`);
+  }
   assert.equal(sources.siteUrlFromEnv({}), '');
 });

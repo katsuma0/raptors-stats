@@ -12,7 +12,7 @@ name: Update stats & deploy
 
 on:
   schedule:
-    - cron: '7,27,47 * * * *'
+    - cron: '13,33,53 * * * *'
   workflow_dispatch:
     inputs:
       mode:
@@ -84,6 +84,26 @@ jobs:
         if: github.event_name == 'push'
         run: node --test tests/*.test.mjs
 
+      # How GitHub Pages is set up, asked once: the site's real address (a custom domain, for
+      # instance) goes into the calendar links, and the publishing mode decides how to deploy.
+      - name: Look up the site
+        id: site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # A failed call (Pages not enabled answers 404) must not leave an error body in the variables.
+          pages=$(gh api "repos/$GITHUB_REPOSITORY/pages" 2>/dev/null) || pages='{}'
+          build_type=$(jq -r '.build_type // "disabled"' <<<"$pages" 2>/dev/null) || build_type=disabled
+          build_type="${build_type:-disabled}"
+          url=$(jq -r '.html_url // ""' <<<"$pages" 2>/dev/null) || url=""
+          folder=$(jq -r '.source.path // ""' <<<"$pages" 2>/dev/null) || folder=""
+          echo "Pages: $build_type · address: ${url:-unknown} · folder: ${folder:-n/a}"
+          {
+            echo "build_type=$build_type"
+            echo "url=$url"
+            echo "folder=$folder"
+          } >> "$GITHUB_OUTPUT"
+
       - name: Scrape
         id: scrape
         env:
@@ -91,6 +111,7 @@ jobs:
           # videos for every past game. Without it the scraper uses the channels' public feeds.
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           SCRAPE_MODE: ${{ inputs.mode || 'auto' }}
+          SITE_URL: ${{ steps.site.outputs.url }}
         run: node scripts/scrape.mjs --mode "$SCRAPE_MODE"
 
       # Scores must add up and every stat line must match its box score, or nothing is published.
@@ -125,10 +146,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           CHANGED: ${{ steps.scrape.outputs.changed }}
+          BUILD_TYPE: ${{ steps.site.outputs.build_type }}
+          SITE_FOLDER: ${{ steps.site.outputs.folder }}
         run: |
           settings_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/settings/pages"
-          # A failed call (Pages not enabled answers 404) must not leave an error body in the variable.
-          build_type=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.build_type' 2>/dev/null) || build_type=disabled
+          build_type="${BUILD_TYPE:-disabled}"
 
           # Has the site ever been deployed successfully? If not, deploy even on an idle run
           # (covers "Pages was switched on after the last data change").
@@ -150,7 +172,12 @@ jobs:
               deploy=$want
               ;;
             legacy)
-              echo "::notice title=Pages deploys from a branch::GitHub Pages is set to 'Deploy from a branch'. That works as long as the branch is the default branch and the folder is /docs. For faster, more reliable publishing switch Source to 'GitHub Actions' at $settings_url"
+              # GitHub rebuilds the site by itself from the branch; nothing to deploy from here.
+              if [ "$SITE_FOLDER" = "/docs" ]; then
+                echo "Pages publishes the /docs folder of a branch."
+              else
+                echo "Pages publishes the whole repository, so the site's address forwards to …/docs/. For the short address, set the folder to /docs (or Source to 'GitHub Actions') at $settings_url"
+              fi
               ;;
             *)
               echo "::warning title=GitHub Pages is not enabled yet::The data is up to date, but the site is not published. Open $settings_url and set Source to 'GitHub Actions' – the next run will publish it automatically."

@@ -50,6 +50,33 @@ test('stylesheets only reference local files that exist', () => {
   }
 });
 
+test('the board opens whichever folder GitHub Pages publishes', () => {
+  // Whole repository published: the root page forwards to docs/. Only docs/ published: …/docs/
+  // forwards one level up. Either way a shared game or player link survives the hop.
+  const signposts = [
+    [path.join(ROOT, 'index.html'), 'docs/'],
+    [path.join(DOCS, 'docs/index.html'), '../'],
+  ];
+  for (const [file, target] of signposts) {
+    const page = readFileSync(file, 'utf8');
+    const quoted = target.replace(/[.\/]/g, '\\$&');
+    assert.match(page, new RegExp(`location\\.replace\\('${quoted}' \\+ location\\.search \\+ location\\.hash\\)`), `${rel(file)} keeps the query and the #/… link`);
+    assert.match(page, new RegExp(`<meta http-equiv="refresh" content="0; url=${quoted}"`), `${rel(file)} also forwards without JavaScript`);
+    assert.match(page, new RegExp(`<a href="${quoted}">`), `${rel(file)} offers a plain link`);
+    for (const [, url] of page.matchAll(/\b(?:src|href)="([^"]+)"/g)) {
+      if (!local(url)) continue;
+      assert.ok(!url.startsWith('/'), `${rel(file)}: "${url}" is root-relative`);
+      assert.ok(existsSync(path.resolve(path.dirname(file), url.split(/[?#]/)[0])), `${rel(file)} references "${url}", which does not exist`);
+    }
+  }
+  const rootPage = readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  const shareImage = /<meta property="og:image" content="([^"]+)"/.exec(rootPage)?.[1];
+  assert.ok(shareImage && existsSync(path.join(ROOT, shareImage)), 'the root page carries a share image that exists');
+  // Jekyll would drop files and render the README over the root page
+  assert.ok(existsSync(path.join(ROOT, '.nojekyll')), 'the repository root is published as plain files');
+  assert.ok(existsSync(path.join(DOCS, '.nojekyll')), 'docs/ is published as plain files');
+});
+
 test('the web app manifest and its icons are in place', () => {
   const manifest = JSON.parse(readFileSync(path.join(DOCS, 'manifest.webmanifest'), 'utf8'));
   assert.ok(manifest.name && manifest.short_name && manifest.start_url && manifest.display);

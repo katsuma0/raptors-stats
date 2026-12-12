@@ -289,7 +289,8 @@ export async function validate(dir = DEFAULT_DATA_DIR) {
     const next = games.find((g) => !g.status?.completed && !g.status?.postponed);
     check((meta.lastGameId ?? null) === (last?.id ?? null), `meta.json: lastGameId ${meta.lastGameId}, the schedule says ${last?.id ?? null}`);
     check((meta.nextGameId ?? null) === (next?.id ?? null), `meta.json: nextGameId ${meta.nextGameId}, the schedule says ${next?.id ?? null}`);
-    check(meta.siteUrl === '' || (httpsUrl(meta.siteUrl) && meta.siteUrl.endsWith('/')), `meta.json: siteUrl ${JSON.stringify(meta.siteUrl)} is not an https address ending in /`);
+    // http is allowed here: a custom domain may be served without HTTPS, and GitHub reports it that way
+    check(meta.siteUrl === '' || (/^https?:\/\/[^\s/?#]+\/([^\s?#]*\/)?$/.test(meta.siteUrl) && URL.canParse(meta.siteUrl)), `meta.json: siteUrl ${JSON.stringify(meta.siteUrl)} is not a web address ending in /`);
     check(meta.record?.streak == null || /^[WL]\d+$/.test(meta.record.streak), `meta.json: streak is ${JSON.stringify(meta.record?.streak)}`);
   }
 

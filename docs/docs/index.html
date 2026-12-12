@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>The North Board — Raptors stats after every game</title>
+    <!--
+      A signpost, not a page. Depending on how GitHub Pages is set up, the board is served either at
+      the site's address or one level down, at …/docs/. Links shared from one setup must keep working
+      after a switch to the other, so …/docs/ always leads to the board: this file sends visitors one
+      level up and keeps whatever game or player link they followed.
+    -->
+    <script>
+      location.replace('../' + location.search + location.hash);
+    </script>
+    <meta http-equiv="refresh" content="0; url=../" />
+    <link rel="canonical" href="../" />
+    <meta name="robots" content="noindex" />
+    <meta name="color-scheme" content="dark" />
+    <style>
+      html {
+        background: #000;
+        color: #fff;
+        font: 16px/1.5 system-ui, sans-serif;
+      }
+      body {
+        display: grid;
+        min-height: 100vh;
+        margin: 0;
+        place-items: center;
+      }
+      a {
+        color: #ff2a52;
+      }
+    </style>
+  </head>
+  <body>
+    <p><a href="../">Open The North Board</a></p>
+  </body>
+</html>
