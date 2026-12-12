@@ -1060,6 +1060,9 @@ th[aria-sort='ascending'] .stat-table__sort::after {
   inset: 0;
   z-index: 200;
   display: grid;
+  /* definite tracks: the panel is as tall as the screen and scrolls inside */
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
 }
 .overlay__backdrop {
   position: absolute;
