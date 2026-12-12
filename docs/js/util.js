@@ -191,7 +191,13 @@ export const fmt = {
 
 /* ───────────────────────── dates ───────────────────────── */
 
-const dtf = (opts) => new Intl.DateTimeFormat(undefined, opts);
+// The board is written in English, so its dates are too: a visitor whose browser is set to another
+// language still gets "Sun, Dec 13" rather than a French date inside an English sentence. What stays
+// theirs is the time zone and the choice between a 12-hour and a 24-hour clock.
+const browserLocale = (typeof navigator !== 'undefined' && navigator.language) || 'en-CA';
+const LOCALE = /^en\b/i.test(browserLocale) ? browserLocale : 'en-CA';
+const TWELVE_HOUR = new Intl.DateTimeFormat(undefined, { hour: 'numeric' }).resolvedOptions().hour12 !== false;
+const dtf = (opts) => new Intl.DateTimeFormat(LOCALE, 'hour' in opts ? { ...opts, hourCycle: TWELVE_HOUR ? 'h12' : 'h23' } : opts);
 const F = {
   time: dtf({ hour: 'numeric', minute: '2-digit' }),
   weekday: dtf({ weekday: 'short' }),
@@ -208,9 +214,19 @@ const F = {
 
 const toDate = (d) => (d instanceof Date ? d : new Date(d));
 
+/**
+ * Clock times the way a scoreboard writes them: "7:30 PM" on a 12-hour clock, however the locale
+ * spells it ("7:30 p.m." in Canada, "7:30 pm" in Australia). A 24-hour clock has no day period.
+ */
+const clock = (format, d) =>
+  format
+    .formatToParts(toDate(d))
+    .map((part) => (part.type === 'dayPeriod' ? part.value.replace(/[.\s]/g, '').toUpperCase() : part.value))
+    .join('');
+
 export const dates = {
   toDate,
-  time: (d) => F.time.format(toDate(d)),
+  time: (d) => clock(F.time, d),
   weekday: (d) => F.weekday.format(toDate(d)),
   weekdayLong: (d) => F.weekdayLong.format(toDate(d)),
   monthDay: (d) => F.monthDay.format(toDate(d)),
@@ -219,7 +235,7 @@ export const dates = {
   monthYear: (d) => F.monthYear.format(toDate(d)),
   full: (d) => F.full.format(toDate(d)),
   fullYear: (d) => F.fullYear.format(toDate(d)),
-  stamp: (d) => F.stamp.format(toDate(d)),
+  stamp: (d) => clock(F.stamp, d),
   day: (d) => toDate(d).getDate(),
   /** Visitor's time-zone abbreviation, e.g. "EST" */
   tzAbbr(d = new Date()) {
@@ -251,7 +267,7 @@ export const dates = {
   ago(d, now = new Date()) {
     const diff = (toDate(d) - now) / 1000;
     const abs = Math.abs(diff);
-    const rtf = new Intl.RelativeTimeFormat(undefined, { numeric: 'auto' });
+    const rtf = new Intl.RelativeTimeFormat(LOCALE, { numeric: 'auto' });
     if (abs < 60) return rtf.format(Math.round(diff), 'second');
     if (abs < 3600) return rtf.format(Math.round(diff / 60), 'minute');
     if (abs < 86400) return rtf.format(Math.round(diff / 3600), 'hour');
