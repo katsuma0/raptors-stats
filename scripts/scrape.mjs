@@ -21,6 +21,7 @@ import { parseArgs } from 'node:util';
 
 import { normalizeSummary } from '../docs/js/shared/espn-normalize.js';
 import { buildPlayers, buildShots, buildTeam, seasonGames } from './lib/aggregate.mjs';
+import { gameProblems } from './lib/checks.mjs';
 import * as decide from './lib/decide.mjs';
 import { createClient, espnUrl } from './lib/espn.mjs';
 import { CHANNELS, fetchFeed, fetchUploads, highlightsByGame, latestHighlights, mergeHighlights, toHighlights } from './lib/highlights.mjs';
@@ -245,12 +246,10 @@ function requestedPass(run) {
 }
 
 /** Why a normalised summary must not be published as a finished game, or null. */
-function finalGameProblem(detail) {
-  const { tor, opp } = detail.teams;
-  if (!detail.status.completed) return 'ESPN does not report the game as final';
-  if (!(tor.score > 0 && opp.score > 0)) return 'the final score is missing';
-  if (!tor.players.some((p) => p.played) || !opp.players.some((p) => p.played)) return 'a box score has no players';
-  return null;
+function finalGameProblem(detail, game) {
+  if (detail.id !== game.id) return `ESPN answered with game ${detail.id || '(none)'}`;
+  if (detail.teams.opp.team.id !== game.opp.id) return `the opponent is ${detail.teams.opp.team.abbr || 'unknown'}, the schedule says ${game.opp.abbr}`;
+  return gameProblems(detail).errors[0] ?? null;
 }
 
 /** Fetches, checks and keeps one finished game; `pass` is 'final' | 'settle' | 'final-pass' | 'manual'. */
@@ -260,7 +259,7 @@ async function scrapeGame(run, game, pass) {
   try {
     const summary = await client.getJson(espnUrl.summary(game.id));
     const detail = normalizeSummary(summary, { teamId: TEAM_ID, teams: run.teams, now });
-    const problem = finalGameProblem(detail);
+    const problem = finalGameProblem(detail, game);
     if (problem) throw new Error(problem);
     state.games[game.id] = decide.afterPass(entry, sources.gameEndTime(summary, now), now);
     run.details.set(game.id, detail);

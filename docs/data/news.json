@@ -19,15 +19,6 @@
    "url": "https://www.espn.com/nba/recap?gameId=401937112"
   },
   {
-   "description": "The New York Liberty announced the hiring of former Chicago Sky coach James Wade as their new head coach Thursday.",
-   "headline": "New York Liberty hire former Chicago Sky coach James Wade as new head coach",
-   "id": "50744396",
-   "image": null,
-   "published": "2026-12-10T21:57:13Z",
-   "type": "HeadlineNews",
-   "url": "https://www.espn.com/wnba/story/_/id/50744396/sources-liberty-hiring-ex-sky-coach-james-wade-new-coach"
-  },
-  {
    "description": "Kawhi Leonard was assigned to the Raptors' G League affiliate on Wednesday and there's optimism he could return to the court in the coming weeks.",
    "headline": "Kawhi Leonard assigned to G League for practice amid knee rehab",
    "id": "50734990",
@@ -107,8 +98,17 @@
    "published": "2026-12-02T05:19:45Z",
    "type": "HeadlineNews",
    "url": "https://www.espn.com/nba/story/_/id/50660569/raptors-rajakovic-calls-officiating-loss-unacceptable"
+  },
+  {
+   "description": "Kevin Durant scored 23 points and the Houston Rockets withstood a 39-point game from Scottie Barnes to beat the Toronto Raptors 119-114 on Tuesday night and extend their winning streak to five games.",
+   "headline": "Kevin Durant and Rockets survive Scottie Barnes' 39 points, top Raptors 119-114 for 5th straight win",
+   "id": "50660314",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910072.png?templateId=espn.all.awayhome.16x9.1",
+   "published": "2026-12-02T04:16:34Z",
+   "type": "Recap",
+   "url": "https://www.espn.com/nba/recap?gameId=401910072"
   }
  ],
- "generatedAt": "2026-12-12T09:42:01Z",
+ "generatedAt": "2026-12-12T10:33:36Z",
  "schema": 1
 }

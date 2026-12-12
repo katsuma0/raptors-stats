@@ -360,6 +360,8 @@ export function buildStandings(response, byDivision, previous = null) {
 export const NEWS_LIMIT = 12;
 /** Stories tagged with more NBA teams than this are league-wide round-ups, not Raptors news. */
 const MAX_TEAMS_PER_STORY = 4;
+/** ESPN's uid of the NBA; team uids of the league start with it. */
+const NBA_UID = 's:40~l:46';
 
 function newsImage(images = []) {
   const best = images.find((i) => i.type === 'header') || images.find((i) => i.ratio === '16x9') || images.find((i) => i.type !== 'Media');
@@ -382,7 +384,12 @@ export function buildNews(response, completedIds = new Set(), previous = []) {
       const categories = a.categories || [];
       const nbaTeams = new Set(categories.filter((c) => c.type === 'team' && /~l:46~/.test(c.uid || '')).map((c) => c.teamId));
       const named = /raptors|toronto/i.test(a.headline);
-      return named || (categories.some(isRaptors) && nbaTeams.size <= MAX_TEAMS_PER_STORY);
+      // A story filed under another league (a former Raptors coach hired in the WNBA, a betting
+      // round-up across sports) carries the Raptors tag without being Raptors news.
+      const leagues = categories.filter((c) => c.type === 'league' && c.uid);
+      const filedUnderNba = !leagues.length || leagues.some((c) => c.uid === NBA_UID);
+      const otherLeagueTeams = categories.some((c) => c.type === 'team' && c.uid && !c.uid.startsWith(`${NBA_UID}~`));
+      return named || (categories.some(isRaptors) && nbaTeams.size <= MAX_TEAMS_PER_STORY && filedUnderNba && !otherLeagueTeams);
     })
     .map((a) => ({
       id: String(a.id ?? a.dataSourceIdentifier),
