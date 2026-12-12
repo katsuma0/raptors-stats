@@ -44,6 +44,22 @@ const emptyState = () => ({ schema: 1, seasonYear: 0, lastFullRefreshAt: null, l
 
 const USAGE = 'usage: node scripts/scrape.mjs [--mode auto|full|game] [--game <id>] [--now <ISO>] [--dry-run] [--data-dir docs/data] [--verbose]';
 
+const HELP = `${USAGE}
+
+  --mode auto      what the scheduled job runs: only what is due right now (default)
+  --mode full      refresh schedule, roster, standings and news, and fetch every finished game
+                   that has no box score yet
+  --mode game      fetch one game again; needs --game
+  --game <id>      ESPN event id of the game, as in docs/data/schedule.json
+  --now <ISO>      pretend it is this moment (to see what would be due then)
+  --dry-run        do everything except write files
+  --data-dir <dir> where the data lives (default docs/data)
+  --verbose        log every request
+  -h, --help       show this help
+
+  YOUTUBE_API_KEY  optional environment variable: with --mode full, collects the highlight videos
+                   of the whole season instead of only the channels' latest uploads`;
+
 /** A mistake in how the scraper was called (exit code 2), as opposed to a bug or a failed run. */
 class UsageError extends Error {}
 
@@ -59,11 +75,13 @@ function parseOptions(argv) {
         'dry-run': { type: 'boolean', default: false },
         'data-dir': { type: 'string', default: DEFAULT_DATA_DIR },
         verbose: { type: 'boolean', default: false },
+        help: { type: 'boolean', short: 'h', default: false },
       },
     }));
   } catch (err) {
     throw new UsageError(err.message);
   }
+  if (values.help) return { help: true };
   if (!['auto', 'full', 'game'].includes(values.mode)) throw new UsageError(`unknown mode "${values.mode}"`);
   if (values.mode === 'game' && !values.game) throw new UsageError('--mode game needs --game <ESPN event id>');
   if (values.now && Number.isNaN(new Date(values.now).getTime())) throw new UsageError(`--now "${values.now}" is not a date`);
@@ -478,6 +496,10 @@ async function report(run, heartbeat, startedAt) {
 async function main() {
   const startedAt = Date.now();
   const options = parseOptions(process.argv.slice(2));
+  if (options.help) {
+    console.log(HELP);
+    return;
+  }
   const run = await createRun(options);
   const { now, stored } = run;
   console.log(`raptors-stats scraper · mode ${options.mode} · ${iso(now)}${options.dryRun ? ' · dry run' : ''}`);
