@@ -1,0 +1,171 @@
+{
+ "generatedAt": "2026-12-12T09:42:01Z",
+ "schema": 1,
+ "videos": [
+  {
+   "channel": "Toronto Raptors",
+   "gameId": null,
+   "id": "UtBiba65Oxc",
+   "kind": "other",
+   "provider": "youtube",
+   "publishedAt": "2026-12-11T22:13:18Z",
+   "thumb": "https://i.ytimg.com/vi/UtBiba65Oxc/hqdefault.jpg",
+   "title": "One person’s ick is another’s green flag | Concourse Crush Ep. 2 👀 presented by Tinder Canada",
+   "url": "https://www.youtube.com/watch?v=UtBiba65Oxc"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401937112",
+   "id": "q5ZR4orOrs4",
+   "kind": "postgame",
+   "provider": "youtube",
+   "publishedAt": "2026-12-11T05:20:30Z",
+   "thumb": "https://i.ytimg.com/vi/q5ZR4orOrs4/hqdefault.jpg",
+   "title": "Toronto Raptors Full Media Availability| Post Game vs Milwaukee Bucks | December 10, 2026",
+   "url": "https://www.youtube.com/watch?v=q5ZR4orOrs4"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401937112",
+   "id": "H3Yo7cY4o_I",
+   "kind": "postgame",
+   "provider": "youtube",
+   "publishedAt": "2026-12-11T05:15:04Z",
+   "thumb": "https://i.ytimg.com/vi/H3Yo7cY4o_I/hqdefault.jpg",
+   "title": "RJ Barrett | Post Game vs Milwaukee Bucks | December 10, 2026",
+   "url": "https://www.youtube.com/watch?v=H3Yo7cY4o_I"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401937112",
+   "id": "Rzoijw9yEsk",
+   "kind": "postgame",
+   "provider": "youtube",
+   "publishedAt": "2026-12-11T05:14:27Z",
+   "thumb": "https://i.ytimg.com/vi/Rzoijw9yEsk/hqdefault.jpg",
+   "title": "Darko Rajakovic | Post Game vs Milwaukee Bucks | December 10, 2026",
+   "url": "https://www.youtube.com/watch?v=Rzoijw9yEsk"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401937112",
+   "id": "eWZk8ih0dvo",
+   "kind": "game",
+   "provider": "youtube",
+   "publishedAt": "2026-12-11T03:56:15Z",
+   "thumb": "https://i.ytimg.com/vi/eWZk8ih0dvo/hqdefault.jpg",
+   "title": "Raptors vs Bucks Game Highlights | December 10, 2026",
+   "url": "https://www.youtube.com/watch?v=eWZk8ih0dvo"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": null,
+   "id": "fycORsqI_Z0",
+   "kind": "other",
+   "provider": "youtube",
+   "publishedAt": "2026-12-09T22:50:43Z",
+   "thumb": "https://i.ytimg.com/vi/fycORsqI_Z0/hqdefault.jpg",
+   "title": "Toronto Raptors Full Media Availability | Practice | December 9, 2026",
+   "url": "https://www.youtube.com/watch?v=fycORsqI_Z0"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": null,
+   "id": "9-Ofye5OcOs",
+   "kind": "other",
+   "provider": "youtube",
+   "publishedAt": "2026-12-09T22:42:23Z",
+   "thumb": "https://i.ytimg.com/vi/9-Ofye5OcOs/hqdefault.jpg",
+   "title": "Darko Rajakovic | Practice | December 9, 2026",
+   "url": "https://www.youtube.com/watch?v=9-Ofye5OcOs"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": null,
+   "id": "L9ZwvMr78mE",
+   "kind": "other",
+   "provider": "youtube",
+   "publishedAt": "2026-12-09T22:38:13Z",
+   "thumb": "https://i.ytimg.com/vi/L9ZwvMr78mE/hqdefault.jpg",
+   "title": "Immanuel Quickley | Practice | December 9, 2026",
+   "url": "https://www.youtube.com/watch?v=L9ZwvMr78mE"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": null,
+   "id": "HnfuvFIO2ns",
+   "kind": "other",
+   "provider": "youtube",
+   "publishedAt": "2026-12-09T22:34:08Z",
+   "thumb": "https://i.ytimg.com/vi/HnfuvFIO2ns/hqdefault.jpg",
+   "title": "Ja'Kobe Walter | Practice | December 9, 2026",
+   "url": "https://www.youtube.com/watch?v=HnfuvFIO2ns"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401937104",
+   "id": "3G7pP-EY75w",
+   "kind": "postgame",
+   "provider": "youtube",
+   "publishedAt": "2026-12-08T05:33:58Z",
+   "thumb": "https://i.ytimg.com/vi/3G7pP-EY75w/hqdefault.jpg",
+   "title": "Toronto Raptors Full Media Availability | Post Game vs Charlotte Hornets | December 07, 2026",
+   "url": "https://www.youtube.com/watch?v=3G7pP-EY75w"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401937104",
+   "id": "13y3E6BajDI",
+   "kind": "postgame",
+   "provider": "youtube",
+   "publishedAt": "2026-12-08T05:21:12Z",
+   "thumb": "https://i.ytimg.com/vi/13y3E6BajDI/hqdefault.jpg",
+   "title": "Scottie Barnes | Post Game vs Charlotte Hornets | December 07, 2026",
+   "url": "https://www.youtube.com/watch?v=13y3E6BajDI"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401937104",
+   "id": "lCcK0mnZ_ZY",
+   "kind": "postgame",
+   "provider": "youtube",
+   "publishedAt": "2026-12-08T05:20:59Z",
+   "thumb": "https://i.ytimg.com/vi/lCcK0mnZ_ZY/hqdefault.jpg",
+   "title": "Darko Rajakovic | Post Game vs Charlotte Hornets | December 07, 2026",
+   "url": "https://www.youtube.com/watch?v=lCcK0mnZ_ZY"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401937104",
+   "id": "xu2H6LYcLg8",
+   "kind": "game",
+   "provider": "youtube",
+   "publishedAt": "2026-12-08T03:41:15Z",
+   "thumb": "https://i.ytimg.com/vi/xu2H6LYcLg8/hqdefault.jpg",
+   "title": "Raptors vs Hornets Game Highlights | December 07, 2026",
+   "url": "https://www.youtube.com/watch?v=xu2H6LYcLg8"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": null,
+   "id": "MHU_-R8xsjQ",
+   "kind": "other",
+   "provider": "youtube",
+   "publishedAt": "2026-12-05T21:53:48Z",
+   "thumb": "https://i.ytimg.com/vi/MHU_-R8xsjQ/hqdefault.jpg",
+   "title": "Concourse Crush Ep. 1: Came for the game, might leave with a crush. Presented by @tinderca ❤️",
+   "url": "https://www.youtube.com/watch?v=MHU_-R8xsjQ"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": null,
+   "id": "xnkLzYSzb0k",
+   "kind": "other",
+   "provider": "youtube",
+   "publishedAt": "2026-12-05T21:36:03Z",
+   "thumb": "https://i.ytimg.com/vi/xnkLzYSzb0k/hqdefault.jpg",
+   "title": "Opportunity  I Open Gym presented by Bell",
+   "url": "https://www.youtube.com/watch?v=xnkLzYSzb0k"
+  }
+ ]
+}

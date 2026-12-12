@@ -1,0 +1,819 @@
+{
+ "adv": {
+  "astPct": 67.9,
+  "drbPct": 72,
+  "drtg": 115.3,
+  "efg": 53.3,
+  "ftRate": 19.9,
+  "netRtg": 1.6,
+  "oppEfg": 55.4,
+  "oppFtRate": 28.7,
+  "oppTovPct": 15.8,
+  "orbPct": 30.1,
+  "ortg": 116.9,
+  "pace": 96.6,
+  "tovPct": 11.9
+ },
+ "avg": {
+  "ast": 28.5,
+  "blk": 4.6,
+  "dreb": 27.4,
+  "fastBreakPts": 14.9,
+  "fgPct": 46.8,
+  "fga": 89.6,
+  "fgm": 42,
+  "ftPct": 72.7,
+  "fta": 24.6,
+  "ftm": 17.9,
+  "min": 0,
+  "oreb": 13.3,
+  "paintPts": 49.9,
+  "pf": 24.9,
+  "plusMinus": 0,
+  "pts": 113.4,
+  "ptsOffTov": 20.8,
+  "reb": 40.7,
+  "stl": 9.3,
+  "tov": 13.5,
+  "tpPct": 34.6,
+  "tpa": 33.5,
+  "tpm": 11.6
+ },
+ "form": [
+  {
+   "date": "2026-10-21T23:30Z",
+   "gameId": "401909837",
+   "home": true,
+   "margin": 43,
+   "opp": "CHI",
+   "opp_pts": 92,
+   "tor": 135,
+   "win": true
+  },
+  {
+   "date": "2026-10-23T23:00Z",
+   "gameId": "401909846",
+   "home": false,
+   "margin": 10,
+   "opp": "WSH",
+   "opp_pts": 102,
+   "tor": 112,
+   "win": true
+  },
+  {
+   "date": "2026-10-25T23:00Z",
+   "gameId": "401909864",
+   "home": false,
+   "margin": -23,
+   "opp": "MIN",
+   "opp_pts": 117,
+   "tor": 94,
+   "win": false
+  },
+  {
+   "date": "2026-10-28T23:30Z",
+   "gameId": "401909885",
+   "home": true,
+   "margin": 30,
+   "opp": "ORL",
+   "opp_pts": 99,
+   "tor": 129,
+   "win": true
+  },
+  {
+   "date": "2026-10-30T23:30Z",
+   "gameId": "401909281",
+   "home": true,
+   "margin": -7,
+   "opp": "ORL",
+   "opp_pts": 121,
+   "tor": 114,
+   "win": false
+  },
+  {
+   "date": "2026-11-02T02:00Z",
+   "gameId": "401909906",
+   "home": false,
+   "margin": -6,
+   "opp": "LAL",
+   "opp_pts": 131,
+   "tor": 125,
+   "win": false
+  },
+  {
+   "date": "2026-11-03T03:00Z",
+   "gameId": "401909920",
+   "home": false,
+   "margin": 7,
+   "opp": "LAC",
+   "opp_pts": 118,
+   "tor": 125,
+   "win": true
+  },
+  {
+   "date": "2026-11-05T02:00Z",
+   "gameId": "401909931",
+   "home": false,
+   "margin": -19,
+   "opp": "DEN",
+   "opp_pts": 128,
+   "tor": 109,
+   "win": false
+  },
+  {
+   "date": "2026-11-07T01:00Z",
+   "gameId": "401909292",
+   "home": false,
+   "margin": 14,
+   "opp": "MIL",
+   "opp_pts": 107,
+   "tor": 121,
+   "win": true
+  },
+  {
+   "date": "2026-11-10T00:30Z",
+   "gameId": "401909955",
+   "home": true,
+   "margin": -16,
+   "opp": "MEM",
+   "opp_pts": 118,
+   "tor": 102,
+   "win": false
+  },
+  {
+   "date": "2026-11-12T00:00Z",
+   "gameId": "401909968",
+   "home": true,
+   "margin": -5,
+   "opp": "BOS",
+   "opp_pts": 98,
+   "tor": 93,
+   "win": false
+  },
+  {
+   "date": "2026-11-13T00:00Z",
+   "gameId": "401909976",
+   "home": false,
+   "margin": -11,
+   "opp": "PHI",
+   "opp_pts": 123,
+   "tor": 112,
+   "win": false
+  },
+  {
+   "date": "2026-11-15T23:00Z",
+   "gameId": "401909990",
+   "home": true,
+   "margin": -4,
+   "opp": "NY",
+   "opp_pts": 112,
+   "tor": 108,
+   "win": false
+  },
+  {
+   "date": "2026-11-18T00:30Z",
+   "gameId": "401910002",
+   "home": true,
+   "margin": -9,
+   "opp": "NY",
+   "opp_pts": 111,
+   "tor": 102,
+   "win": false
+  },
+  {
+   "date": "2026-11-19T00:30Z",
+   "gameId": "401910012",
+   "home": true,
+   "margin": -4,
+   "opp": "WSH",
+   "opp_pts": 103,
+   "tor": 99,
+   "win": false
+  },
+  {
+   "date": "2026-11-21T00:30Z",
+   "gameId": "401909308",
+   "home": false,
+   "margin": 3,
+   "opp": "DET",
+   "opp_pts": 102,
+   "tor": 105,
+   "win": true
+  },
+  {
+   "date": "2026-11-24T00:30Z",
+   "gameId": "401910039",
+   "home": true,
+   "margin": -5,
+   "opp": "MIL",
+   "opp_pts": 116,
+   "tor": 111,
+   "win": false
+  },
+  {
+   "date": "2026-11-28T00:30Z",
+   "gameId": "401909329",
+   "home": true,
+   "margin": 24,
+   "opp": "BKN",
+   "opp_pts": 100,
+   "tor": 124,
+   "win": true
+  },
+  {
+   "date": "2026-11-29T23:00Z",
+   "gameId": "401910057",
+   "home": true,
+   "margin": 13,
+   "opp": "DEN",
+   "opp_pts": 105,
+   "tor": 118,
+   "win": true
+  },
+  {
+   "date": "2026-12-02T01:30Z",
+   "gameId": "401910072",
+   "home": false,
+   "margin": -5,
+   "opp": "HOU",
+   "opp_pts": 119,
+   "tor": 114,
+   "win": false
+  },
+  {
+   "date": "2026-12-03T01:00Z",
+   "gameId": "401910088",
+   "home": false,
+   "margin": -11,
+   "opp": "SA",
+   "opp_pts": 120,
+   "tor": 109,
+   "win": false
+  },
+  {
+   "date": "2026-12-08T00:30Z",
+   "gameId": "401937104",
+   "home": true,
+   "margin": 6,
+   "opp": "CHA",
+   "opp_pts": 111,
+   "tor": 117,
+   "win": true
+  },
+  {
+   "date": "2026-12-11T01:00Z",
+   "gameId": "401937112",
+   "home": false,
+   "margin": 11,
+   "opp": "MIL",
+   "opp_pts": 119,
+   "tor": 130,
+   "win": true
+  }
+ ],
+ "generatedAt": "2026-12-12T09:42:01Z",
+ "gp": 23,
+ "leaders": {
+  "ast": [
+   {
+    "id": "4395724",
+    "value": 7.4
+   },
+   {
+    "id": "4432241",
+    "value": 6.3
+   },
+   {
+    "id": "4433134",
+    "value": 5.6
+   },
+   {
+    "id": "4395625",
+    "value": 4.2
+   },
+   {
+    "id": "4684272",
+    "value": 2
+   },
+   {
+    "id": "3134908",
+    "value": 2
+   },
+   {
+    "id": "5093267",
+    "value": 1.6
+   },
+   {
+    "id": "2993874",
+    "value": 1.5
+   }
+  ],
+  "blk": [
+   {
+    "id": "4433134",
+    "value": 1.2
+   },
+   {
+    "id": "5093267",
+    "value": 1.1
+   },
+   {
+    "id": "4432586",
+    "value": 1
+   },
+   {
+    "id": "3134908",
+    "value": 0.9
+   },
+   {
+    "id": "6450",
+    "value": 0.5
+   },
+   {
+    "id": "4395625",
+    "value": 0.5
+   },
+   {
+    "id": "4431684",
+    "value": 0.5
+   },
+   {
+    "id": "2993874",
+    "value": 0.4
+   }
+  ],
+  "fgPct": [
+   {
+    "id": "3134908",
+    "value": 59.1
+   },
+   {
+    "id": "4702656",
+    "value": 56.7
+   },
+   {
+    "id": "4433134",
+    "value": 51.4
+   },
+   {
+    "id": "4431893",
+    "value": 49.7
+   },
+   {
+    "id": "4395625",
+    "value": 47.6
+   },
+   {
+    "id": "5093267",
+    "value": 46.7
+   },
+   {
+    "id": "5149115",
+    "value": 45.4
+   },
+   {
+    "id": "4395724",
+    "value": 41.5
+   }
+  ],
+  "ftPct": [
+   {
+    "id": "4395724",
+    "value": 81.8
+   },
+   {
+    "id": "5093267",
+    "value": 80
+   },
+   {
+    "id": "4432737",
+    "value": 80
+   },
+   {
+    "id": "4432241",
+    "value": 76.1
+   },
+   {
+    "id": "4684272",
+    "value": 73.6
+   },
+   {
+    "id": "4433134",
+    "value": 72.8
+   },
+   {
+    "id": "5149115",
+    "value": 72.4
+   },
+   {
+    "id": "3134908",
+    "value": 71.1
+   }
+  ],
+  "min": [
+   {
+    "id": "4433134",
+    "value": 35.4
+   },
+   {
+    "id": "4395625",
+    "value": 33.3
+   },
+   {
+    "id": "4395724",
+    "value": 32.6
+   },
+   {
+    "id": "4684272",
+    "value": 31.1
+   },
+   {
+    "id": "6450",
+    "value": 26
+   },
+   {
+    "id": "3134908",
+    "value": 25.7
+   },
+   {
+    "id": "5093267",
+    "value": 23.5
+   },
+   {
+    "id": "4432241",
+    "value": 23.4
+   }
+  ],
+  "plusMinus": [
+   {
+    "id": "6450",
+    "value": 3.5
+   },
+   {
+    "id": "5149115",
+    "value": 3
+   },
+   {
+    "id": "5093267",
+    "value": 2.9
+   },
+   {
+    "id": "4433134",
+    "value": 2.8
+   },
+   {
+    "id": "4432737",
+    "value": 1.9
+   },
+   {
+    "id": "4395724",
+    "value": 1.6
+   },
+   {
+    "id": "4431893",
+    "value": 1.2
+   },
+   {
+    "id": "4702656",
+    "value": 0.3
+   }
+  ],
+  "pts": [
+   {
+    "id": "4433134",
+    "value": 29
+   },
+   {
+    "id": "4395625",
+    "value": 20.6
+   },
+   {
+    "id": "6450",
+    "value": 19.5
+   },
+   {
+    "id": "4395724",
+    "value": 17.2
+   },
+   {
+    "id": "4684272",
+    "value": 11
+   },
+   {
+    "id": "5093267",
+    "value": 10
+   },
+   {
+    "id": "3134908",
+    "value": 9.9
+   },
+   {
+    "id": "4431893",
+    "value": 9.7
+   }
+  ],
+  "reb": [
+   {
+    "id": "3134908",
+    "value": 7.5
+   },
+   {
+    "id": "6450",
+    "value": 7.5
+   },
+   {
+    "id": "4433134",
+    "value": 6.6
+   },
+   {
+    "id": "4395625",
+    "value": 6.2
+   },
+   {
+    "id": "5093267",
+    "value": 5.1
+   },
+   {
+    "id": "4395724",
+    "value": 3.9
+   },
+   {
+    "id": "5149115",
+    "value": 3.8
+   },
+   {
+    "id": "4684272",
+    "value": 3.8
+   }
+  ],
+  "stl": [
+   {
+    "id": "6450",
+    "value": 3.5
+   },
+   {
+    "id": "4433134",
+    "value": 1.6
+   },
+   {
+    "id": "5093267",
+    "value": 1.4
+   },
+   {
+    "id": "4684272",
+    "value": 1.1
+   },
+   {
+    "id": "3134908",
+    "value": 1
+   },
+   {
+    "id": "4432241",
+    "value": 0.9
+   },
+   {
+    "id": "5149115",
+    "value": 0.9
+   },
+   {
+    "id": "4395724",
+    "value": 0.9
+   }
+  ],
+  "tpPct": [
+   {
+    "id": "4702656",
+    "value": 46.9
+   },
+   {
+    "id": "4431893",
+    "value": 44.2
+   },
+   {
+    "id": "4395724",
+    "value": 34.6
+   },
+   {
+    "id": "5149115",
+    "value": 34.4
+   },
+   {
+    "id": "4684272",
+    "value": 33.8
+   },
+   {
+    "id": "4432241",
+    "value": 31.1
+   },
+   {
+    "id": "4433134",
+    "value": 30
+   },
+   {
+    "id": "5093267",
+    "value": 29.4
+   }
+  ],
+  "tpm": [
+   {
+    "id": "4395724",
+    "value": 2.7
+   },
+   {
+    "id": "4431893",
+    "value": 2.2
+   },
+   {
+    "id": "4684272",
+    "value": 2.1
+   },
+   {
+    "id": "6450",
+    "value": 2
+   },
+   {
+    "id": "4395625",
+    "value": 1.5
+   },
+   {
+    "id": "4433134",
+    "value": 1.1
+   },
+   {
+    "id": "4432241",
+    "value": 1
+   },
+   {
+    "id": "5149115",
+    "value": 1
+   }
+  ]
+ },
+ "leagueRanks": {
+  "diff": {
+   "of": 30,
+   "rank": 13,
+   "value": 1.6
+  },
+  "oppg": {
+   "of": 30,
+   "rank": 14,
+   "value": 111.8
+  },
+  "pct": {
+   "of": 30,
+   "rank": 18,
+   "value": 0.435
+  },
+  "ppg": {
+   "of": 30,
+   "rank": 13,
+   "value": 113.4
+  }
+ },
+ "opp": {
+  "ast": 24.5,
+  "blk": 5,
+  "dreb": 30.9,
+  "fastBreakPts": 11.2,
+  "fgPct": 47.8,
+  "fga": 80.1,
+  "fgm": 38.3,
+  "ftPct": 80.9,
+  "fta": 28.4,
+  "ftm": 23,
+  "min": 0,
+  "oreb": 10.7,
+  "paintPts": 46.2,
+  "pf": 23,
+  "plusMinus": 0,
+  "pts": 111.8,
+  "ptsOffTov": 17.2,
+  "reb": 41.5,
+  "stl": 7.3,
+  "tov": 17.4,
+  "tpPct": 37.1,
+  "tpa": 32.9,
+  "tpm": 12.2
+ },
+ "quarters": {
+  "opp": [
+   27.3,
+   27.7,
+   29.9,
+   26.2
+  ],
+  "tor": [
+   28.5,
+   27.6,
+   28.5,
+   28.3
+  ]
+ },
+ "records": {
+  "bestPlayerGame": {
+   "date": "2026-12-08T00:30Z",
+   "gameId": "401937104",
+   "label": "117-111 vs CHA",
+   "line": "54 PTS, 7 REB, 7 AST",
+   "name": "Scottie Barnes",
+   "opp": "CHA",
+   "playerId": "4433134",
+   "value": 40.4
+  },
+  "biggestWin": {
+   "date": "2026-10-21T23:30Z",
+   "gameId": "401909837",
+   "label": "135-92 vs CHI",
+   "opp": "CHI",
+   "value": 43
+  },
+  "fewestAllowed": {
+   "date": "2026-10-21T23:30Z",
+   "gameId": "401909837",
+   "label": "135-92 vs CHI",
+   "opp": "CHI",
+   "value": 92
+  },
+  "mostPoints": {
+   "date": "2026-10-21T23:30Z",
+   "gameId": "401909837",
+   "label": "135-92 vs CHI",
+   "opp": "CHI",
+   "value": 135
+  },
+  "worstLoss": {
+   "date": "2026-10-25T23:00Z",
+   "gameId": "401909864",
+   "label": "94-117 @ MIN",
+   "opp": "MIN",
+   "value": -23
+  }
+ },
+ "schema": 1,
+ "splits": {
+  "blowout": {
+   "l": 3,
+   "w": 3
+  },
+  "byMonth": [
+   {
+    "l": 2,
+    "label": "Oct",
+    "month": "2026-10",
+    "oppg": 106.2,
+    "ppg": 116.8,
+    "w": 3
+   },
+   {
+    "l": 9,
+    "label": "Nov",
+    "month": "2026-11",
+    "oppg": 112.3,
+    "ppg": 111,
+    "w": 5
+   },
+   {
+    "l": 2,
+    "label": "Dec",
+    "month": "2026-12",
+    "oppg": 117.3,
+    "ppg": 117.5,
+    "w": 2
+   }
+  ],
+  "close": {
+   "l": 5,
+   "w": 1
+  },
+  "cup": {
+   "l": 1,
+   "w": 3
+  },
+  "east": {
+   "l": 7,
+   "w": 8
+  },
+  "home": {
+   "l": 7,
+   "w": 5
+  },
+  "overtime": {
+   "l": 1,
+   "w": 0
+  },
+  "road": {
+   "l": 6,
+   "w": 5
+  },
+  "west": {
+   "l": 6,
+   "w": 2
+  }
+ },
+ "streaks": {
+  "current": "W2",
+  "longestLoss": 6,
+  "longestWin": 2
+ }
+}

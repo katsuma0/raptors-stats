@@ -289,6 +289,11 @@
   box-shadow: none;
   animation: none;
 }
+@media (max-width: 1599px) {
+  .nav__status .long {
+    display: none;
+  }
+}
 @media (max-width: 1179px) {
   .nav__links {
     display: none;
@@ -316,9 +321,6 @@
   }
   .nav__status > * {
     transform: none;
-  }
-  .nav__status .long {
-    display: none;
   }
   /* the top bar steps aside while reading down a phone screen; the tab bar stays */
   .is-scrolling-down .nav {

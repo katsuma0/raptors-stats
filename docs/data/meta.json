@@ -1,0 +1,55 @@
+{
+ "counts": {
+  "played": 23,
+  "remaining": 59,
+  "total": 82
+ },
+ "generatedAt": "2026-12-12T09:42:01Z",
+ "highlights": {
+  "channelUrl": "https://www.youtube.com/channel/UCYBFE432C2AmNRDGEXE4uVg",
+  "raptorsUploadsPlaylist": "UULFYBFE432C2AmNRDGEXE4uVg"
+ },
+ "lastGameId": "401937112",
+ "nextGameId": "401910099",
+ "record": {
+  "conf": "8-7",
+  "diff": 1.6,
+  "div": "1-4",
+  "gb": "7",
+  "home": "5-7",
+  "l10": "5-5",
+  "losses": 13,
+  "oppg": 111.8,
+  "pct": 0.435,
+  "ppg": 113.4,
+  "road": "5-6",
+  "seed": 8,
+  "standingSummary": "4th in Atlantic Division",
+  "streak": "W2",
+  "wins": 10
+ },
+ "schema": 1,
+ "season": {
+  "display": "2026-27",
+  "type": 2,
+  "typeName": "Regular Season",
+  "year": 2027
+ },
+ "siteUrl": "",
+ "team": {
+  "abbr": "TOR",
+  "altColor": "000000",
+  "coach": "Darko Rajakovic",
+  "color": "d91244",
+  "id": "28",
+  "location": "Toronto",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
+  "name": "Toronto Raptors",
+  "short": "Raptors",
+  "venue": "Scotiabank Arena"
+ },
+ "updatePolicy": {
+  "finalPassHours": 10,
+  "settleMinutes": 105
+ }
+}

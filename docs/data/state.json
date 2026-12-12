@@ -1,0 +1,233 @@
+{
+ "games": {
+  "401902644": {
+   "done": true,
+   "endedAt": "2026-10-04T01:35:00Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401902645": {
+   "done": true,
+   "endedAt": "2026-10-11T01:14:15Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401908944": {
+   "done": true,
+   "endedAt": "2026-10-14T01:32:58Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401908945": {
+   "done": true,
+   "endedAt": "2026-10-16T02:13:37Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401908946": {
+   "done": true,
+   "endedAt": "2026-10-17T01:50:20Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401909281": {
+   "done": true,
+   "endedAt": "2026-10-31T02:08:15Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401909292": {
+   "done": true,
+   "endedAt": "2026-11-07T03:35:37Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401909308": {
+   "done": true,
+   "endedAt": "2026-11-21T03:07:59Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401909329": {
+   "done": true,
+   "endedAt": "2026-11-28T03:01:25Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401909837": {
+   "done": true,
+   "endedAt": "2026-10-22T02:23:01Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401909846": {
+   "done": true,
+   "endedAt": "2026-10-24T01:39:02Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401909864": {
+   "done": true,
+   "endedAt": "2026-10-26T01:35:43Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401909885": {
+   "done": true,
+   "endedAt": "2026-10-29T01:59:56Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401909906": {
+   "done": true,
+   "endedAt": "2026-11-02T04:31:20Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401909920": {
+   "done": true,
+   "endedAt": "2026-11-03T05:56:50Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401909931": {
+   "done": true,
+   "endedAt": "2026-11-05T04:21:54Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401909955": {
+   "done": true,
+   "endedAt": "2026-11-10T02:52:59Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401909968": {
+   "done": true,
+   "endedAt": "2026-11-12T02:39:08Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401909976": {
+   "done": true,
+   "endedAt": "2026-11-13T02:27:12Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401909990": {
+   "done": true,
+   "endedAt": "2026-11-16T01:58:25Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401910002": {
+   "done": true,
+   "endedAt": "2026-11-18T02:56:17Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401910012": {
+   "done": true,
+   "endedAt": "2026-11-19T02:58:27Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401910039": {
+   "done": true,
+   "endedAt": "2026-11-24T03:03:58Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401910057": {
+   "done": true,
+   "endedAt": "2026-11-30T01:28:38Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401910072": {
+   "done": true,
+   "endedAt": "2026-12-02T04:00:05Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401910088": {
+   "done": true,
+   "endedAt": "2026-12-03T03:35:16Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401937104": {
+   "done": true,
+   "endedAt": "2026-12-08T03:11:30Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  },
+  "401937112": {
+   "done": true,
+   "endedAt": "2026-12-11T03:30:55Z",
+   "firstFinalAt": "2026-12-12T09:42:01Z",
+   "lastScrapedAt": "2026-12-12T09:42:01Z",
+   "passes": 1,
+   "settled": true
+  }
+ },
+ "lastFullRefreshAt": "2026-12-12T09:42:01Z",
+ "lastHeartbeatAt": "2026-12-12T09:42:01Z",
+ "lastSuccessAt": "2026-12-12T09:42:01Z",
+ "schema": 1,
+ "seasonYear": 2027
+}

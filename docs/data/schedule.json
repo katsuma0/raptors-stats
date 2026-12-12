@@ -1,0 +1,4583 @@
+{
+ "games": [
+  {
+   "broadcasts": [
+    "NBA TV"
+   ],
+   "countsForStats": false,
+   "date": "2026-10-03T23:00Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": true,
+   "id": "401902644",
+   "leaders": {
+    "ast": {
+     "id": "4432241",
+     "name": "Jamal Shead",
+     "value": 7
+    },
+    "pts": {
+     "id": "4395625",
+     "name": "RJ Barrett",
+     "value": 15
+    },
+    "reb": {
+     "id": "5093267",
+     "name": "Collin Murray-Boyles",
+     "value": 9
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401902644/heat-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Heat%20game%20highlights%20October%203%2C%202026"
+   },
+   "neutral": false,
+   "note": "NBA Canada Games 2026",
+   "opp": {
+    "abbr": "MIA",
+    "altColor": "000000",
+    "color": "98002e",
+    "id": "14",
+    "location": "Miami",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+    "name": "Miami Heat",
+    "short": "Heat"
+   },
+   "recordAfter": "0-1",
+   "result": {
+    "margin": -24,
+    "opp": 129,
+    "ot": 0,
+    "tor": 105,
+    "win": false
+   },
+   "seasonType": 1,
+   "seasonTypeName": "Preseason",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Quebec City",
+    "name": "Videotron Centre",
+    "state": "PQ"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": false,
+   "date": "2026-10-10T22:30Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": true,
+   "id": "401902645",
+   "leaders": {
+    "ast": {
+     "id": "4395625",
+     "name": "RJ Barrett",
+     "value": 5
+    },
+    "pts": {
+     "id": "4395625",
+     "name": "RJ Barrett",
+     "value": 20
+    },
+    "reb": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 10
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401902645/clippers-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Clippers%20game%20highlights%20October%2010%2C%202026"
+   },
+   "neutral": false,
+   "note": "NBA Canada Games 2026",
+   "opp": {
+    "abbr": "LAC",
+    "altColor": "c8102e",
+    "color": "12173f",
+    "id": "12",
+    "location": "LA",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
+    "name": "LA Clippers",
+    "short": "Clippers"
+   },
+   "recordAfter": "1-1",
+   "result": {
+    "margin": 8,
+    "opp": 106,
+    "ot": 0,
+    "tor": 114,
+    "win": true
+   },
+   "seasonType": 1,
+   "seasonTypeName": "Preseason",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Vancouver",
+    "name": "Rogers Arena",
+    "state": "BC"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": false,
+   "date": "2026-10-13T23:00Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": true,
+   "id": "401908944",
+   "leaders": {
+    "ast": {
+     "id": "4395724",
+     "name": "Immanuel Quickley",
+     "value": 6
+    },
+    "pts": {
+     "id": "6450",
+     "name": "Kawhi Leonard",
+     "value": 21
+    },
+    "reb": {
+     "id": "5093267",
+     "name": "Collin Murray-Boyles",
+     "value": 9
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401908944/knicks-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Knicks%20game%20highlights%20October%2013%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "NY",
+    "altColor": "f58426",
+    "color": "1d428a",
+    "id": "18",
+    "location": "New York",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+    "name": "New York Knicks",
+    "short": "Knicks"
+   },
+   "recordAfter": "2-1",
+   "result": {
+    "margin": 50,
+    "opp": 98,
+    "ot": 0,
+    "tor": 148,
+    "win": true
+   },
+   "seasonType": 1,
+   "seasonTypeName": "Preseason",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": false,
+   "date": "2026-10-15T23:30Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": false,
+   "id": "401908945",
+   "leaders": {
+    "ast": {
+     "id": "4395724",
+     "name": "Immanuel Quickley",
+     "value": 7
+    },
+    "pts": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 23
+    },
+    "reb": {
+     "id": "4395625",
+     "name": "RJ Barrett",
+     "value": 8
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401908945/raptors-knicks",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Knicks%20game%20highlights%20October%2015%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "NY",
+    "altColor": "f58426",
+    "color": "1d428a",
+    "id": "18",
+    "location": "New York",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+    "name": "New York Knicks",
+    "short": "Knicks"
+   },
+   "recordAfter": "2-2",
+   "result": {
+    "margin": -2,
+    "opp": 122,
+    "ot": 0,
+    "tor": 120,
+    "win": false
+   },
+   "seasonType": 1,
+   "seasonTypeName": "Preseason",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "New York",
+    "name": "Madison Square Garden",
+    "state": "NY"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": false,
+   "date": "2026-10-16T23:00Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": false,
+   "id": "401908946",
+   "leaders": {
+    "ast": {
+     "id": "4432737",
+     "name": "Jaden Bradley",
+     "value": 5
+    },
+    "pts": {
+     "id": "4397784",
+     "name": "Malachi Smith",
+     "value": 24
+    },
+    "reb": {
+     "id": "5149115",
+     "name": "Allen Graves",
+     "value": 8
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401908946/raptors-pistons",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Pistons%20game%20highlights%20October%2016%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "DET",
+    "altColor": "c8102e",
+    "color": "1d428a",
+    "id": "8",
+    "location": "Detroit",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+    "name": "Detroit Pistons",
+    "short": "Pistons"
+   },
+   "recordAfter": "2-3",
+   "result": {
+    "margin": -4,
+    "opp": 129,
+    "ot": 0,
+    "tor": 125,
+    "win": false
+   },
+   "seasonType": 1,
+   "seasonTypeName": "Preseason",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Detroit",
+    "name": "Little Caesars Arena",
+    "state": "MI"
+   }
+  },
+  {
+   "broadcasts": [
+    "NBA League Pass"
+   ],
+   "countsForStats": true,
+   "date": "2026-10-21T23:30Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": true,
+   "id": "401909837",
+   "leaders": {
+    "ast": {
+     "id": "4395724",
+     "name": "Immanuel Quickley",
+     "value": 7
+    },
+    "pts": {
+     "id": "6450",
+     "name": "Kawhi Leonard",
+     "value": 23
+    },
+    "reb": {
+     "id": "5093267",
+     "name": "Collin Murray-Boyles",
+     "value": 8
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401909837/bulls-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Bulls%20game%20highlights%20October%2021%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "CHI",
+    "altColor": "000000",
+    "color": "ce1141",
+    "id": "4",
+    "location": "Chicago",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+    "name": "Chicago Bulls",
+    "short": "Bulls"
+   },
+   "recordAfter": "1-0",
+   "result": {
+    "margin": 43,
+    "opp": 92,
+    "ot": 0,
+    "tor": 135,
+    "win": true
+   },
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "MNMT",
+    "NBA League Pass"
+   ],
+   "countsForStats": true,
+   "date": "2026-10-23T23:00Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": false,
+   "id": "401909846",
+   "leaders": {
+    "ast": {
+     "id": "4395724",
+     "name": "Immanuel Quickley",
+     "value": 6
+    },
+    "pts": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 28
+    },
+    "reb": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 14
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401909846/raptors-wizards",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Wizards%20game%20highlights%20October%2023%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "WSH",
+    "altColor": "002b5c",
+    "color": "e31837",
+    "id": "27",
+    "location": "Washington",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+    "name": "Washington Wizards",
+    "short": "Wizards"
+   },
+   "recordAfter": "2-0",
+   "result": {
+    "margin": 10,
+    "opp": 102,
+    "ot": 0,
+    "tor": 112,
+    "win": true
+   },
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Washington",
+    "name": "Capital One Arena",
+    "state": "DC"
+   }
+  },
+  {
+   "broadcasts": [
+    "NBA TV",
+    "DAZN MIN"
+   ],
+   "countsForStats": true,
+   "date": "2026-10-25T23:00Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": false,
+   "id": "401909864",
+   "leaders": {
+    "ast": {
+     "id": "5149115",
+     "name": "Allen Graves",
+     "value": 4
+    },
+    "pts": {
+     "id": "4684272",
+     "name": "Ja'Kobe Walter",
+     "value": 22
+    },
+    "reb": {
+     "id": "5093267",
+     "name": "Collin Murray-Boyles",
+     "value": 7
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401909864/raptors-timberwolves",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Timberwolves%20game%20highlights%20October%2025%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "MIN",
+    "altColor": "79bc43",
+    "color": "266092",
+    "id": "16",
+    "location": "Minnesota",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
+    "name": "Minnesota Timberwolves",
+    "short": "Timberwolves"
+   },
+   "recordAfter": "2-1",
+   "result": {
+    "margin": -23,
+    "opp": 117,
+    "ot": 0,
+    "tor": 94,
+    "win": false
+   },
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Minneapolis",
+    "name": "Target Center",
+    "state": "MN"
+   }
+  },
+  {
+   "broadcasts": [
+    "NBA League Pass"
+   ],
+   "countsForStats": true,
+   "date": "2026-10-28T23:30Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": true,
+   "id": "401909885",
+   "leaders": {
+    "ast": {
+     "id": "4395724",
+     "name": "Immanuel Quickley",
+     "value": 7
+    },
+    "pts": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 28
+    },
+    "reb": {
+     "id": "4431684",
+     "name": "Trayce Jackson-Davis",
+     "value": 11
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401909885/magic-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Magic%20game%20highlights%20October%2028%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "ORL",
+    "altColor": "9ca0a3",
+    "color": "0150b5",
+    "id": "19",
+    "location": "Orlando",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+    "name": "Orlando Magic",
+    "short": "Magic"
+   },
+   "recordAfter": "3-1",
+   "result": {
+    "margin": 30,
+    "opp": 99,
+    "ot": 0,
+    "tor": 129,
+    "win": true
+   },
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "NBA League Pass"
+   ],
+   "countsForStats": true,
+   "date": "2026-10-30T23:30Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": true,
+   "id": "401909281",
+   "leaders": {
+    "ast": {
+     "id": "4395724",
+     "name": "Immanuel Quickley",
+     "value": 8
+    },
+    "pts": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 41
+    },
+    "reb": {
+     "id": "3134908",
+     "name": "Jakob Poeltl",
+     "value": 11
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401909281/magic-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Magic%20game%20highlights%20October%2030%2C%202026"
+   },
+   "neutral": false,
+   "note": "NBA Cup - Group Play",
+   "opp": {
+    "abbr": "ORL",
+    "altColor": "9ca0a3",
+    "color": "0150b5",
+    "id": "19",
+    "location": "Orlando",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+    "name": "Orlando Magic",
+    "short": "Magic"
+   },
+   "recordAfter": "3-2",
+   "result": {
+    "margin": -7,
+    "opp": 121,
+    "ot": 0,
+    "tor": 114,
+    "win": false
+   },
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "NBA League Pass",
+    "Spectrum Sports Net",
+    "Spectrum Sports Net +"
+   ],
+   "countsForStats": true,
+   "date": "2026-11-02T02:00Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": false,
+   "id": "401909906",
+   "leaders": {
+    "ast": {
+     "id": "4395724",
+     "name": "Immanuel Quickley",
+     "value": 7
+    },
+    "pts": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 29
+    },
+    "reb": {
+     "id": "4395625",
+     "name": "RJ Barrett",
+     "value": 10
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401909906/raptors-lakers",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Lakers%20game%20highlights%20November%201%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "LAL",
+    "altColor": "fdb927",
+    "color": "552583",
+    "id": "13",
+    "location": "Los Angeles",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+    "name": "Los Angeles Lakers",
+    "short": "Lakers"
+   },
+   "recordAfter": "3-3",
+   "result": {
+    "margin": -6,
+    "opp": 131,
+    "ot": 0,
+    "tor": 125,
+    "win": false
+   },
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Los Angeles",
+    "name": "crypto.com Arena",
+    "state": "CA"
+   }
+  },
+  {
+   "broadcasts": [
+    "NBA League Pass",
+    "KTLA",
+    "ClipperVision"
+   ],
+   "countsForStats": true,
+   "date": "2026-11-03T03:00Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": false,
+   "id": "401909920",
+   "leaders": {
+    "ast": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 8
+    },
+    "pts": {
+     "id": "4395724",
+     "name": "Immanuel Quickley",
+     "value": 27
+    },
+    "reb": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 15
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401909920/raptors-clippers",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Clippers%20game%20highlights%20November%202%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "LAC",
+    "altColor": "c8102e",
+    "color": "12173f",
+    "id": "12",
+    "location": "LA",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
+    "name": "LA Clippers",
+    "short": "Clippers"
+   },
+   "recordAfter": "4-3",
+   "result": {
+    "margin": 7,
+    "opp": 118,
+    "ot": 0,
+    "tor": 125,
+    "win": true
+   },
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Inglewood",
+    "name": "Intuit Dome",
+    "state": "CA"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2026-11-05T02:00Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": false,
+   "id": "401909931",
+   "leaders": {
+    "ast": {
+     "id": "4395724",
+     "name": "Immanuel Quickley",
+     "value": 7
+    },
+    "pts": {
+     "id": "4395625",
+     "name": "RJ Barrett",
+     "value": 22
+    },
+    "reb": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 6
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401909931/raptors-nuggets",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Nuggets%20game%20highlights%20November%204%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "DEN",
+    "altColor": "fec524",
+    "color": "0e2240",
+    "id": "7",
+    "location": "Denver",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+    "name": "Denver Nuggets",
+    "short": "Nuggets"
+   },
+   "recordAfter": "4-4",
+   "result": {
+    "margin": -19,
+    "opp": 128,
+    "ot": 0,
+    "tor": 109,
+    "win": false
+   },
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Denver",
+    "name": "Ball Arena",
+    "state": "CO"
+   }
+  },
+  {
+   "broadcasts": [
+    "MyMi",
+    "Bucks App"
+   ],
+   "countsForStats": true,
+   "date": "2026-11-07T01:00Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": false,
+   "id": "401909292",
+   "leaders": {
+    "ast": {
+     "id": "4432241",
+     "name": "Jamal Shead",
+     "value": 16
+    },
+    "pts": {
+     "id": "4395625",
+     "name": "RJ Barrett",
+     "value": 27
+    },
+    "reb": {
+     "id": "3134908",
+     "name": "Jakob Poeltl",
+     "value": 11
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401909292/raptors-bucks",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Bucks%20game%20highlights%20November%206%2C%202026"
+   },
+   "neutral": false,
+   "note": "NBA Cup - Group Play",
+   "opp": {
+    "abbr": "MIL",
+    "altColor": "eee1c6",
+    "color": "00471b",
+    "id": "15",
+    "location": "Milwaukee",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+    "name": "Milwaukee Bucks",
+    "short": "Bucks"
+   },
+   "recordAfter": "5-4",
+   "result": {
+    "margin": 14,
+    "opp": 107,
+    "ot": 0,
+    "tor": 121,
+    "win": true
+   },
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Milwaukee",
+    "name": "Fiserv Forum",
+    "state": "WI"
+   }
+  },
+  {
+   "broadcasts": [
+    "DAZN MEM"
+   ],
+   "countsForStats": true,
+   "date": "2026-11-10T00:30Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": true,
+   "id": "401909955",
+   "leaders": {
+    "ast": {
+     "id": "4432241",
+     "name": "Jamal Shead",
+     "value": 11
+    },
+    "pts": {
+     "id": "4432241",
+     "name": "Jamal Shead",
+     "value": 20
+    },
+    "reb": {
+     "id": "3134908",
+     "name": "Jakob Poeltl",
+     "value": 7
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401909955/grizzlies-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Grizzlies%20game%20highlights%20November%209%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "MEM",
+    "altColor": "12173f",
+    "color": "5d76a9",
+    "id": "29",
+    "location": "Memphis",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+    "name": "Memphis Grizzlies",
+    "short": "Grizzlies"
+   },
+   "recordAfter": "5-5",
+   "result": {
+    "margin": -16,
+    "opp": 118,
+    "ot": 0,
+    "tor": 102,
+    "win": false
+   },
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2026-11-12T00:00Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": true,
+   "id": "401909968",
+   "leaders": {
+    "ast": {
+     "id": "4395625",
+     "name": "RJ Barrett",
+     "value": 7
+    },
+    "pts": {
+     "id": "4684272",
+     "name": "Ja'Kobe Walter",
+     "value": 17
+    },
+    "reb": {
+     "id": "3134908",
+     "name": "Jakob Poeltl",
+     "value": 9
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401909968/celtics-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Celtics%20game%20highlights%20November%2011%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "BOS",
+    "altColor": "ffffff",
+    "color": "008348",
+    "id": "2",
+    "location": "Boston",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+    "name": "Boston Celtics",
+    "short": "Celtics"
+   },
+   "recordAfter": "5-6",
+   "result": {
+    "margin": -5,
+    "opp": 98,
+    "ot": 0,
+    "tor": 93,
+    "win": false
+   },
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2026-11-13T00:00Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": false,
+   "id": "401909976",
+   "leaders": {
+    "ast": {
+     "id": "4395724",
+     "name": "Immanuel Quickley",
+     "value": 6
+    },
+    "pts": {
+     "id": "4395625",
+     "name": "RJ Barrett",
+     "value": 31
+    },
+    "reb": {
+     "id": "4395625",
+     "name": "RJ Barrett",
+     "value": 14
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401909976/raptors-76ers",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%2076ers%20game%20highlights%20November%2012%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "PHI",
+    "altColor": "e01234",
+    "color": "1d428a",
+    "id": "20",
+    "location": "Philadelphia",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+    "name": "Philadelphia 76ers",
+    "short": "76ers"
+   },
+   "recordAfter": "5-7",
+   "result": {
+    "margin": -11,
+    "opp": 123,
+    "ot": 0,
+    "tor": 112,
+    "win": false
+   },
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Philadelphia",
+    "name": "Xfinity Mobile Arena",
+    "state": "PA"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2026-11-15T23:00Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": true,
+   "id": "401909990",
+   "leaders": {
+    "ast": {
+     "id": "4395625",
+     "name": "RJ Barrett",
+     "value": 6
+    },
+    "pts": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 30
+    },
+    "reb": {
+     "id": "5093267",
+     "name": "Collin Murray-Boyles",
+     "value": 13
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401909990/knicks-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Knicks%20game%20highlights%20November%2015%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "NY",
+    "altColor": "f58426",
+    "color": "1d428a",
+    "id": "18",
+    "location": "New York",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+    "name": "New York Knicks",
+    "short": "Knicks"
+   },
+   "recordAfter": "5-8",
+   "result": {
+    "margin": -4,
+    "opp": 112,
+    "ot": 1,
+    "tor": 108,
+    "win": false
+   },
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final/OT",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2026-11-18T00:30Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": true,
+   "id": "401910002",
+   "leaders": {
+    "ast": {
+     "id": "4395724",
+     "name": "Immanuel Quickley",
+     "value": 7
+    },
+    "pts": {
+     "id": "4684272",
+     "name": "Ja'Kobe Walter",
+     "value": 25
+    },
+    "reb": {
+     "id": "3134908",
+     "name": "Jakob Poeltl",
+     "value": 6
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910002/knicks-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Knicks%20game%20highlights%20November%2017%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "NY",
+    "altColor": "f58426",
+    "color": "1d428a",
+    "id": "18",
+    "location": "New York",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+    "name": "New York Knicks",
+    "short": "Knicks"
+   },
+   "recordAfter": "5-9",
+   "result": {
+    "margin": -9,
+    "opp": 111,
+    "ot": 0,
+    "tor": 102,
+    "win": false
+   },
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "MNMT"
+   ],
+   "countsForStats": true,
+   "date": "2026-11-19T00:30Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": true,
+   "id": "401910012",
+   "leaders": {
+    "ast": {
+     "id": "4684272",
+     "name": "Ja'Kobe Walter",
+     "value": 6
+    },
+    "pts": {
+     "id": "4395724",
+     "name": "Immanuel Quickley",
+     "value": 24
+    },
+    "reb": {
+     "id": "3134908",
+     "name": "Jakob Poeltl",
+     "value": 9
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910012/wizards-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Wizards%20game%20highlights%20November%2018%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "WSH",
+    "altColor": "002b5c",
+    "color": "e31837",
+    "id": "27",
+    "location": "Washington",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+    "name": "Washington Wizards",
+    "short": "Wizards"
+   },
+   "recordAfter": "5-10",
+   "result": {
+    "margin": -4,
+    "opp": 103,
+    "ot": 0,
+    "tor": 99,
+    "win": false
+   },
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "Prime Video"
+   ],
+   "countsForStats": true,
+   "date": "2026-11-21T00:30Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": false,
+   "id": "401909308",
+   "leaders": {
+    "ast": {
+     "id": "4395724",
+     "name": "Immanuel Quickley",
+     "value": 10
+    },
+    "pts": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 29
+    },
+    "reb": {
+     "id": "5149115",
+     "name": "Allen Graves",
+     "value": 10
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401909308/raptors-pistons",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Pistons%20game%20highlights%20November%2020%2C%202026"
+   },
+   "neutral": false,
+   "note": "NBA Cup - Group Play",
+   "opp": {
+    "abbr": "DET",
+    "altColor": "c8102e",
+    "color": "1d428a",
+    "id": "8",
+    "location": "Detroit",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+    "name": "Detroit Pistons",
+    "short": "Pistons"
+   },
+   "recordAfter": "6-10",
+   "result": {
+    "margin": 3,
+    "opp": 102,
+    "ot": 0,
+    "tor": 105,
+    "win": true
+   },
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Detroit",
+    "name": "Little Caesars Arena",
+    "state": "MI"
+   }
+  },
+  {
+   "broadcasts": [
+    "MyMi",
+    "Bucks App"
+   ],
+   "countsForStats": true,
+   "date": "2026-11-24T00:30Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": true,
+   "id": "401910039",
+   "leaders": {
+    "ast": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 8
+    },
+    "pts": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 31
+    },
+    "reb": {
+     "id": "3134908",
+     "name": "Jakob Poeltl",
+     "value": 10
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910039/bucks-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Bucks%20game%20highlights%20November%2023%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "MIL",
+    "altColor": "eee1c6",
+    "color": "00471b",
+    "id": "15",
+    "location": "Milwaukee",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+    "name": "Milwaukee Bucks",
+    "short": "Bucks"
+   },
+   "recordAfter": "6-11",
+   "result": {
+    "margin": -5,
+    "opp": 116,
+    "ot": 0,
+    "tor": 111,
+    "win": false
+   },
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "DAZN (YES)"
+   ],
+   "countsForStats": true,
+   "date": "2026-11-28T00:30Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": true,
+   "id": "401909329",
+   "leaders": {
+    "ast": {
+     "id": "4395724",
+     "name": "Immanuel Quickley",
+     "value": 14
+    },
+    "pts": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 34
+    },
+    "reb": {
+     "id": "4395724",
+     "name": "Immanuel Quickley",
+     "value": 10
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401909329/nets-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Nets%20game%20highlights%20November%2027%2C%202026"
+   },
+   "neutral": false,
+   "note": "NBA Cup - Group Play",
+   "opp": {
+    "abbr": "BKN",
+    "altColor": "ffffff",
+    "color": "000000",
+    "id": "17",
+    "location": "Brooklyn",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
+    "name": "Brooklyn Nets",
+    "short": "Nets"
+   },
+   "recordAfter": "7-11",
+   "result": {
+    "margin": 24,
+    "opp": 100,
+    "ot": 0,
+    "tor": 124,
+    "win": true
+   },
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2026-11-29T23:00Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": true,
+   "id": "401910057",
+   "leaders": {
+    "ast": {
+     "id": "4395724",
+     "name": "Immanuel Quickley",
+     "value": 14
+    },
+    "pts": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 41
+    },
+    "reb": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 10
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910057/nuggets-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Nuggets%20game%20highlights%20November%2029%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "DEN",
+    "altColor": "fec524",
+    "color": "0e2240",
+    "id": "7",
+    "location": "Denver",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+    "name": "Denver Nuggets",
+    "short": "Nuggets"
+   },
+   "recordAfter": "8-11",
+   "result": {
+    "margin": 13,
+    "opp": 105,
+    "ot": 0,
+    "tor": 118,
+    "win": true
+   },
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2026-12-02T01:30Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": false,
+   "id": "401910072",
+   "leaders": {
+    "ast": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 9
+    },
+    "pts": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 39
+    },
+    "reb": {
+     "id": "3134908",
+     "name": "Jakob Poeltl",
+     "value": 8
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910072/raptors-rockets",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Rockets%20game%20highlights%20December%201%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "HOU",
+    "altColor": "000000",
+    "color": "ce0e2d",
+    "id": "10",
+    "location": "Houston",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
+    "name": "Houston Rockets",
+    "short": "Rockets"
+   },
+   "recordAfter": "8-12",
+   "result": {
+    "margin": -5,
+    "opp": 119,
+    "ot": 0,
+    "tor": 114,
+    "win": false
+   },
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Houston",
+    "name": "Toyota Center (Houston)",
+    "state": "TX"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2026-12-03T01:00Z",
+   "hasDetail": true,
+   "highlights": [],
+   "home": false,
+   "id": "401910088",
+   "leaders": {
+    "ast": {
+     "id": "4432241",
+     "name": "Jamal Shead",
+     "value": 9
+    },
+    "pts": {
+     "id": "5149115",
+     "name": "Allen Graves",
+     "value": 25
+    },
+    "reb": {
+     "id": "3134908",
+     "name": "Jakob Poeltl",
+     "value": 10
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910088/raptors-spurs",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Spurs%20game%20highlights%20December%202%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "SA",
+    "altColor": "c4ced4",
+    "color": "000000",
+    "id": "24",
+    "location": "San Antonio",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+    "name": "San Antonio Spurs",
+    "short": "Spurs"
+   },
+   "recordAfter": "8-13",
+   "result": {
+    "margin": -11,
+    "opp": 120,
+    "ot": 0,
+    "tor": 109,
+    "win": false
+   },
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "San Antonio",
+    "name": "Frost Bank Center",
+    "state": "TX"
+   }
+  },
+  {
+   "broadcasts": [
+    "NBA League Pass"
+   ],
+   "countsForStats": true,
+   "date": "2026-12-08T00:30Z",
+   "hasDetail": true,
+   "highlights": [
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401937104",
+     "id": "xu2H6LYcLg8",
+     "kind": "game",
+     "provider": "youtube",
+     "publishedAt": "2026-12-08T03:41:15Z",
+     "thumb": "https://i.ytimg.com/vi/xu2H6LYcLg8/hqdefault.jpg",
+     "title": "Raptors vs Hornets Game Highlights | December 07, 2026",
+     "url": "https://www.youtube.com/watch?v=xu2H6LYcLg8"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401937104",
+     "id": "lCcK0mnZ_ZY",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-08T05:20:59Z",
+     "thumb": "https://i.ytimg.com/vi/lCcK0mnZ_ZY/hqdefault.jpg",
+     "title": "Darko Rajakovic | Post Game vs Charlotte Hornets | December 07, 2026",
+     "url": "https://www.youtube.com/watch?v=lCcK0mnZ_ZY"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401937104",
+     "id": "13y3E6BajDI",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-08T05:21:12Z",
+     "thumb": "https://i.ytimg.com/vi/13y3E6BajDI/hqdefault.jpg",
+     "title": "Scottie Barnes | Post Game vs Charlotte Hornets | December 07, 2026",
+     "url": "https://www.youtube.com/watch?v=13y3E6BajDI"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401937104",
+     "id": "3G7pP-EY75w",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-08T05:33:58Z",
+     "thumb": "https://i.ytimg.com/vi/3G7pP-EY75w/hqdefault.jpg",
+     "title": "Toronto Raptors Full Media Availability | Post Game vs Charlotte Hornets | December 07, 2026",
+     "url": "https://www.youtube.com/watch?v=3G7pP-EY75w"
+    }
+   ],
+   "home": true,
+   "id": "401937104",
+   "leaders": {
+    "ast": {
+     "id": "4395724",
+     "name": "Immanuel Quickley",
+     "value": 10
+    },
+    "pts": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 54
+    },
+    "reb": {
+     "id": "3134908",
+     "name": "Jakob Poeltl",
+     "value": 10
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401937104/hornets-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Hornets%20game%20highlights%20December%207%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "CHA",
+    "altColor": "1d1060",
+    "color": "008ca8",
+    "id": "30",
+    "location": "Charlotte",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+    "name": "Charlotte Hornets",
+    "short": "Hornets"
+   },
+   "recordAfter": "9-13",
+   "result": {
+    "margin": 6,
+    "opp": 111,
+    "ot": 0,
+    "tor": 117,
+    "win": true
+   },
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "MyMi",
+    "Bucks App"
+   ],
+   "countsForStats": true,
+   "date": "2026-12-11T01:00Z",
+   "hasDetail": true,
+   "highlights": [
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401937112",
+     "id": "eWZk8ih0dvo",
+     "kind": "game",
+     "provider": "youtube",
+     "publishedAt": "2026-12-11T03:56:15Z",
+     "thumb": "https://i.ytimg.com/vi/eWZk8ih0dvo/hqdefault.jpg",
+     "title": "Raptors vs Bucks Game Highlights | December 10, 2026",
+     "url": "https://www.youtube.com/watch?v=eWZk8ih0dvo"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401937112",
+     "id": "Rzoijw9yEsk",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-11T05:14:27Z",
+     "thumb": "https://i.ytimg.com/vi/Rzoijw9yEsk/hqdefault.jpg",
+     "title": "Darko Rajakovic | Post Game vs Milwaukee Bucks | December 10, 2026",
+     "url": "https://www.youtube.com/watch?v=Rzoijw9yEsk"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401937112",
+     "id": "H3Yo7cY4o_I",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-11T05:15:04Z",
+     "thumb": "https://i.ytimg.com/vi/H3Yo7cY4o_I/hqdefault.jpg",
+     "title": "RJ Barrett | Post Game vs Milwaukee Bucks | December 10, 2026",
+     "url": "https://www.youtube.com/watch?v=H3Yo7cY4o_I"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401937112",
+     "id": "q5ZR4orOrs4",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-11T05:20:30Z",
+     "thumb": "https://i.ytimg.com/vi/q5ZR4orOrs4/hqdefault.jpg",
+     "title": "Toronto Raptors Full Media Availability| Post Game vs Milwaukee Bucks | December 10, 2026",
+     "url": "https://www.youtube.com/watch?v=q5ZR4orOrs4"
+    }
+   ],
+   "home": false,
+   "id": "401937112",
+   "leaders": {
+    "ast": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 11
+    },
+    "pts": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 27
+    },
+    "reb": {
+     "id": "3134908",
+     "name": "Jakob Poeltl",
+     "value": 9
+    }
+   },
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401937112/raptors-bucks",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Bucks%20game%20highlights%20December%2010%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "MIL",
+    "altColor": "eee1c6",
+    "color": "00471b",
+    "id": "15",
+    "location": "Milwaukee",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+    "name": "Milwaukee Bucks",
+    "short": "Bucks"
+   },
+   "recordAfter": "10-13",
+   "result": {
+    "margin": 11,
+    "opp": 119,
+    "ot": 0,
+    "tor": 130,
+    "win": true
+   },
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": true,
+   "status": {
+    "completed": true,
+    "detail": "Final",
+    "postponed": false,
+    "state": "post"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Milwaukee",
+    "name": "Fiserv Forum",
+    "state": "WI"
+   }
+  },
+  {
+   "broadcasts": [
+    "KSBI",
+    "Thunder App"
+   ],
+   "countsForStats": true,
+   "date": "2026-12-13T20:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910099",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910099/raptors-thunder",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Thunder%20game%20highlights%20December%2013%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "OKC",
+    "altColor": "ef3b24",
+    "color": "007ac1",
+    "id": "25",
+    "location": "Oklahoma City",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+    "name": "Oklahoma City Thunder",
+    "short": "Thunder"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Sun, December 13th at 3:30 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Oklahoma City",
+    "name": "Paycom Center",
+    "state": "OK"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2026-12-15T00:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910104",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910104/raptors-hornets",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Hornets%20game%20highlights%20December%2014%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "CHA",
+    "altColor": "1d1060",
+    "color": "008ca8",
+    "id": "30",
+    "location": "Charlotte",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+    "name": "Charlotte Hornets",
+    "short": "Hornets"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Mon, December 14th at 7:00 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Charlotte",
+    "name": "Spectrum Center",
+    "state": "NC"
+   }
+  },
+  {
+   "broadcasts": [
+    "DAZN SAS"
+   ],
+   "countsForStats": true,
+   "date": "2026-12-17T00:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910123",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910123/spurs-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Spurs%20game%20highlights%20December%2016%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "SA",
+    "altColor": "c4ced4",
+    "color": "000000",
+    "id": "24",
+    "location": "San Antonio",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+    "name": "San Antonio Spurs",
+    "short": "Spurs"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Wed, December 16th at 7:30 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "Prime Video"
+   ],
+   "countsForStats": true,
+   "date": "2026-12-19T00:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910139",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910139/warriors-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Warriors%20game%20highlights%20December%2018%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "GS",
+    "altColor": "1d428a",
+    "color": "fdb927",
+    "id": "9",
+    "location": "Golden State",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+    "name": "Golden State Warriors",
+    "short": "Warriors"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Fri, December 18th at 7:00 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2026-12-20T20:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910150",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910150/rockets-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Rockets%20game%20highlights%20December%2020%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "HOU",
+    "altColor": "000000",
+    "color": "ce0e2d",
+    "id": "10",
+    "location": "Houston",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
+    "name": "Houston Rockets",
+    "short": "Rockets"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Sun, December 20th at 3:30 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "MNMT"
+   ],
+   "countsForStats": true,
+   "date": "2026-12-23T00:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910169",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910169/raptors-wizards",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Wizards%20game%20highlights%20December%2022%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "WSH",
+    "altColor": "002b5c",
+    "color": "e31837",
+    "id": "27",
+    "location": "Washington",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+    "name": "Washington Wizards",
+    "short": "Wizards"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Tue, December 22nd at 7:00 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Washington",
+    "name": "Capital One Arena",
+    "state": "DC"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2026-12-24T01:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910180",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910180/raptors-grizzlies",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Grizzlies%20game%20highlights%20December%2023%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "MEM",
+    "altColor": "12173f",
+    "color": "5d76a9",
+    "id": "29",
+    "location": "Memphis",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+    "name": "Memphis Grizzlies",
+    "short": "Grizzlies"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Wed, December 23rd at 8:00 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Memphis",
+    "name": "FedExForum",
+    "state": "TN"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2026-12-27T00:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910191",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910191/raptors-magic",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Magic%20game%20highlights%20December%2026%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "ORL",
+    "altColor": "9ca0a3",
+    "color": "0150b5",
+    "id": "19",
+    "location": "Orlando",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+    "name": "Orlando Magic",
+    "short": "Magic"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Sat, December 26th at 7:00 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Orlando",
+    "name": "Kia Center",
+    "state": "FL"
+   }
+  },
+  {
+   "broadcasts": [
+    "GCSEN",
+    "Pelicans.com"
+   ],
+   "countsForStats": true,
+   "date": "2026-12-29T00:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910207",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910207/pelicans-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Pelicans%20game%20highlights%20December%2028%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "NO",
+    "altColor": "b4975a",
+    "color": "0a2240",
+    "id": "3",
+    "location": "New Orleans",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
+    "name": "New Orleans Pelicans",
+    "short": "Pelicans"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Mon, December 28th at 7:30 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "NBA TV",
+    "MNMT"
+   ],
+   "countsForStats": true,
+   "date": "2026-12-31T00:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910221",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910221/wizards-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Wizards%20game%20highlights%20December%2030%2C%202026"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "WSH",
+    "altColor": "002b5c",
+    "color": "e31837",
+    "id": "27",
+    "location": "Washington",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+    "name": "Washington Wizards",
+    "short": "Wizards"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Wed, December 30th at 7:30 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "ClipperVision"
+   ],
+   "countsForStats": true,
+   "date": "2027-01-02T00:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910237",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910237/clippers-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Clippers%20game%20highlights%20January%201%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "LAC",
+    "altColor": "c8102e",
+    "color": "12173f",
+    "id": "12",
+    "location": "LA",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
+    "name": "LA Clippers",
+    "short": "Clippers"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Fri, January 1st at 7:30 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "Spectrum Sports Net",
+    "Spectrum Sports Net +"
+   ],
+   "countsForStats": true,
+   "date": "2027-01-04T00:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910254",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910254/lakers-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Lakers%20game%20highlights%20January%203%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "LAL",
+    "altColor": "fdb927",
+    "color": "552583",
+    "id": "13",
+    "location": "Los Angeles",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+    "name": "Los Angeles Lakers",
+    "short": "Lakers"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Sun, January 3rd at 7:00 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "DAZN CLE"
+   ],
+   "countsForStats": true,
+   "date": "2027-01-06T00:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910266",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910266/raptors-cavaliers",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Cavaliers%20game%20highlights%20January%205%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "CLE",
+    "altColor": "bc945c",
+    "color": "860038",
+    "id": "5",
+    "location": "Cleveland",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+    "name": "Cleveland Cavaliers",
+    "short": "Cavaliers"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Tue, January 5th at 7:00 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Cleveland",
+    "name": "Rocket Arena",
+    "state": "OH"
+   }
+  },
+  {
+   "broadcasts": [
+    "Prime Video"
+   ],
+   "countsForStats": true,
+   "date": "2027-01-08T00:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910284",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910284/timberwolves-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Timberwolves%20game%20highlights%20January%207%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "MIN",
+    "altColor": "79bc43",
+    "color": "266092",
+    "id": "16",
+    "location": "Minnesota",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
+    "name": "Minnesota Timberwolves",
+    "short": "Timberwolves"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Thu, January 7th at 7:30 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "KJZZ-TV",
+    "Jazz+"
+   ],
+   "countsForStats": true,
+   "date": "2027-01-09T00:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910293",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910293/jazz-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Jazz%20game%20highlights%20January%208%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "UTAH",
+    "altColor": "79a3dc",
+    "color": "4e008e",
+    "id": "26",
+    "location": "Utah",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+    "name": "Utah Jazz",
+    "short": "Jazz"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Fri, January 8th at 7:30 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2027-01-10T23:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910309",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910309/76ers-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%2076ers%20game%20highlights%20January%2010%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "PHI",
+    "altColor": "e01234",
+    "color": "1d428a",
+    "id": "20",
+    "location": "Philadelphia",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+    "name": "Philadelphia 76ers",
+    "short": "76ers"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Sun, January 10th at 6:00 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2027-01-13T00:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910320",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910320/pistons-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Pistons%20game%20highlights%20January%2012%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "DET",
+    "altColor": "c8102e",
+    "color": "1d428a",
+    "id": "8",
+    "location": "Detroit",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+    "name": "Detroit Pistons",
+    "short": "Pistons"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Tue, January 12th at 7:30 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "Arizona's Family 3TV",
+    "Suns Live"
+   ],
+   "countsForStats": true,
+   "date": "2027-01-14T00:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910330",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910330/suns-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Suns%20game%20highlights%20January%2013%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "PHX",
+    "altColor": "e56020",
+    "color": "29127a",
+    "id": "21",
+    "location": "Phoenix",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
+    "name": "Phoenix Suns",
+    "short": "Suns"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Wed, January 13th at 7:30 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2027-01-16T00:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910345",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910345/heat-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Heat%20game%20highlights%20January%2015%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "MIA",
+    "altColor": "000000",
+    "color": "98002e",
+    "id": "14",
+    "location": "Miami",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+    "name": "Miami Heat",
+    "short": "Heat"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Fri, January 15th at 7:30 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2027-01-17T20:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910359",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910359/raptors-bulls",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Bulls%20game%20highlights%20January%2017%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "CHI",
+    "altColor": "000000",
+    "color": "ce1141",
+    "id": "4",
+    "location": "Chicago",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+    "name": "Chicago Bulls",
+    "short": "Bulls"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Sun, January 17th at 3:30 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Chicago",
+    "name": "United Center",
+    "state": "IL"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2027-01-20T00:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910370",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910370/bulls-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Bulls%20game%20highlights%20January%2019%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "CHI",
+    "altColor": "000000",
+    "color": "ce1141",
+    "id": "4",
+    "location": "Chicago",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+    "name": "Chicago Bulls",
+    "short": "Bulls"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Tue, January 19th at 7:00 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2027-01-21T00:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910378",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910378/raptors-knicks",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Knicks%20game%20highlights%20January%2020%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "NY",
+    "altColor": "f58426",
+    "color": "1d428a",
+    "id": "18",
+    "location": "New York",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+    "name": "New York Knicks",
+    "short": "Knicks"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Wed, January 20th at 7:30 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "New York",
+    "name": "Madison Square Garden",
+    "state": "NY"
+   }
+  },
+  {
+   "broadcasts": [
+    "DAZN (YES)"
+   ],
+   "countsForStats": true,
+   "date": "2027-01-23T23:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910401",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910401/raptors-nets",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Nets%20game%20highlights%20January%2023%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "BKN",
+    "altColor": "ffffff",
+    "color": "000000",
+    "id": "17",
+    "location": "Brooklyn",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
+    "name": "Brooklyn Nets",
+    "short": "Nets"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Sat, January 23rd at 6:00 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Brooklyn",
+    "name": "Barclays Center",
+    "state": "NY"
+   }
+  },
+  {
+   "broadcasts": [
+    "NBCSN"
+   ],
+   "countsForStats": true,
+   "date": "2027-01-26T00:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910413",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910413/raptors-celtics",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Celtics%20game%20highlights%20January%2025%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "BOS",
+    "altColor": "ffffff",
+    "color": "008348",
+    "id": "2",
+    "location": "Boston",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+    "name": "Boston Celtics",
+    "short": "Celtics"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Mon, January 25th at 7:00 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Boston",
+    "name": "TD Garden",
+    "state": "MA"
+   }
+  },
+  {
+   "broadcasts": [
+    "KFAA-TV",
+    "MavsTV"
+   ],
+   "countsForStats": true,
+   "date": "2027-01-28T00:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910432",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910432/mavericks-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Mavericks%20game%20highlights%20January%2027%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "DAL",
+    "altColor": "bbc4ca",
+    "color": "0064b1",
+    "id": "6",
+    "location": "Dallas",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+    "name": "Dallas Mavericks",
+    "short": "Mavericks"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Wed, January 27th at 7:30 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "ESPN"
+   ],
+   "countsForStats": true,
+   "date": "2027-01-30T00:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910445",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910445/cavaliers-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Cavaliers%20game%20highlights%20January%2029%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "CLE",
+    "altColor": "bc945c",
+    "color": "860038",
+    "id": "5",
+    "location": "Cleveland",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+    "name": "Cleveland Cavaliers",
+    "short": "Cavaliers"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Fri, January 29th at 7:00 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2027-01-31T23:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910461",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910461/celtics-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Celtics%20game%20highlights%20January%2031%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "BOS",
+    "altColor": "ffffff",
+    "color": "008348",
+    "id": "2",
+    "location": "Boston",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+    "name": "Boston Celtics",
+    "short": "Celtics"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Sun, January 31st at 6:00 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "KFAA-TV",
+    "MavsTV"
+   ],
+   "countsForStats": true,
+   "date": "2027-02-03T01:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910478",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910478/raptors-mavericks",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Mavericks%20game%20highlights%20February%202%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "DAL",
+    "altColor": "bbc4ca",
+    "color": "0064b1",
+    "id": "6",
+    "location": "Dallas",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+    "name": "Dallas Mavericks",
+    "short": "Mavericks"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Tue, February 2nd at 8:00 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Dallas",
+    "name": "American Airlines Center",
+    "state": "TX"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2027-02-05T00:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910492",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910492/raptors-knicks",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Knicks%20game%20highlights%20February%204%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "NY",
+    "altColor": "f58426",
+    "color": "1d428a",
+    "id": "18",
+    "location": "New York",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+    "name": "New York Knicks",
+    "short": "Knicks"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Thu, February 4th at 7:30 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "New York",
+    "name": "Madison Square Garden",
+    "state": "NY"
+   }
+  },
+  {
+   "broadcasts": [
+    "MyMi",
+    "Bucks App"
+   ],
+   "countsForStats": true,
+   "date": "2027-02-07T00:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910509",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910509/bucks-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Bucks%20game%20highlights%20February%206%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "MIL",
+    "altColor": "eee1c6",
+    "color": "00471b",
+    "id": "15",
+    "location": "Milwaukee",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+    "name": "Milwaukee Bucks",
+    "short": "Bucks"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Sat, February 6th at 7:30 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "DAZN CHA"
+   ],
+   "countsForStats": true,
+   "date": "2027-02-07T23:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910517",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910517/hornets-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Hornets%20game%20highlights%20February%207%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "CHA",
+    "altColor": "1d1060",
+    "color": "008ca8",
+    "id": "30",
+    "location": "Charlotte",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+    "name": "Charlotte Hornets",
+    "short": "Hornets"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Sun, February 7th at 6:00 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "DAZN CLE"
+   ],
+   "countsForStats": true,
+   "date": "2027-02-10T00:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910528",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910528/raptors-cavaliers",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Cavaliers%20game%20highlights%20February%209%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "CLE",
+    "altColor": "bc945c",
+    "color": "860038",
+    "id": "5",
+    "location": "Cleveland",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+    "name": "Cleveland Cavaliers",
+    "short": "Cavaliers"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Tue, February 9th at 7:00 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Cleveland",
+    "name": "Rocket Arena",
+    "state": "OH"
+   }
+  },
+  {
+   "broadcasts": [
+    "DAZN CLE"
+   ],
+   "countsForStats": true,
+   "date": "2027-02-13T00:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910555",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910555/cavaliers-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Cavaliers%20game%20highlights%20February%2012%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "CLE",
+    "altColor": "bc945c",
+    "color": "860038",
+    "id": "5",
+    "location": "Cleveland",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+    "name": "Cleveland Cavaliers",
+    "short": "Cavaliers"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Fri, February 12th at 7:30 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2027-02-14T18:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910568",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910568/raptors-celtics",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Celtics%20game%20highlights%20February%2014%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "BOS",
+    "altColor": "ffffff",
+    "color": "008348",
+    "id": "2",
+    "location": "Boston",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+    "name": "Boston Celtics",
+    "short": "Celtics"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Sun, February 14th at 1:00 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Boston",
+    "name": "TD Garden",
+    "state": "MA"
+   }
+  },
+  {
+   "broadcasts": [
+    "NBC"
+   ],
+   "countsForStats": true,
+   "date": "2027-02-17T01:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910579",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910579/raptors-hawks",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Hawks%20game%20highlights%20February%2016%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "ATL",
+    "altColor": "fdb927",
+    "color": "c8102e",
+    "id": "1",
+    "location": "Atlanta",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+    "name": "Atlanta Hawks",
+    "short": "Hawks"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Tue, February 16th at 8:00 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Atlanta",
+    "name": "State Farm Arena",
+    "state": "GA"
+   }
+  },
+  {
+   "broadcasts": [
+    "DAZN CHA"
+   ],
+   "countsForStats": true,
+   "date": "2027-02-18T00:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910583",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910583/raptors-hornets",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Hornets%20game%20highlights%20February%2017%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "CHA",
+    "altColor": "1d1060",
+    "color": "008ca8",
+    "id": "30",
+    "location": "Charlotte",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+    "name": "Charlotte Hornets",
+    "short": "Hornets"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Wed, February 17th at 7:00 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Charlotte",
+    "name": "Spectrum Center",
+    "state": "NC"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2027-02-27T00:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910611",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910611/hawks-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Hawks%20game%20highlights%20February%2026%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "ATL",
+    "altColor": "fdb927",
+    "color": "c8102e",
+    "id": "1",
+    "location": "Atlanta",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+    "name": "Atlanta Hawks",
+    "short": "Hawks"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Fri, February 26th at 7:30 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "DAZN IND"
+   ],
+   "countsForStats": true,
+   "date": "2027-02-28T21:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910625",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910625/raptors-pacers",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Pacers%20game%20highlights%20February%2028%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "IND",
+    "altColor": "ffd520",
+    "color": "0c2340",
+    "id": "11",
+    "location": "Indiana",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+    "name": "Indiana Pacers",
+    "short": "Pacers"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Sun, February 28th at 4:00 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Indianapolis",
+    "name": "Gainbridge Fieldhouse",
+    "state": "IN"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2027-03-03T00:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910640",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910640/raptors-heat",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Heat%20game%20highlights%20March%202%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "MIA",
+    "altColor": "000000",
+    "color": "98002e",
+    "id": "14",
+    "location": "Miami",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+    "name": "Miami Heat",
+    "short": "Heat"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Tue, March 2nd at 7:30 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Miami",
+    "name": "Kaseya Center",
+    "state": "FL"
+   }
+  },
+  {
+   "broadcasts": [
+    "ESPN"
+   ],
+   "countsForStats": true,
+   "date": "2027-03-04T00:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910649",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910649/raptors-heat",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Heat%20game%20highlights%20March%203%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "MIA",
+    "altColor": "000000",
+    "color": "98002e",
+    "id": "14",
+    "location": "Miami",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+    "name": "Miami Heat",
+    "short": "Heat"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Wed, March 3rd at 7:30 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Miami",
+    "name": "Kaseya Center",
+    "state": "FL"
+   }
+  },
+  {
+   "broadcasts": [
+    "KUNP 16",
+    "BlazerVision"
+   ],
+   "countsForStats": true,
+   "date": "2027-03-06T00:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910664",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910664/trail-blazers-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Trail%20Blazers%20game%20highlights%20March%205%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "POR",
+    "altColor": "000000",
+    "color": "e03a3e",
+    "id": "22",
+    "location": "Portland",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+    "name": "Portland Trail Blazers",
+    "short": "Trail Blazers"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Fri, March 5th at 7:30 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "KSBI",
+    "Thunder App"
+   ],
+   "countsForStats": true,
+   "date": "2027-03-11T00:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910698",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910698/thunder-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Thunder%20game%20highlights%20March%2010%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "OKC",
+    "altColor": "ef3b24",
+    "color": "007ac1",
+    "id": "25",
+    "location": "Oklahoma City",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+    "name": "Oklahoma City Thunder",
+    "short": "Thunder"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Wed, March 10th at 7:30 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "GCSEN",
+    "Pelicans.com"
+   ],
+   "countsForStats": true,
+   "date": "2027-03-13T01:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910715",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910715/raptors-pelicans",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Pelicans%20game%20highlights%20March%2012%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "NO",
+    "altColor": "b4975a",
+    "color": "0a2240",
+    "id": "3",
+    "location": "New Orleans",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
+    "name": "New Orleans Pelicans",
+    "short": "Pelicans"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Fri, March 12th at 8:00 PM EST",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "New Orleans",
+    "name": "Smoothie King Center",
+    "state": "LA"
+   }
+  },
+  {
+   "broadcasts": [
+    "NBA TV"
+   ],
+   "countsForStats": true,
+   "date": "2027-03-14T21:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910729",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910729/pistons-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Pistons%20game%20highlights%20March%2014%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "DET",
+    "altColor": "c8102e",
+    "color": "1d428a",
+    "id": "8",
+    "location": "Detroit",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+    "name": "Detroit Pistons",
+    "short": "Pistons"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Sun, March 14th at 5:00 PM EDT",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "NBCSN"
+   ],
+   "countsForStats": true,
+   "date": "2027-03-15T23:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910734",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910734/raptors-76ers",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%2076ers%20game%20highlights%20March%2015%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "PHI",
+    "altColor": "e01234",
+    "color": "1d428a",
+    "id": "20",
+    "location": "Philadelphia",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+    "name": "Philadelphia 76ers",
+    "short": "76ers"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Mon, March 15th at 7:00 PM EDT",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Philadelphia",
+    "name": "Xfinity Mobile Arena",
+    "state": "PA"
+   }
+  },
+  {
+   "broadcasts": [
+    "DAZN IND"
+   ],
+   "countsForStats": true,
+   "date": "2027-03-18T23:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910757",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910757/raptors-pacers",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Pacers%20game%20highlights%20March%2018%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "IND",
+    "altColor": "ffd520",
+    "color": "0c2340",
+    "id": "11",
+    "location": "Indiana",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+    "name": "Indiana Pacers",
+    "short": "Pacers"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Thu, March 18th at 7:00 PM EDT",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Indianapolis",
+    "name": "Gainbridge Fieldhouse",
+    "state": "IN"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2027-03-19T23:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910766",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910766/kings-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Kings%20game%20highlights%20March%2019%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "SAC",
+    "altColor": "6a7a82",
+    "color": "5a2d81",
+    "id": "23",
+    "location": "Sacramento",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
+    "name": "Sacramento Kings",
+    "short": "Kings"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Fri, March 19th at 7:30 PM EDT",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "KJZZ-TV",
+    "Jazz+"
+   ],
+   "countsForStats": true,
+   "date": "2027-03-21T21:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910781",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910781/raptors-jazz",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Jazz%20game%20highlights%20March%2021%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "UTAH",
+    "altColor": "79a3dc",
+    "color": "4e008e",
+    "id": "26",
+    "location": "Utah",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+    "name": "Utah Jazz",
+    "short": "Jazz"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Sun, March 21st at 5:00 PM EDT",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Salt Lake City",
+    "name": "Delta Center",
+    "state": "UT"
+   }
+  },
+  {
+   "broadcasts": [
+    "KUNP 16",
+    "BlazerVision"
+   ],
+   "countsForStats": true,
+   "date": "2027-03-24T02:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910798",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910798/raptors-trail-blazers",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Trail%20Blazers%20game%20highlights%20March%2023%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "POR",
+    "altColor": "000000",
+    "color": "e03a3e",
+    "id": "22",
+    "location": "Portland",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+    "name": "Portland Trail Blazers",
+    "short": "Trail Blazers"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Tue, March 23rd at 10:00 PM EDT",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Portland",
+    "name": "Moda Center",
+    "state": "OR"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2027-03-26T02:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910817",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910817/raptors-warriors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Warriors%20game%20highlights%20March%2025%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "GS",
+    "altColor": "1d428a",
+    "color": "fdb927",
+    "id": "9",
+    "location": "Golden State",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+    "name": "Golden State Warriors",
+    "short": "Warriors"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Thu, March 25th at 10:00 PM EDT",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "San Francisco",
+    "name": "Chase Center",
+    "state": "CA"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2027-03-28T02:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910830",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910830/raptors-kings",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Kings%20game%20highlights%20March%2027%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "SAC",
+    "altColor": "6a7a82",
+    "color": "5a2d81",
+    "id": "23",
+    "location": "Sacramento",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
+    "name": "Sacramento Kings",
+    "short": "Kings"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Sat, March 27th at 10:00 PM EDT",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Sacramento",
+    "name": "Golden 1 Center",
+    "state": "CA"
+   }
+  },
+  {
+   "broadcasts": [
+    "Suns Live",
+    "Arizona's Family 3TV"
+   ],
+   "countsForStats": true,
+   "date": "2027-03-29T01:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910838",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910838/raptors-suns",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Suns%20game%20highlights%20March%2028%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "PHX",
+    "altColor": "e56020",
+    "color": "29127a",
+    "id": "21",
+    "location": "Phoenix",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
+    "name": "Phoenix Suns",
+    "short": "Suns"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Sun, March 28th at 9:00 PM EDT",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Phoenix",
+    "name": "Mortgage Matchup Center",
+    "state": "AZ"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2027-03-31T23:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910855",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910855/raptors-pistons",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Pistons%20game%20highlights%20March%2031%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "DET",
+    "altColor": "c8102e",
+    "color": "1d428a",
+    "id": "8",
+    "location": "Detroit",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+    "name": "Detroit Pistons",
+    "short": "Pistons"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Wed, March 31st at 7:00 PM EDT",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Detroit",
+    "name": "Little Caesars Arena",
+    "state": "MI"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2027-04-03T00:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910875",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910875/hawks-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Hawks%20game%20highlights%20April%202%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "ATL",
+    "altColor": "fdb927",
+    "color": "c8102e",
+    "id": "1",
+    "location": "Atlanta",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+    "name": "Atlanta Hawks",
+    "short": "Hawks"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Fri, April 2nd at 8:30 PM EDT",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "DAZN IND"
+   ],
+   "countsForStats": true,
+   "date": "2027-04-04T19:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910887",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910887/pacers-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Pacers%20game%20highlights%20April%204%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "IND",
+    "altColor": "ffd520",
+    "color": "0c2340",
+    "id": "11",
+    "location": "Indiana",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+    "name": "Indiana Pacers",
+    "short": "Pacers"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Sun, April 4th at 3:30 PM EDT",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2027-04-06T23:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910899",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910899/76ers-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%2076ers%20game%20highlights%20April%206%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "PHI",
+    "altColor": "e01234",
+    "color": "1d428a",
+    "id": "20",
+    "location": "Philadelphia",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+    "name": "Philadelphia 76ers",
+    "short": "76ers"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Tue, April 6th at 7:30 PM EDT",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [
+    "DAZN (YES)"
+   ],
+   "countsForStats": true,
+   "date": "2027-04-07T23:30Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": true,
+   "id": "401910911",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910911/nets-raptors",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Nets%20game%20highlights%20April%207%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "BKN",
+    "altColor": "ffffff",
+    "color": "000000",
+    "id": "17",
+    "location": "Brooklyn",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
+    "name": "Brooklyn Nets",
+    "short": "Nets"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Wed, April 7th at 7:30 PM EDT",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Toronto",
+    "name": "Scotiabank Arena",
+    "state": "ON"
+   }
+  },
+  {
+   "broadcasts": [],
+   "countsForStats": true,
+   "date": "2027-04-09T23:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910927",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910927/raptors-magic",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Magic%20game%20highlights%20April%209%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "ORL",
+    "altColor": "9ca0a3",
+    "color": "0150b5",
+    "id": "19",
+    "location": "Orlando",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+    "name": "Orlando Magic",
+    "short": "Magic"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Fri, April 9th at 7:00 PM EDT",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Orlando",
+    "name": "Kia Center",
+    "state": "FL"
+   }
+  },
+  {
+   "broadcasts": [
+    "DAZN (YES)"
+   ],
+   "countsForStats": true,
+   "date": "2027-04-11T22:00Z",
+   "hasDetail": false,
+   "highlights": [],
+   "home": false,
+   "id": "401910938",
+   "leaders": null,
+   "links": {
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910938/raptors-nets",
+    "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Nets%20game%20highlights%20April%2011%2C%202027"
+   },
+   "neutral": false,
+   "note": null,
+   "opp": {
+    "abbr": "BKN",
+    "altColor": "ffffff",
+    "color": "000000",
+    "id": "17",
+    "location": "Brooklyn",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
+    "name": "Brooklyn Nets",
+    "short": "Nets"
+   },
+   "recordAfter": null,
+   "result": null,
+   "seasonType": 2,
+   "seasonTypeName": "Regular Season",
+   "settled": false,
+   "status": {
+    "completed": false,
+    "detail": "Sun, April 11th at 6:00 PM EDT",
+    "postponed": false,
+    "state": "pre"
+   },
+   "timeTBD": false,
+   "venue": {
+    "city": "Brooklyn",
+    "name": "Barclays Center",
+    "state": "NY"
+   }
+  }
+ ],
+ "generatedAt": "2026-12-12T09:42:01Z",
+ "schema": 1
+}
