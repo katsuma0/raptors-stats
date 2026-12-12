@@ -1,4 +1,4 @@
-// Motion system: smooth scrolling (Lenis), scroll-linked effects (GSAP ScrollTrigger) and a small
+// Motion system: scroll-linked effects (GSAP ScrollTrigger) and a small
 // declarative vocabulary so markup can opt into effects without bespoke code.
 //
 //   data-reveal="up|down|left|right|fade|scale|clip|wipe"   entrance when scrolled into view
@@ -69,21 +69,19 @@ function init() {
   gsap.config({ nullTargetWarn: false });
   ScrollTrigger.config({ ignoreMobileResize: true });
 
-  // Smooth wheel scrolling on pointer devices; touch keeps native momentum scrolling.
-  if (window.Lenis && !state.touch) {
-    state.lenis = new window.Lenis({ lerp: 0.11, wheelMultiplier: 1, smoothWheel: true });
-    state.lenis.on('scroll', ScrollTrigger.update);
-    gsap.ticker.add((time) => state.lenis.raf(time * 1000));
-    gsap.ticker.lagSmoothing(0);
-  }
+  // Scrolling stays native everywhere: the browser scrolls on its own thread, so it never waits
+  // for script and never lags behind the wheel or finger.
 
-  // Page-level scroll signals for CSS: --scroll (0..1 progress) and --scroll-v (smoothed velocity −1..1)
+  // Scroll signals. Only the progress bar is restyled on every frame; the classes on the root change
+  // a few times per scroll at most (a style change on the root restyles the whole page).
   let lastDir = 0;
+  let scrolled = null;
+  const bar = document.querySelector('.nav__progress');
   ScrollTrigger.create({
     start: 0,
     end: 'max',
     onUpdate(self) {
-      root.style.setProperty('--scroll', self.progress.toFixed(4));
+      bar?.style.setProperty('transform', `scaleX(${self.progress.toFixed(4)})`);
       state.velocity = clamp(self.getVelocity() / 2500, -1, 1);
       const y = self.scroll();
       const dir = y < 120 ? -1 : self.direction;
@@ -91,14 +89,14 @@ function init() {
         lastDir = dir;
         root.classList.toggle('is-scrolling-down', dir === 1);
       }
-      root.classList.toggle('is-scrolled', y > 40);
+      if (scrolled !== y > 40) {
+        scrolled = y > 40;
+        root.classList.toggle('is-scrolled', scrolled);
+      }
     },
   });
-  let smoothV = 0;
   gsap.ticker.add(() => {
-    smoothV += (state.velocity - smoothV) * 0.12;
     state.velocity *= 0.9;
-    if (Math.abs(smoothV) > 0.001) root.style.setProperty('--scroll-v', smoothV.toFixed(3));
   });
 
   // One observer for every entrance.
@@ -109,9 +107,9 @@ function init() {
     const a = e.target.closest?.('a[href^="#"]');
     if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey) return;
     const hash = a.getAttribute('href');
-    if (hash.length < 2 || hash.startsWith('#/')) return;
+    if (hash.length < 2 || hash.startsWith('#/') || a.hasAttribute('data-page-link')) return;
     const target = document.getElementById(hash.slice(1));
-    if (!target) return;
+    if (!target || target.closest('.page[hidden]')) return;
     e.preventDefault();
     scrollTo(target);
     history.replaceState(history.state, '', hash);
@@ -377,7 +375,11 @@ function wireMarquees(root) {
         const boost = 1 + Math.abs(state.velocity) * 6;
         m.x -= m.speed * boost * dt * (state.velocity < -0.05 ? -1 : 1);
         m.x = ((m.x % w) - w) % w; // keep in (−w, 0]
-        for (const child of m.el.children) child.style.transform = `translate3d(${m.x.toFixed(2)}px,0,0)`;
+        const x = Math.round(m.x * 2) / 2;
+        if (x !== m.drawn) {
+          m.drawn = x;
+          for (const child of m.el.children) child.style.transform = `translate3d(${x}px,0,0)`;
+        }
       }
     });
   }

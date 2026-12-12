@@ -60,11 +60,10 @@
 }
 /* light beams */
 .hero__beam {
-  mix-blend-mode: screen;
   -webkit-mask-image: linear-gradient(to bottom, #000 0, rgba(0, 0, 0, 0.55) 52%, transparent 96%);
   mask-image: linear-gradient(to bottom, #000 0, rgba(0, 0, 0, 0.55) 52%, transparent 96%);
-  filter: blur(3px);
   animation: hero-sway 13s ease-in-out infinite alternate;
+  will-change: transform;
 }
 .hero__beam--1 {
   background: conic-gradient(from 197deg at 71% -6%, transparent 0deg, rgba(255, 255, 255, 0.17) 5deg, transparent 11deg, transparent 360deg);

@@ -8,7 +8,8 @@ import { live } from './live.js';
 import { $, h, clear, wait, dates } from './util.js';
 import { vsLabelLong } from './model.js';
 import { emptyState } from './ui.js';
-import { mountShell, setStatus, setUpdated, watchSections, chant } from './shell.js';
+import { mountShell, setStatus, setUpdated, chant } from './shell.js';
+import { buildPages, startPages } from './pages.js';
 import { createHero } from './sections/hero.js';
 import { createGame } from './sections/game.js';
 import { createRoster } from './sections/roster.js';
@@ -65,21 +66,18 @@ async function start() {
 
   const main = $('#main');
   clear(main).append(
-    hero.el,
-    game.el,
-    chant(['We the North', 'Let’s go Raptors', 'We the North', 'Defence']),
-    byId.roster.el,
-    byId.leaders.el,
-    byId.season.el,
-    chant(['Rep the 6ix', 'We the North', 'True North', 'Let’s go Raptors'], { flip: true }),
-    byId.schedule.el,
-    byId.standings.el,
-    byId.highlights.el,
-    byId.news.el,
+    ...buildPages({
+      home: [hero.el, game.el, chant(['We the North', 'Let’s go Raptors', 'We the North', 'Defence'])],
+      roster: [byId.roster.el],
+      stats: [byId.leaders.el, byId.season.el],
+      schedule: [byId.schedule.el],
+      standings: [byId.standings.el, chant(['Rep the 6ix', 'We the North', 'True North', 'Let’s go Raptors'], { flip: true })],
+      clips: [byId.highlights.el, byId.news.el],
+    }),
   );
   for (const section of sections) safeUpdate(section, data);
+  startPages();
   motion.scan(document.getElementById('app'));
-  watchSections(sections.map((s) => s.id));
 
   let liveState = { phase: 'idle', game: null, detail: null };
   setStatus(data, liveState);
@@ -130,13 +128,8 @@ async function start() {
   // Lift the boot screen once the display font is ready (never wait long for it).
   await Promise.race([document.fonts?.ready ?? Promise.resolve(), wait(1800)]);
   $('#boot')?.classList.add('is-done');
+  setTimeout(() => $('#boot')?.classList.add('is-gone'), 1000);
   hero.intro();
-
-  // A section link opened directly (…/#schedule) lands on its section; overlay routes open themselves.
-  if (location.hash.length > 1 && !parse()) {
-    const target = document.getElementById(location.hash.slice(1));
-    if (target) requestAnimationFrame(() => motion.scrollTo(target, { immediate: true }));
-  }
 
   startRouter();
   live.start();

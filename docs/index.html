@@ -52,7 +52,6 @@
     <script defer src="vendor/CustomEase.min.js"></script>
     <script defer src="vendor/DrawSVGPlugin.min.js"></script>
     <script defer src="vendor/ScrambleTextPlugin.min.js"></script>
-    <script defer src="vendor/lenis.min.js"></script>
     <script type="module" src="js/app.js"></script>
   </head>
   <body>
@@ -71,19 +70,18 @@
     <div id="app">
       <header class="nav" id="nav">
         <div class="nav__in">
-          <a class="brand" href="#top" aria-label="The North Board — back to the top">
+          <a class="brand" href="#home" data-page-link="home" aria-label="The North Board — home">
             <svg class="brand__mark" viewBox="0 0 28 28" aria-hidden="true"><path d="M3 12.5 14 3l11 9.5" /><path d="M3 19.5 14 10l11 9.5" /><path d="M3 26.5 14 17l11 9.5" /></svg>
             <span class="brand__text">The North <em>Board</em></span>
             <span class="brand__tag">Unofficial fan board</span>
           </a>
-          <nav class="nav__links" aria-label="Sections">
-            <a href="#game" data-spy="game">Game</a>
-            <a href="#roster" data-spy="roster">Roster</a>
-            <a href="#leaders" data-spy="leaders">Leaders</a>
-            <a href="#season" data-spy="season">Season</a>
-            <a href="#schedule" data-spy="schedule">Schedule</a>
-            <a href="#standings" data-spy="standings">Standings</a>
-            <a href="#highlights" data-spy="highlights">Highlights</a>
+          <nav class="nav__links" aria-label="Pages">
+            <a href="#home" data-page-link="home">Home</a>
+            <a href="#roster" data-page-link="roster">Roster</a>
+            <a href="#stats" data-page-link="stats">Stats</a>
+            <a href="#schedule" data-page-link="schedule">Schedule</a>
+            <a href="#standings" data-page-link="standings">Standings</a>
+            <a href="#clips" data-page-link="clips">Clips</a>
           </nav>
           <a class="nav__status" id="nav-status" href="#schedule" hidden></a>
         </div>
@@ -107,17 +105,18 @@
           </div>
           <div class="footer__meta">
             <p id="footer-updated"></p>
-            <p><a href="#top">Back to the top ↑</a></p>
+            <p><a href="#home" data-page-link="home">Back to home ↑</a></p>
           </div>
         </div>
       </footer>
 
-      <nav class="tabs" id="tabs" aria-label="Sections">
-        <a href="#game" data-spy="game" data-icon="ball"><span>Game</span></a>
-        <a href="#roster" data-spy="roster" data-icon="users"><span>Roster</span></a>
-        <a href="#leaders" data-spy="leaders season" data-icon="chart"><span>Stats</span></a>
-        <a href="#schedule" data-spy="schedule standings" data-icon="calendar"><span>Schedule</span></a>
-        <a href="#highlights" data-spy="highlights news" data-icon="film"><span>Clips</span></a>
+      <nav class="tabs" id="tabs" aria-label="Pages">
+        <a href="#home" data-page-link="home" data-icon="home"><span>Home</span></a>
+        <a href="#roster" data-page-link="roster" data-icon="users"><span>Roster</span></a>
+        <a href="#stats" data-page-link="stats" data-icon="chart"><span>Stats</span></a>
+        <a href="#schedule" data-page-link="schedule" data-icon="calendar"><span>Schedule</span></a>
+        <a href="#standings" data-page-link="standings" data-icon="table"><span>Standings</span></a>
+        <a href="#clips" data-page-link="clips" data-icon="film"><span>Clips</span></a>
       </nav>
     </div>
 
