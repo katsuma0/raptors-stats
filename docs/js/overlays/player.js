@@ -1,5 +1,5 @@
 // Player sheet (#/player/<id>): the full picture of one Raptor — photo and bio, season averages,
-// recent form, every game as a bar, where he shoots from, splits, season highs and the game log.
+// recent form, every game as a bar, where he shoots from, season highs and the game log.
 
 import { h, clear, fmt, dates, headshot, img } from '../util.js';
 import { icon, leaf } from '../icons.js';
@@ -59,11 +59,9 @@ function averages(p) {
     statTile({ label: 'Assists', value: st.avg.ast, sub: rankText(r.ast) }),
     statTile({ label: 'Steals', value: st.avg.stl, sub: rankText(r.stl) }),
     statTile({ label: 'Blocks', value: st.avg.blk, sub: rankText(r.blk) }),
-    statTile({ label: 'Minutes', value: st.avg.min, sub: `${st.gp} games · ${st.gs} starts` }),
     statTile({ label: 'Field goal %', value: st.pct.fg, sub: `${fmt.n(st.avg.fgm, 1)} of ${fmt.n(st.avg.fga, 1)} a game` }),
     statTile({ label: 'Three-point %', value: st.pct.tp, sub: `${fmt.n(st.avg.tpm, 1)} of ${fmt.n(st.avg.tpa, 1)} a game` }),
     statTile({ label: 'Free throw %', value: st.pct.ft, sub: `${fmt.n(st.avg.ftm, 1)} of ${fmt.n(st.avg.fta, 1)} a game` }),
-    statTile({ label: 'Plus / minus', value: st.avg.plusMinus, signed: true, sub: 'Per game' }),
   ];
   const el = h('div.tiles.pl__avgs', { 'data-reveal-group': '', 'data-stagger': '0.04' });
   for (const t of tiles) {
@@ -100,8 +98,6 @@ const TREND = [
   { key: 'pts', label: 'Points', unit: 'PTS' },
   { key: 'reb', label: 'Rebounds', unit: 'REB' },
   { key: 'ast', label: 'Assists', unit: 'AST' },
-  { key: 'min', label: 'Minutes', unit: 'MIN' },
-  { key: 'plusMinus', label: '+/−', unit: '+/−', diverging: true },
 ];
 
 function trend(p) {
@@ -169,39 +165,9 @@ function shooting(p) {
       ['FG', st.pct.fg, `${st.totals.fgm}/${st.totals.fga}`],
       ['3PT', st.pct.tp, `${st.totals.tpm}/${st.totals.tpa}`],
       ['FT', st.pct.ft, `${st.totals.ftm}/${st.totals.fta}`],
-      ['eFG', st.pct.efg, 'Effective'],
-      ['TS', st.pct.ts, 'True shooting'],
     ].map(([label, v, sub]) => h('div', h('span.t-label', label), h('b.t-num', v == null ? '—' : `${fmt.n(v, 1)}%`), h('span.t-mono', sub))),
   );
   return panel('Where he shoots from', `${st.totals.fga} attempts`, h('div.pl__shoot', stage, h('div.pl__shoot-side', nums, rows.length ? zones : null)), 'pl__panel--shots');
-}
-
-/* ───────────── splits ───────────── */
-function splits(p) {
-  const sp = p.stats.splits;
-  if (!sp) return null;
-  const defs = [
-    ['Home', sp.home],
-    ['Road', sp.away],
-    ['In wins', sp.wins],
-    ['In losses', sp.losses],
-    ['As a starter', sp.starter],
-    ['Off the bench', sp.bench],
-    ...(sp.byMonth || []).map((m) => [m.label, m.line]),
-  ].filter(([, line]) => line && line.gp > 0);
-  if (!defs.length) return null;
-  const cols = ['GP', 'MIN', 'PTS', 'REB', 'AST', 'FG%', '3P%'];
-  const cell = (v, d = 1) => (v == null ? '—' : fmt.n(v, d));
-  const table = h(
-    'table.pl__splits',
-    h('caption.sr-only', `${p.name}: season splits`),
-    h('thead', h('tr', h('th', { scope: 'col' }, 'Split'), cols.map((c) => h('th', { scope: 'col' }, c)))),
-    h(
-      'tbody',
-      defs.map(([label, l]) => h('tr', h('th', { scope: 'row' }, label), h('td', String(l.gp)), h('td', cell(l.min)), h('td.is-strong', cell(l.pts)), h('td', cell(l.reb)), h('td', cell(l.ast)), h('td', cell(l.fgPct)), h('td', cell(l.tpPct)))),
-    ),
-  );
-  return panel('Splits', 'Per game', h('div.pl__splits-wrap', table), 'pl__panel--splits');
 }
 
 /* ───────────── season highs ───────────── */
@@ -265,7 +231,7 @@ function sheet(p, data) {
   if (!p.stats?.gp) {
     body.append(emptyState('No minutes yet this season', p.injury ? `${p.first} is listed as ${String(p.injury.status).toLowerCase()}${p.injury.detail ? ` (${p.injury.detail})` : ''}.` : 'His numbers appear here after his first regular-season game.'));
   } else {
-    const blocks = [averages(p), h('div.pl__row', form(p), trend(p)), shooting(p), h('div.pl__row.pl__row--even', splits(p), highs(p, data)), gameLog(p)];
+    const blocks = [averages(p), h('div.pl__row', form(p), trend(p)), shooting(p), highs(p, data), gameLog(p)];
     body.append(...blocks.filter(Boolean));
   }
   body.append(

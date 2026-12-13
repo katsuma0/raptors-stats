@@ -1,12 +1,12 @@
 // Season pulse: the numbers behind the record — every game's margin, where the wins come from,
-// quarter by quarter, the four factors, and the best nights so far.
+// quarter by quarter, month by month, and the best nights so far.
 
 import { h, clear, fmt, dates } from '../util.js';
 import { icon } from '../icons.js';
 import { motion } from '../motion.js';
 import { openGame } from '../router.js';
 import { sectionHead, statTile, emptyState } from '../ui.js';
-import { columns, meters, versus, quarterBars } from '../charts.js';
+import { columns, meters, quarterBars } from '../charts.js';
 
 const rankSub = (r) => (r?.rank ? `${fmt.ordinal(r.rank)} of ${r.of} in the NBA` : null);
 const wl = (r) => `${r.w}–${r.l}`;
@@ -35,10 +35,8 @@ function kpis(db) {
     statTile({ label: 'Win %', value: rec.pct, decimals: 3, strip: true, sub: rankSub(ranks.pct) }),
     statTile({ label: 'Points for', value: t.avg?.pts, sub: rankSub(ranks.ppg) }),
     statTile({ label: 'Points against', value: t.opp?.pts, sub: rankSub(ranks.oppg) }),
-    statTile({ label: 'Net rating', value: t.adv?.netRtg, signed: true, sub: t.adv ? `Off ${fmt.n(t.adv.ortg)} · Def ${fmt.n(t.adv.drtg)}` : null }),
-    textTile('Streak', streak || '—', t.streaks ? `Longest W${t.streaks.longestWin} · L${t.streaks.longestLoss}` : null, streak.startsWith('W') ? 'hot' : 'dim'),
+    textTile('Streak', streak || '—', null, streak.startsWith('W') ? 'hot' : 'dim'),
     textTile('Last ten', (rec.l10 || '—').replace('-', '–'), rec.gb && rec.gb !== '-' ? `${rec.gb} games back` : 'Top of the East'),
-    statTile({ label: 'Pace', value: t.adv?.pace, sub: 'Possessions a game' }),
   ];
   const el = h('div.tiles.season__kpis', { 'data-reveal-group': '', 'data-stagger': '0.05' });
   for (const tile of tiles) {
@@ -118,47 +116,6 @@ function quarters(db) {
   return panel('Points by quarter', 'Average per game', [quarterBars(q.tor, q.opp, { torLabel: 'Raptors', oppLabel: 'Opponents', height: 210 }), note], { cls: 'season__quarters' });
 }
 
-/* ───────────── four factors + per-game comparison ───────────── */
-function factors(db) {
-  const a = db.team.adv;
-  if (!a) return null;
-  const pct = (v) => `${fmt.n(v, 1)}%`;
-  const rows = [
-    { label: 'Shooting · eFG%', tor: a.efg, opp: a.oppEfg, display: [pct(a.efg), pct(a.oppEfg)] },
-    { label: 'Turnovers · TOV%', tor: a.tovPct, opp: a.oppTovPct, display: [pct(a.tovPct), pct(a.oppTovPct)], lowerIsBetter: true },
-    { label: 'Off. rebounds · ORB%', tor: a.orbPct, opp: 100 - a.drbPct, display: [pct(a.orbPct), pct(100 - a.drbPct)] },
-    { label: 'Free throws · FT rate', tor: a.ftRate, opp: a.oppFtRate, display: [pct(a.ftRate), pct(a.oppFtRate)] },
-  ];
-  const chart = versus(rows, { torLabel: 'Raptors', oppLabel: 'Opponents', label: 'The four factors: Raptors versus their opponents' });
-  const won = rows.filter((r) => (r.lowerIsBetter ? r.tor < r.opp : r.tor > r.opp)).length;
-  return panel('The four factors', `Winning ${won} of 4`, chart, { cls: 'season__factors' });
-}
-
-function tape(db) {
-  const t = db.team.avg;
-  const o = db.team.opp;
-  if (!t || !o) return null;
-  const one = (v) => fmt.n(v, 1);
-  const pct = (v) => `${fmt.n(v, 1)}%`;
-  const row = (label, key, opts = {}) => ({ label, tor: t[key], opp: o[key], display: opts.pct ? [pct(t[key]), pct(o[key])] : [one(t[key]), one(o[key])], lowerIsBetter: opts.low });
-  const rows = [
-    row('Points', 'pts'),
-    row('Field goal %', 'fgPct', { pct: true }),
-    row('Three-point %', 'tpPct', { pct: true }),
-    row('Threes made', 'tpm'),
-    row('Rebounds', 'reb'),
-    row('Assists', 'ast'),
-    row('Steals', 'stl'),
-    row('Blocks', 'blk'),
-    row('Turnovers', 'tov', { low: true }),
-    row('Points in the paint', 'paintPts'),
-    row('Fast-break points', 'fastBreakPts'),
-    row('Points off turnovers', 'ptsOffTov'),
-  ].filter((r) => r.tor != null && r.opp != null);
-  const chart = versus(rows, { torLabel: 'Raptors', oppLabel: 'Opponents', label: 'Per-game averages: Raptors versus their opponents' });
-  return panel('Raptors vs the other bench', 'Per game', chart, { cls: 'season__tape' });
-}
-
 /* ───────────── month by month ───────────── */
 function months(db) {
   const list = db.team.splits?.byMonth || [];
@@ -228,10 +185,7 @@ export function createSeason() {
       clear(head).append(
         sectionHead({
           id: 'season',
-          index: '04',
-          kicker: `${db.meta.season?.display || ''} regular season · ${c.played ?? db.counted.length} of ${c.total ?? 82} played`,
-          title: ['Season ', h('em', 'pulse')],
-          lede: 'The record, and the reasons for it. Regular-season games only.',
+          title: ['Season ', h('em', 'stats')],
         }),
       );
       clear(body);
@@ -239,7 +193,7 @@ export function createSeason() {
         body.append(emptyState('The season has not tipped off', 'Numbers land here after the first regular-season game.'));
       } else {
         const two = (a, b, cls) => (a || b ? h(`div.season__row${cls ? `.${cls}` : ''}`, a, b) : null);
-        const nodes = [kpis(db), river(db), two(splits(db), quarters(db), 'season__row--a'), two(h('div.season__stack', factors(db), months(db)), tape(db), 'season__row--b'), h('p.rule.t-label.season__rule', { 'data-reveal': 'up' }, h('b', 'Season bests'), h('span', 'Tap for the box score')), bests(db)];
+        const nodes = [kpis(db), river(db), two(splits(db), quarters(db), 'season__row--a'), months(db), h('p.rule.t-label.season__rule', { 'data-reveal': 'up' }, h('b', 'Season bests')), bests(db)];
         body.append(...nodes.filter(Boolean));
       }
       motion.scan(el);

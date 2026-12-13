@@ -9,16 +9,14 @@ import { resultLabel } from './model.js';
 /* ───────────────────────── section heading ───────────────────────── */
 
 /**
- * <header class="section-head"> with a numbered kicker, a kinetic title and optional lede/actions.
+ * <header class="section-head">: a title, an optional one-line kicker above it and optional actions.
  * @param {{ id: string, index?: string, kicker?: string, title: string, lede?: string, actions?: Node|Node[] }} cfg
  */
 export function sectionHead({ id, index = '', kicker = '', title, lede = '', actions = null }) {
   return h(
     'header.section-head',
-    (index || kicker) &&
-      h('p.section-head__kicker', { 'data-reveal': 'up' }, index && h('span.section-head__index', { 'aria-hidden': 'true' }, index), kicker && h('span', kicker)),
+    kicker && h('p.section-head__kicker', { 'data-reveal': 'up' }, h('span', kicker)),
     h('h2.section-head__title', { id: `${id}-title`, 'data-split': 'chars' }, title),
-    lede && h('p.section-head__lede', { 'data-reveal': 'up', 'data-delay': '0.15' }, lede),
     actions && h('div.section-head__actions', { 'data-reveal': 'up', 'data-delay': '0.2' }, actions),
   );
 }

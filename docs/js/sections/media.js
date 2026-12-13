@@ -54,10 +54,7 @@ export function createHighlights() {
       clear(head).append(
         sectionHead({
           id: 'highlights',
-          index: '07',
-          kicker: 'Official clips · straight from the team and the league',
           title: ['The ', h('em', 'highlights')],
-          lede: 'New clips appear on their own once they are posted after each game.',
           actions: channel,
         }),
       );
@@ -129,7 +126,7 @@ export function createHighlights() {
           { label: 'More from the Raptors channel' },
         );
         row.el.dataset.reveal = 'up';
-        body.append(h('div.strip-head.reels__more', { 'data-reveal': 'up' }, h('p.rule.t-label', h('b', 'More from the team'), h('span', 'Shows, interviews and everything else')), row.nav), row.el);
+        body.append(h('div.strip-head.reels__more', { 'data-reveal': 'up' }, h('p.rule.t-label', h('b', 'More videos')), row.nav), row.el);
       }
       motion.scan(el);
     },
@@ -169,9 +166,7 @@ export function createNews() {
       clear(head).append(
         sectionHead({
           id: 'news',
-          index: '08',
-          kicker: 'Headlines · every story opens at its source',
-          title: ['The ', h('em', 'wire')],
+          title: ['Latest ', h('em', 'news')],
         }),
       );
       clear(body).append(h('div.wire__grid', { 'data-reveal-group': '', 'data-stagger': '0.05' }, list.map((a, i) => story(a, { big: i === 0 }))));

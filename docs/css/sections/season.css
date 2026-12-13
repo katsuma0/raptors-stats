@@ -9,7 +9,7 @@
   gap: 18px;
 }
 .season__kpis {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 .season__row {
   display: grid;

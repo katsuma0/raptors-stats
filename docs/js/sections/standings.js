@@ -100,10 +100,7 @@ export function createStandings() {
       clear(head).append(
         sectionHead({
           id: 'standings',
-          index: '06',
-          kicker: me ? `${fmt.ordinal(me.seed)} in the East · ${me.w}–${me.l}` : 'NBA standings',
           title: ['The ', h('em', 'standings')],
-          lede: 'Top six go straight to the playoffs. Seven to ten play in.',
         }),
       );
       const seg = segmented({

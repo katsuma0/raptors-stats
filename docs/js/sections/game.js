@@ -42,7 +42,6 @@ export function createGame() {
     clear(head).append(
       sectionHead({
         id: 'game',
-        index: '01',
         kicker,
         title,
         actions: live ? null : [shareButton(() => ({ title: document.title, text: kicker, url: `${location.origin}${location.pathname}#/game/${shownId}` }), { text: 'Share this game' })],
@@ -101,7 +100,7 @@ export function createGame() {
     const past = data.completed.filter((g) => g.id !== data.lastGame?.id).slice(-14).reverse();
     if (!past.length) return;
     const row = strip(past.map(resultCard), { label: 'Earlier results' });
-    more.append(h('div.strip-head', { 'data-reveal': 'up' }, h('p.rule.t-label', h('b', 'Earlier results'), h('span', `${data.completed.length} games played`)), row.nav), row.el, h('p.game-more__foot', { 'data-reveal': 'up' }, h('a.link', { href: '#schedule' }, 'Every game, by month', icon('arrow-down', { size: 16 }))));
+    more.append(h('div.strip-head', { 'data-reveal': 'up' }, h('p.rule.t-label', h('b', 'Earlier results')), row.nav), row.el, h('p.game-more__foot', { 'data-reveal': 'up' }, h('a.link', { href: '#schedule' }, 'Every game, by month', icon('arrow-down', { size: 16 }))));
     motion.scan(more);
   }
 

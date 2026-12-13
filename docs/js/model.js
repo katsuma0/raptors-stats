@@ -61,9 +61,9 @@ export const COL = {
 };
 
 /** Box score (one game): what a fan expects left to right. */
-export const BOX_COLUMNS = [COL.min, COL.pts, COL.reb, COL.ast, COL.stl, COL.blk, COL.tov, COL.fg, COL.tp, COL.ft, COL.oreb, COL.dreb, COL.pf, COL.plusMinus];
+export const BOX_COLUMNS = [COL.min, COL.pts, COL.reb, COL.ast, COL.stl, COL.blk, COL.tov, COL.fg, COL.tp, COL.ft];
 /** Player game log rows. */
-export const LOG_COLUMNS = [COL.min, COL.pts, COL.reb, COL.ast, COL.stl, COL.blk, COL.tov, COL.fg, COL.tp, COL.ft, COL.plusMinus];
+export const LOG_COLUMNS = [COL.min, COL.pts, COL.reb, COL.ast, COL.stl, COL.blk, COL.tov, COL.fg, COL.tp, COL.ft];
 
 const avgCol = (key, label, title, digits = 1, best = 'max') => ({
   key,
@@ -103,8 +103,6 @@ export const LEADER_CATS = [
   { key: 'tpm', label: 'Threes', short: '3PM', unit: 'made per game', digits: 1 },
   { key: 'fgPct', label: 'Field goal %', short: 'FG%', unit: 'percent', digits: 1, pct: true },
   { key: 'tpPct', label: 'Three-point %', short: '3P%', unit: 'percent', digits: 1, pct: true },
-  { key: 'plusMinus', label: 'Plus/minus', short: '+/−', unit: 'per game', digits: 1, signed: true },
-  { key: 'min', label: 'Minutes', short: 'MPG', unit: 'per game', digits: 1 },
 ];
 
 /* ───────────────────────── game derivations ───────────────────────── */
@@ -147,9 +145,6 @@ export function compareRows(detail) {
     row('Steals', 'stl'),
     row('Blocks', 'blk'),
     row('Turnovers', 'tov', { lowerIsBetter: true }),
-    row('Points in the paint', 'paintPts'),
-    row('Fast-break points', 'fastBreakPts'),
-    row('Points off turnovers', 'ptsOffTov'),
   ].filter((r) => r.tor != null && r.opp != null);
 }
 

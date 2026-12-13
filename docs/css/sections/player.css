@@ -195,7 +195,7 @@
 }
 
 .pl__avgs {
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 .pl__avgs .tile__value {
   font-size: clamp(40px, 4.4vw, 58px);
@@ -291,7 +291,7 @@
 }
 .pl__shoot-nums {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px;
   padding-bottom: 14px;
   border-bottom: 1px solid var(--line);

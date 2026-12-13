@@ -215,15 +215,6 @@ export function createSchedule() {
     } else {
       next.append(h('ol.sched__list.sched__list--next', { 'data-reveal-group': '', 'data-stagger': '0.06' }, up.map((g, i) => gameRow(g, { nextId: data.nextGame?.id, big: i === 0 }))));
     }
-    next.append(
-      h(
-        'div.sched__sub',
-        { 'data-reveal': 'up' },
-        h('p.sched__sub-title', icon('calendar-plus', { size: 20 }), 'Never miss a tip-off'),
-        h('p.sched__sub-text', 'Subscribe once and every game lands in your calendar, with tip times that update themselves.'),
-        seasonCalendarButton({ variant: 'solid', text: 'Subscribe to the season' }),
-      ),
-    );
   }
 
   return {
@@ -242,10 +233,7 @@ export function createSchedule() {
       clear(head).append(
         sectionHead({
           id: 'schedule',
-          index: '05',
-          kicker: left ? `${left} games to go · ${homeLeft} at Scotiabank Arena` : 'Season complete',
           title: ['The ', h('em', 'schedule')],
-          lede: 'Every game in your own time zone. Tap one to add it to your calendar.',
           actions: seasonCalendarButton({ variant: 'ghost', text: 'Subscribe' }),
         }),
       );

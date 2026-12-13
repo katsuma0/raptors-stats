@@ -87,10 +87,7 @@ export function createLeaders() {
       clear(head).append(
         sectionHead({
           id: 'leaders',
-          index: '03',
-          kicker: `Per-game leaders · ${db.team?.gp ?? db.counted.length} games`,
           title: ['Team ', h('em', 'leaders')],
-          lede: 'Who is carrying what. Pick a category.',
         }),
         h('div.leaders__cats', { 'data-reveal': 'up' }, seg.el),
       );

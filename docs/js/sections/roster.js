@@ -139,10 +139,7 @@ export function createRoster() {
       clear(head).append(
         sectionHead({
           id: 'roster',
-          index: '02',
-          kicker: [`${roster.length} players`, canadians ? `${canadians} Canadian${canadians > 1 ? 's' : ''}` : null, hurt ? `${hurt} on the injury report` : null].filter(Boolean).join(' · '),
-          title: ['The ', h('em', 'squad')],
-          lede: 'Tap any player for his game log, shot chart, splits and season highs.',
+          title: ['The ', h('em', 'roster')],
           actions: [posSeg.el, viewSeg.el],
         }),
       );

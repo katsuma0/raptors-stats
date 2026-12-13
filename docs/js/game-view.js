@@ -11,7 +11,7 @@ import { motion } from './motion.js';
 import { icon } from './icons.js';
 import { flowChart, court, versus, meters, shotZone } from './charts.js';
 import { statTable } from './table.js';
-import { segmented, teamMark, playerChip, pill, statTile, roller, liveBadge } from './ui.js';
+import { segmented, teamMark, playerChip, pill, roller, liveBadge } from './ui.js';
 import { BOX_COLUMNS, ZONES, topPerformers, feats, compareRows, gameShots, otLabel } from './model.js';
 import { openPlayer } from './router.js';
 import { playVideo } from './overlay.js';
@@ -97,72 +97,22 @@ function scoreboard(detail) {
       tr.append(h('td', h(`span.ls__t.t-led${side === 'tor' ? '' : '.t-led--dim'}`, String(t.score))));
       body.append(tr);
     }
-    const foot = h('tr', h('th.t-mono', { scope: 'row' }, 'Qtr margin'));
-    for (let i = 0; i < n; i++) {
-      const a = d.teams.tor.linescores[i];
-      const b = d.teams.opp.linescores[i];
-      const diff = a != null && b != null ? a - b : null;
-      foot.append(h('td.t-mono', { class: diff > 0 ? 'is-up' : null }, diff == null ? '' : fmt.signed(diff)));
-    }
-    foot.append(h('td.t-mono', { class: margin > 0 ? 'is-up' : null }, fmt.signed(margin)));
-    sub.append(h('table.ls', h('caption.sr-only', 'Score by quarter'), h('thead', head), body, h('tfoot', foot)));
+    sub.append(h('table.ls', h('caption.sr-only', 'Score by quarter'), h('thead', head), body));
   }
 
   update(detail);
   return { el, update };
 }
-
-/* ───────────────────────── facts strip ───────────────────────── */
-
-function facts(detail) {
-  const el = h('div.tiles.game__facts', { 'data-reveal-group': '', 'data-stagger': '0.05' });
-  function update(d) {
-    clear(el);
-    const f = d.flow;
-    const items = [
-      { label: 'Biggest Raptors lead', value: f.largestLead.tor, decimals: 0, prefix: f.largestLead.tor ? '+' : '', tone: 'hot' },
-      { label: `Biggest ${d.teams.opp.team.abbr} lead`, value: f.largestLead.opp, decimals: 0, prefix: f.largestLead.opp ? '+' : '', tone: 'dim' },
-      { label: 'Lead changes', value: f.leadChanges, decimals: 0, sub: `${f.ties} ${f.ties === 1 ? 'tie' : 'ties'}` },
-      { label: 'Time in front', value: f.timeLedPct.tor, decimals: 0, suffix: '%', sub: `${d.teams.opp.team.abbr} ${fmt.int(f.timeLedPct.opp)}%` },
-      { label: 'Best run', value: f.bestRun.tor, decimals: 0, suffix: '–0', sub: `${d.teams.opp.team.abbr} best ${f.bestRun.opp}–0` },
-    ];
-    if (d.attendance) items.push({ label: 'Attendance', value: d.attendance, decimals: 0, group: true, sub: d.venue?.name || null, tone: 'dim' });
-    el.dataset.n = String(items.length);
-    for (const item of items) {
-      const tile = statTile(item);
-      tile.dataset.reveal = 'up';
-      el.append(tile);
-    }
-    motion.scan(el);
-  }
-  update(detail);
-  return { el, update };
-}
-
-/* ───────────────────────── top performers ───────────────────────── */
 
 function splitName(name) {
   const i = name.indexOf(' ');
   return i === -1 ? ['', name] : [name.slice(0, i), name.slice(i + 1)];
 }
 
-function shotDots(made, att) {
-  const dots = h('span.perf__dots', { 'aria-hidden': 'true' });
-  for (let i = 0; i < Math.min(att, 30); i++) dots.append(h('i', { class: i < made ? 'is-made' : null }));
-  return dots;
-}
-
 function performerCard(line, { lead = false, tag = null, onPlayer }) {
   const [first, last] = splitName(line.name);
   const notable = feats(line);
   const label = `${line.name}: ${line.pts} points, ${line.reb} rebounds, ${line.ast} assists`;
-  const extras = [
-    line.stl ? `${line.stl} STL` : null,
-    line.blk ? `${line.blk} BLK` : null,
-    line.tpa ? `${line.tpm}-${line.tpa} 3PT` : null,
-    line.fta ? `${line.ftm}-${line.fta} FT` : null,
-    `${line.tov} TO`,
-  ].filter(Boolean);
   const clickable = !!onPlayer;
   const el = h(
     clickable ? 'button.perf' : 'div.perf',
@@ -173,15 +123,14 @@ function performerCard(line, { lead = false, tag = null, onPlayer }) {
       'span.perf__body',
       tag,
       h('span.perf__name', h('small', first), last),
-      h('span.perf__meta.t-mono', [line.jersey ? `#${line.jersey}` : null, line.pos, `${line.min} MIN`, `${fmt.signed(line.plusMinus)} +/−`, line.starter ? null : 'Bench'].filter(Boolean).join(' · ')),
+      h('span.perf__meta.t-mono', [line.jersey ? `#${line.jersey}` : null, line.pos, `${line.min} MIN`].filter(Boolean).join(' · ')),
       h(
         'span.perf__stats',
         h('span.is-hot', h('b', String(line.pts)), h('i.t-label', 'PTS')),
         h('span', h('b', String(line.reb)), h('i.t-label', 'REB')),
         h('span', h('b', String(line.ast)), h('i.t-label', 'AST')),
       ),
-      h('span.perf__shots.t-mono', h('span', 'FG ', h('b', `${line.fgm}/${line.fga}`)), shotDots(line.fgm, line.fga)),
-      h('span.perf__extra.t-mono', extras.join(' · ')),
+      h('span.perf__shots.t-mono', h('span', 'Shooting ', h('b', `${line.fgm} of ${line.fga}`))),
       notable.length ? h('span.perf__feats', notable.slice(0, 2).map((f) => pill(f, 'accent'))) : null,
     ),
   );
@@ -194,28 +143,16 @@ function performers(detail, { onPlayer }) {
   let signature = '';
   function update(d) {
     const top = topPerformers(d, 'tor', 3);
-    const best = topPerformers(d, 'opp', 1)[0];
-    const sig = JSON.stringify([top.map((p) => [p.id, p.pts, p.reb, p.ast, p.fga, p.min]), best && [best.id, best.pts, best.reb, best.ast]]);
+    const sig = JSON.stringify(top.map((p) => [p.id, p.pts, p.reb, p.ast, p.fga, p.min]));
     if (sig === signature) return;
     const first = !signature;
     signature = sig;
     clear(el);
     top.forEach((line, i) => {
-      const tag = i === 0 ? h('span.pill.pill--gold', icon('star', { size: 12 }), h('span', d.status.state === 'post' ? 'Player of the game' : 'Leading the way')) : null;
+      const tag = i === 0 ? h('span.pill.pill--gold', icon('star', { size: 12 }), h('span', d.status.state === 'post' ? 'Player of the game' : 'Leading')) : null;
       const card = performerCard(line, { lead: i === 0, tag, onPlayer: onPlayer && db()?.playersById.has(line.id) ? onPlayer : null });
       el.append(card);
     });
-    if (best) {
-      el.append(
-        h(
-          'p.perfs__opp',
-          { 'data-reveal': 'up' },
-          h('span.t-label', `${d.teams.opp.team.short} — top line`),
-          playerChip(best, { size: 40, jersey: best.jersey, sub: `${best.min} MIN · ${best.fgm}-${best.fga} FG` }),
-          h('span.stat-line', ['pts', 'reb', 'ast'].map((k) => h('span.stat-line__item', h('b', String(best[k])), ` ${k.toUpperCase()}`))),
-        ),
-      );
-    }
     if (first) return; // the caller scans the whole view once
     for (const node of el.children) node.removeAttribute('data-reveal');
     motion.scan(el);
@@ -230,19 +167,6 @@ function flowBlock(detail) {
   let mode = 'lead';
   let current = detail;
   const host = h('div.game__chart', { 'data-in': '' });
-  const seg = segmented({
-    label: 'Chart type',
-    size: 'sm',
-    value: mode,
-    options: [
-      { value: 'lead', label: 'Lead tracker' },
-      { value: 'prob', label: 'Win probability' },
-    ],
-    onChange(v) {
-      mode = v;
-      draw(true);
-    },
-  });
   function draw(replay = false) {
     clear(host);
     host.append(flowChart(current, { mode, height: window.matchMedia('(max-width: 599px)').matches ? 220 : 300 }));
@@ -252,7 +176,7 @@ function flowBlock(detail) {
   const el = h(
     'section.game__block.game__block--flow.panel',
     { 'data-reveal': 'up' },
-    h('header.panel__head', h('h3.panel__title', 'Game flow'), detail.winProb?.length ? seg.el : null),
+    h('header.panel__head', h('h3.panel__title', 'Who led')),
     h('div.panel__body', host),
   );
   return {
@@ -385,7 +309,7 @@ function compareBlock(detail) {
     host.append(versus(rows, { torLabel: d.teams.tor.team.abbr, oppLabel: d.teams.opp.team.abbr, label: 'Team comparison' }));
   }
   draw(detail);
-  const el = h('section.game__block.game__block--compare.panel', { 'data-reveal': 'up' }, h('header.panel__head', h('h3.panel__title', 'Tale of the tape')), h('div.panel__body', host));
+  const el = h('section.game__block.game__block--compare.panel', { 'data-reveal': 'up' }, h('header.panel__head', h('h3.panel__title', 'Team stats')), h('div.panel__body', host));
   return { el, update: draw };
 }
 
@@ -576,7 +500,6 @@ function watchBlock(detail, game) {
     }
     const extra = h('p.game__links.t-mono');
     if (links.boxscore || links.espn) extra.append(h('a', { href: links.boxscore || links.espn, target: '_blank', rel: 'noopener' }, 'ESPN box score ↗'));
-    if (d.officials?.length) extra.append(h('span', `Officials: ${d.officials.join(', ')}`));
     side.append(extra);
     el.append(h('div.game__watch', clips.children.length ? clips : null, side));
   }
@@ -602,17 +525,16 @@ export function gameView(detail, { game = null, mode = 'section', onPlayer = (id
 
   const el = h(`div.game.game--${mode}`, { dataset: { state: detail.status.state } });
   el.append(add(scoreboard(detail)));
-  if (hasFlow || live) el.append(add(facts(detail)));
   if (detail.teams.tor.players.some((p) => p.played)) {
-    el.append(h('div.game__perfs', h('h3.game__sub.t-label', live ? 'Who is cooking' : 'Top performers'), add(performers(detail, { onPlayer }))));
+    el.append(h('div.game__perfs', h('h3.game__sub.t-label', 'Top performers'), add(performers(detail, { onPlayer }))));
   }
   const grid = h('div.game__grid');
-  if (hasFlow || live) grid.append(add(flowBlock(detail)));
+  if (mode !== 'section' && (hasFlow || live)) grid.append(add(flowBlock(detail)));
   if (detail.shots?.length || live) grid.append(add(shotsBlock(detail)));
   grid.append(add(compareBlock(detail)));
   el.append(grid);
   el.append(add(boxBlock(detail, { onPlayer })));
-  if (detail.plays?.length || live) el.append(add(playsBlock(detail, { live })));
+  if (mode !== 'section' && (detail.plays?.length || live)) el.append(add(playsBlock(detail, { live })));
   el.append(add(watchBlock(detail, game)));
 
   return {
