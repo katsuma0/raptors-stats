@@ -239,3 +239,21 @@ export const lastPlayed = (stats, n = 5) => (stats?.log || []).filter((l) => l.p
 export function lineSentence(l) {
   return `${l.pts} PTS, ${l.reb} REB, ${l.ast} AST on ${l.fgm}-${l.fga} FG`;
 }
+
+/* ───────────────────────── clips ───────────────────────── */
+
+/** Length of one part of a highlight video in the clip feed, in seconds. */
+export const CLIP_PART = 30;
+
+/** Split a video of `duration` seconds into parts of about CLIP_PART seconds; a tail shorter than 12 s joins the part before it. */
+export function splitParts(duration) {
+  const d = Math.max(0, Math.floor(duration));
+  if (!d) return [{ start: 0, end: null }];
+  const parts = [];
+  for (let start = 0; start < d; start += CLIP_PART) parts.push({ start, end: Math.min(d, start + CLIP_PART) });
+  if (parts.length > 1 && parts.at(-1).end - parts.at(-1).start < 12) {
+    const tail = parts.pop();
+    parts.at(-1).end = tail.end;
+  }
+  return parts;
+}

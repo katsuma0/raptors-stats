@@ -2,6 +2,7 @@
 
 import { h, clear, dates, img, ytThumb } from '../util.js';
 import { icon } from '../icons.js';
+import { shortsButton } from '../shorts.js';
 import { motion } from '../motion.js';
 import { openGame } from '../router.js';
 import { playVideo } from '../overlay.js';
@@ -55,7 +56,7 @@ export function createHighlights() {
         sectionHead({
           id: 'highlights',
           title: ['The ', h('em', 'highlights')],
-          actions: channel,
+          actions: [shortsButton({ text: 'Watch clips' }), channel],
         }),
       );
       clear(body);
