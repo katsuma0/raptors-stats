@@ -41,7 +41,7 @@ export function createLeaders() {
         h('span.leader__name', h('small', p.first), p.last),
         h(
           'span.leader__value',
-          h('b.t-num', { 'data-count': top.value, 'data-decimals': cat.digits, 'data-signed': cat.signed ? '' : null, 'data-suffix': cat.pct ? '%' : null }),
+          h('b.t-num', { class: cat.pct ? 'is-pct' : null, 'data-count': top.value, 'data-decimals': cat.digits, 'data-signed': cat.signed ? '' : null, 'data-suffix': cat.pct ? '%' : null }),
           h('span.t-mono', cat.short, h('br'), cat.unit),
         ),
         h('span.leader__meta.t-mono', [p.posName, p.jersey ? `#${p.jersey}` : null, p.stats ? `${p.stats.gp} games` : null].filter(Boolean).join(' · ')),

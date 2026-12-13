@@ -640,3 +640,11 @@
     padding-inline: 4px;
   }
 }
+
+/* percentages are wider than plain numbers: keep the plate the same height */
+.leader__value b.is-pct {
+  font-size: clamp(64px, 7vw, 104px);
+}
+.leader__name {
+  white-space: nowrap;
+}

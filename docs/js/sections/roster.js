@@ -9,7 +9,7 @@ import { statTable } from '../table.js';
 import { SEASON_COLUMNS, experienceLabel, lastPlayed } from '../model.js';
 
 const POS = [
-  { value: 'all', label: 'Everyone', test: () => true },
+  { value: 'all', label: 'All', test: () => true },
   { value: 'G', label: 'Guards', test: (p) => /G/.test(p.pos) },
   { value: 'F', label: 'Forwards', test: (p) => /F/.test(p.pos) },
   { value: 'C', label: 'Centres', test: (p) => /C/.test(p.pos) },

@@ -16,7 +16,7 @@ export function sectionHead({ id, index = '', kicker = '', title, lede = '', act
   return h(
     'header.section-head',
     kicker && h('p.section-head__kicker', { 'data-reveal': 'up' }, h('span', kicker)),
-    h('h2.section-head__title', { id: `${id}-title`, 'data-split': 'chars' }, title),
+    h('h2.section-head__title', { id: `${id}-title`, 'data-reveal': 'up' }, title),
     actions && h('div.section-head__actions', { 'data-reveal': 'up', 'data-delay': '0.2' }, actions),
   );
 }

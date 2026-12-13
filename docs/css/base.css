@@ -456,23 +456,18 @@ html.lenis body {
 .section-head__title {
   grid-column: 1;
   font-family: var(--f-d);
-  font-style: italic;
-  font-weight: 900;
-  font-stretch: 50%;
-  font-size: clamp(64px, 11.4vw, 164px);
-  line-height: 0.8;
-  letter-spacing: -0.012em;
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 80%;
+  font-size: clamp(40px, 6.4vw, 88px);
+  line-height: 0.95;
+  letter-spacing: 0.005em;
   text-transform: uppercase;
-  margin-left: -0.03em;
-  padding-right: 0.08em; /* room for the italic overhang inside split masks */
   text-wrap: balance;
 }
 .section-head__title em {
   font-style: inherit;
-  color: #000;
-  -webkit-text-stroke: clamp(1.5px, 0.02em, 3px) #fff;
-  paint-order: stroke fill;
-  padding-right: 0.06em;
+  color: var(--hot);
 }
 .section-head__lede {
   grid-column: 1;
