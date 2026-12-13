@@ -1,11 +1,11 @@
 // Hash router for the two detail overlays, so every player and every game has a shareable URL
 // and the browser's back button closes the overlay:
-//   #/player/<playerId>      #/game/<gameId>      #/clips/<videoId>
+//   #/player/<playerId>      #/game/<gameId>
 // Plain section anchors (#roster, #schedule …) are left to the scroll system.
 
 import { bus } from './data.js';
 
-const ROUTE = /^#\/(player|game|clips)\/([\w-]+)/;
+const ROUTE = /^#\/(player|game)\/([\w-]+)/;
 
 const handlers = new Map(); // kind → { open(id, { from }), close() }
 let active = null; // { kind, id }
@@ -28,10 +28,6 @@ export function openPlayer(id, from = null) {
 
 export function openGame(id, from = null) {
   navigate(`#/game/${id}`, from);
-}
-
-export function openClips(id = 'latest', from = null) {
-  navigate(`#/clips/${id}`, from);
 }
 
 function navigate(hash, from) {

@@ -12,7 +12,6 @@ import { icon } from './icons.js';
 import { flowChart, court, versus, meters, shotZone } from './charts.js';
 import { statTable } from './table.js';
 import { segmented, teamMark, playerChip, pill, roller, liveBadge } from './ui.js';
-import { shortsButton } from './shorts.js';
 import { BOX_COLUMNS, ZONES, topPerformers, feats, compareRows, gameShots, otLabel } from './model.js';
 import { openPlayer } from './router.js';
 import { playVideo } from './overlay.js';
@@ -480,8 +479,6 @@ function watchBlock(detail, game) {
     const clips = h('div.game__clips');
     if (vids.length) {
       for (const v of vids.slice(0, 3)) clips.append(videoCard(v));
-      const reel = vids.find((v) => v.kind === 'game');
-      if (reel) clips.append(shortsButton({ text: 'Watch as clips', videoId: reel.id }));
     } else if (d.status.state === 'post') {
       clips.append(
         h(

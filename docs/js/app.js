@@ -20,7 +20,6 @@ import { createStandings } from './sections/standings.js';
 import { createHighlights, createNews } from './sections/media.js';
 import { createPlayerOverlay } from './overlays/player.js';
 import { createGameOverlay } from './overlays/game.js';
-import { createShorts } from './shorts.js';
 
 const BASE_TITLE = document.title;
 const SHORT_TITLE = BASE_TITLE.split(' — ')[0];
@@ -86,7 +85,6 @@ async function start() {
 
   register('player', createPlayerOverlay());
   register('game', createGameOverlay());
-  register('clips', createShorts());
 
   bus.on('data', ({ db: next }) => {
     for (const section of sections) safeUpdate(section, next);
