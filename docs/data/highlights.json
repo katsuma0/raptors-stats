@@ -1,7 +1,51 @@
 {
- "generatedAt": "2026-12-12T17:33:24Z",
+ "generatedAt": "2026-12-13T17:47:10Z",
  "schema": 1,
  "videos": [
+  {
+   "channel": "Toronto Raptors",
+   "gameId": null,
+   "id": "FoqLXpTd5v8",
+   "kind": "other",
+   "provider": "youtube",
+   "publishedAt": "2026-12-12T20:09:10Z",
+   "thumb": "https://i.ytimg.com/vi/FoqLXpTd5v8/hqdefault.jpg",
+   "title": "Toronto Raptors Full Media Availability | Practice | December 12, 2026",
+   "url": "https://www.youtube.com/watch?v=FoqLXpTd5v8"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": null,
+   "id": "XvwBaDNUn4g",
+   "kind": "other",
+   "provider": "youtube",
+   "publishedAt": "2026-12-12T20:06:35Z",
+   "thumb": "https://i.ytimg.com/vi/XvwBaDNUn4g/hqdefault.jpg",
+   "title": "Darko Rajakovic | Practice | December 12, 2026",
+   "url": "https://www.youtube.com/watch?v=XvwBaDNUn4g"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": null,
+   "id": "-FDXsF-evbs",
+   "kind": "other",
+   "provider": "youtube",
+   "publishedAt": "2026-12-12T20:01:30Z",
+   "thumb": "https://i.ytimg.com/vi/-FDXsF-evbs/hqdefault.jpg",
+   "title": "RJ Barrett | Practice | December 12, 2026",
+   "url": "https://www.youtube.com/watch?v=-FDXsF-evbs"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": null,
+   "id": "UqZtkrGgyYg",
+   "kind": "other",
+   "provider": "youtube",
+   "publishedAt": "2026-12-12T19:54:50Z",
+   "thumb": "https://i.ytimg.com/vi/UqZtkrGgyYg/hqdefault.jpg",
+   "title": "Jakob Poeltl | Practice | December 12, 2026",
+   "url": "https://www.youtube.com/watch?v=UqZtkrGgyYg"
+  },
   {
    "channel": "Toronto Raptors",
    "gameId": null,
