@@ -1,13 +1,22 @@
 {
  "articles": [
   {
-   "description": "Toronto Raptors (10-13, eighth in the Eastern Conference) vs. Oklahoma City Thunder (12-12, 10th in the Western Conference)",
-   "headline": "Oklahoma City faces Toronto, looks to break home skid",
-   "id": "50758533",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910099.png?templateId=espn.all.awayhome.16x9.1",
-   "published": "2026-12-12T07:03:35Z",
+   "description": "Toronto Raptors (10-14, eighth in the Eastern Conference) vs. Charlotte Hornets (6-17, 14th in the Eastern Conference)",
+   "headline": "Reid and the Hornets host conference foe Toronto",
+   "id": "50777926",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910104.png?templateId=espn.all.awayhome.16x9.1",
+   "published": "2026-12-14T07:03:35Z",
    "type": "Preview",
-   "url": "https://www.espn.com/nba/preview?gameId=401910099"
+   "url": "https://www.espn.com/nba/preview?gameId=401910104"
+  },
+  {
+   "description": "Shai Gilgeous-Alexander scored 32 points, and the Oklahoma City Thunder rallied in the fourth quarter for a 116-110 win over the Toronto Raptors on Sunday.",
+   "headline": "Thunder rally in the 4th quarter and beat the Raptors 116-110",
+   "id": "50774659",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910099.png?templateId=espn.all.awayhome.16x9.1",
+   "published": "2026-12-13T23:29:47Z",
+   "type": "Recap",
+   "url": "https://www.espn.com/nba/recap?gameId=401910099"
   },
   {
    "description": "Scottie Barnes had 27 points and a season-high 11 assists, Jamison Battle scored all 23 of his points in the first half and the Toronto Raptors beat the Milwaukee Bucks 130-119 on Thursday night.",
@@ -98,17 +107,8 @@
    "published": "2026-12-02T05:19:45Z",
    "type": "HeadlineNews",
    "url": "https://www.espn.com/nba/story/_/id/50660569/raptors-rajakovic-calls-officiating-loss-unacceptable"
-  },
-  {
-   "description": "Kevin Durant scored 23 points and the Houston Rockets withstood a 39-point game from Scottie Barnes to beat the Toronto Raptors 119-114 on Tuesday night and extend their winning streak to five games.",
-   "headline": "Kevin Durant and Rockets survive Scottie Barnes' 39 points, top Raptors 119-114 for 5th straight win",
-   "id": "50660314",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910072.png?templateId=espn.all.awayhome.16x9.1",
-   "published": "2026-12-02T04:16:34Z",
-   "type": "Recap",
-   "url": "https://www.espn.com/nba/recap?gameId=401910072"
   }
  ],
- "generatedAt": "2026-12-12T10:33:36Z",
+ "generatedAt": "2026-12-14T10:09:53Z",
  "schema": 1
 }

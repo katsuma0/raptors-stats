@@ -1,7 +1,62 @@
 {
- "generatedAt": "2026-12-13T17:47:10Z",
+ "generatedAt": "2026-12-14T10:09:53Z",
  "schema": 1,
  "videos": [
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401910099",
+   "id": "jK6Zt7d_wLM",
+   "kind": "postgame",
+   "provider": "youtube",
+   "publishedAt": "2026-12-14T00:50:49Z",
+   "thumb": "https://i.ytimg.com/vi/jK6Zt7d_wLM/hqdefault.jpg",
+   "title": "Toronto Raptors Full Media Availability | Post Game at Thunder | December 13, 2026",
+   "url": "https://www.youtube.com/watch?v=jK6Zt7d_wLM"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401910099",
+   "id": "PiKumcT8q2E",
+   "kind": "postgame",
+   "provider": "youtube",
+   "publishedAt": "2026-12-14T00:50:29Z",
+   "thumb": "https://i.ytimg.com/vi/PiKumcT8q2E/hqdefault.jpg",
+   "title": "Darko Rajakovic | Post Game at Thunder | December 13, 2026",
+   "url": "https://www.youtube.com/watch?v=PiKumcT8q2E"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401910099",
+   "id": "FV2wN6T4TeY",
+   "kind": "postgame",
+   "provider": "youtube",
+   "publishedAt": "2026-12-14T00:42:59Z",
+   "thumb": "https://i.ytimg.com/vi/FV2wN6T4TeY/hqdefault.jpg",
+   "title": "Ja'Kobe Walter | Post Game at Thunder | December 13, 2026",
+   "url": "https://www.youtube.com/watch?v=FV2wN6T4TeY"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401910099",
+   "id": "Qtdola4LLpk",
+   "kind": "game",
+   "provider": "youtube",
+   "publishedAt": "2026-12-13T23:44:25Z",
+   "thumb": "https://i.ytimg.com/vi/Qtdola4LLpk/hqdefault.jpg",
+   "title": "Raptors vs Thunder Game Highlights | December 13, 2026",
+   "url": "https://www.youtube.com/watch?v=Qtdola4LLpk"
+  },
+  {
+   "channel": "NBA",
+   "gameId": "401910099",
+   "id": "BR3-PHbyNZw",
+   "kind": "game",
+   "provider": "youtube",
+   "publishedAt": "2026-12-13T23:26:51Z",
+   "thumb": "https://i.ytimg.com/vi/BR3-PHbyNZw/hqdefault.jpg",
+   "title": "RAPTORS at THUNDER | FULL GAME HIGHLIGHTS | December 13, 2026",
+   "url": "https://www.youtube.com/watch?v=BR3-PHbyNZw"
+  },
   {
    "channel": "Toronto Raptors",
    "gameId": null,

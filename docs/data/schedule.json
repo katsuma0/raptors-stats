@@ -1958,11 +1958,83 @@
    ],
    "countsForStats": true,
    "date": "2026-12-13T20:30Z",
-   "hasDetail": false,
-   "highlights": [],
+   "hasDetail": true,
+   "highlights": [
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910099",
+     "id": "Qtdola4LLpk",
+     "kind": "game",
+     "provider": "youtube",
+     "publishedAt": "2026-12-13T23:44:25Z",
+     "thumb": "https://i.ytimg.com/vi/Qtdola4LLpk/hqdefault.jpg",
+     "title": "Raptors vs Thunder Game Highlights | December 13, 2026",
+     "url": "https://www.youtube.com/watch?v=Qtdola4LLpk"
+    },
+    {
+     "channel": "NBA",
+     "gameId": "401910099",
+     "id": "BR3-PHbyNZw",
+     "kind": "game",
+     "provider": "youtube",
+     "publishedAt": "2026-12-13T23:26:51Z",
+     "thumb": "https://i.ytimg.com/vi/BR3-PHbyNZw/hqdefault.jpg",
+     "title": "RAPTORS at THUNDER | FULL GAME HIGHLIGHTS | December 13, 2026",
+     "url": "https://www.youtube.com/watch?v=BR3-PHbyNZw"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910099",
+     "id": "FV2wN6T4TeY",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-14T00:42:59Z",
+     "thumb": "https://i.ytimg.com/vi/FV2wN6T4TeY/hqdefault.jpg",
+     "title": "Ja'Kobe Walter | Post Game at Thunder | December 13, 2026",
+     "url": "https://www.youtube.com/watch?v=FV2wN6T4TeY"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910099",
+     "id": "PiKumcT8q2E",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-14T00:50:29Z",
+     "thumb": "https://i.ytimg.com/vi/PiKumcT8q2E/hqdefault.jpg",
+     "title": "Darko Rajakovic | Post Game at Thunder | December 13, 2026",
+     "url": "https://www.youtube.com/watch?v=PiKumcT8q2E"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910099",
+     "id": "jK6Zt7d_wLM",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-14T00:50:49Z",
+     "thumb": "https://i.ytimg.com/vi/jK6Zt7d_wLM/hqdefault.jpg",
+     "title": "Toronto Raptors Full Media Availability | Post Game at Thunder | December 13, 2026",
+     "url": "https://www.youtube.com/watch?v=jK6Zt7d_wLM"
+    }
+   ],
    "home": false,
    "id": "401910099",
-   "leaders": null,
+   "leaders": {
+    "ast": {
+     "id": "4395724",
+     "name": "Immanuel Quickley",
+     "value": 11
+    },
+    "pts": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 24
+    },
+    "reb": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 14
+    }
+   },
    "links": {
     "espn": "https://www.espn.com/nba/game/_/gameId/401910099/raptors-thunder",
     "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Thunder%20game%20highlights%20December%2013%2C%202026"
@@ -1979,16 +2051,22 @@
     "name": "Oklahoma City Thunder",
     "short": "Thunder"
    },
-   "recordAfter": null,
-   "result": null,
+   "recordAfter": "10-14",
+   "result": {
+    "margin": -6,
+    "opp": 116,
+    "ot": 0,
+    "tor": 110,
+    "win": false
+   },
    "seasonType": 2,
    "seasonTypeName": "Regular Season",
-   "settled": false,
+   "settled": true,
    "status": {
-    "completed": false,
-    "detail": "Sun, December 13th at 3:30 PM EST",
+    "completed": true,
+    "detail": "Final",
     "postponed": false,
-    "state": "pre"
+    "state": "post"
    },
    "timeTBD": false,
    "venue": {
@@ -4578,6 +4656,6 @@
    }
   }
  ],
- "generatedAt": "2026-12-12T09:42:01Z",
+ "generatedAt": "2026-12-14T10:09:53Z",
  "schema": 1
 }
