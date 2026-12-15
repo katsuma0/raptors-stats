@@ -2079,11 +2079,27 @@
    "broadcasts": [],
    "countsForStats": true,
    "date": "2026-12-15T00:00Z",
-   "hasDetail": false,
+   "hasDetail": true,
    "highlights": [],
    "home": false,
    "id": "401910104",
-   "leaders": null,
+   "leaders": {
+    "ast": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 6
+    },
+    "pts": {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "value": 29
+    },
+    "reb": {
+     "id": "4431893",
+     "name": "Jamison Battle",
+     "value": 11
+    }
+   },
    "links": {
     "espn": "https://www.espn.com/nba/game/_/gameId/401910104/raptors-hornets",
     "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Hornets%20game%20highlights%20December%2014%2C%202026"
@@ -2100,16 +2116,22 @@
     "name": "Charlotte Hornets",
     "short": "Hornets"
    },
-   "recordAfter": null,
-   "result": null,
+   "recordAfter": "10-15",
+   "result": {
+    "margin": -11,
+    "opp": 110,
+    "ot": 0,
+    "tor": 99,
+    "win": false
+   },
    "seasonType": 2,
    "seasonTypeName": "Regular Season",
-   "settled": false,
+   "settled": true,
    "status": {
-    "completed": false,
-    "detail": "Mon, December 14th at 7:00 PM EST",
+    "completed": true,
+    "detail": "Final",
     "postponed": false,
-    "state": "pre"
+    "state": "post"
    },
    "timeTBD": false,
    "venue": {
@@ -4656,6 +4678,6 @@
    }
   }
  ],
- "generatedAt": "2026-12-14T10:09:53Z",
+ "generatedAt": "2026-12-15T07:40:26Z",
  "schema": 1
 }

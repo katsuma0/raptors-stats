@@ -1,13 +1,13 @@
 {
  "articles": [
   {
-   "description": "Toronto Raptors (10-14, eighth in the Eastern Conference) vs. Charlotte Hornets (6-17, 14th in the Eastern Conference)",
-   "headline": "Reid and the Hornets host conference foe Toronto",
-   "id": "50777926",
+   "description": "Brandon Miller overcame a scoreless first quarter to finish with 23 points, Coby White added 21 and the Charlotte Hornets opened a five-game homestand with a 110-99 win over the Toronto Raptors on Monday night.",
+   "headline": "Brandon Miller scores 23 as Hornets beat Raptors 110-99 for 1st win streak since October",
+   "id": "50785460",
    "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910104.png?templateId=espn.all.awayhome.16x9.1",
-   "published": "2026-12-14T07:03:35Z",
-   "type": "Preview",
-   "url": "https://www.espn.com/nba/preview?gameId=401910104"
+   "published": "2026-12-15T03:00:33Z",
+   "type": "Recap",
+   "url": "https://www.espn.com/nba/recap?gameId=401910104"
   },
   {
    "description": "Shai Gilgeous-Alexander scored 32 points, and the Oklahoma City Thunder rallied in the fourth quarter for a 116-110 win over the Toronto Raptors on Sunday.",
@@ -109,6 +109,6 @@
    "url": "https://www.espn.com/nba/story/_/id/50660569/raptors-rajakovic-calls-officiating-loss-unacceptable"
   }
  ],
- "generatedAt": "2026-12-14T10:09:53Z",
+ "generatedAt": "2026-12-15T07:40:26Z",
  "schema": 1
 }
