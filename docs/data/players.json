@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T03:15:24Z",
+ "generatedAt": "2026-12-16T22:25:19Z",
  "players": [
   {
    "bio": {
@@ -5712,7 +5712,11 @@
    "first": "Jamison",
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431893.png",
    "id": "4431893",
-   "injury": null,
+   "injury": {
+    "date": "2026-12-16T18:15Z",
+    "detail": "Back soreness",
+    "status": "Day-To-Day"
+   },
    "jersey": "77",
    "last": "Battle",
    "links": {

@@ -1,7 +1,18 @@
 {
- "generatedAt": "2026-12-16T03:15:24Z",
+ "generatedAt": "2026-12-16T22:25:19Z",
  "schema": 1,
  "videos": [
+  {
+   "channel": "Toronto Raptors",
+   "gameId": null,
+   "id": "0zRE_zQP1zM",
+   "kind": "other",
+   "provider": "youtube",
+   "publishedAt": "2026-12-16T20:08:26Z",
+   "thumb": "https://i.ytimg.com/vi/0zRE_zQP1zM/hqdefault.jpg",
+   "title": "Inside the North Presented by belairdirect | Episode 1",
+   "url": "https://www.youtube.com/watch?v=0zRE_zQP1zM"
+  },
   {
    "channel": "Toronto Raptors",
    "gameId": null,
