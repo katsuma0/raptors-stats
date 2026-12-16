@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T07:40:26Z",
+ "generatedAt": "2026-12-16T03:15:24Z",
  "players": [
   {
    "bio": {
@@ -862,11 +862,7 @@
    "first": "RJ",
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395625.png",
    "id": "4395625",
-   "injury": {
-    "date": "2026-12-15T02:40Z",
-    "detail": "Hamstring",
-    "status": "Day-To-Day"
-   },
+   "injury": null,
    "jersey": "9",
    "last": "Barrett",
    "links": {
@@ -1593,7 +1589,11 @@
    "first": "Kawhi",
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6450.png",
    "id": "6450",
-   "injury": null,
+   "injury": {
+    "date": "2026-12-15T15:07Z",
+    "detail": "Left knee inflammation",
+    "status": "Out"
+   },
    "jersey": "2",
    "last": "Leonard",
    "links": {
@@ -4800,7 +4800,7 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5093267.png",
    "id": "5093267",
    "injury": {
-    "date": "2026-12-15T02:40Z",
+    "date": "2026-12-15T21:20Z",
     "detail": "Left lower leg bruise",
     "status": "Day-To-Day"
    },
