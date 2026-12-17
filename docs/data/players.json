@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T08:57:18Z",
+ "generatedAt": "2026-12-17T15:47:31Z",
  "players": [
   {
    "bio": {
@@ -19,7 +19,11 @@
    "first": "Scottie",
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433134.png",
    "id": "4433134",
-   "injury": null,
+   "injury": {
+    "date": "2026-12-17T14:47Z",
+    "detail": "Right knee",
+    "status": "Day-To-Day"
+   },
    "jersey": "4",
    "last": "Barnes",
    "links": {
@@ -5858,9 +5862,9 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431893.png",
    "id": "4431893",
    "injury": {
-    "date": "2026-12-16T23:13Z",
+    "date": "2026-12-17T14:53Z",
     "detail": "Back soreness",
-    "status": "Out"
+    "status": "Day-To-Day"
    },
    "jersey": "77",
    "last": "Battle",
