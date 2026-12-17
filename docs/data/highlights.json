@@ -1,7 +1,40 @@
 {
- "generatedAt": "2026-12-17T08:57:18Z",
+ "generatedAt": "2026-12-17T23:36:39Z",
  "schema": 1,
  "videos": [
+  {
+   "channel": "Toronto Raptors",
+   "gameId": null,
+   "id": "0DTkl2pWyD8",
+   "kind": "other",
+   "provider": "youtube",
+   "publishedAt": "2026-12-17T22:37:43Z",
+   "thumb": "https://i.ytimg.com/vi/0DTkl2pWyD8/hqdefault.jpg",
+   "title": "Toronto Raptors Full Media Availability | Practice | December 17, 2026",
+   "url": "https://www.youtube.com/watch?v=0DTkl2pWyD8"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": null,
+   "id": "chAl89KRoG4",
+   "kind": "other",
+   "provider": "youtube",
+   "publishedAt": "2026-12-17T22:37:40Z",
+   "thumb": "https://i.ytimg.com/vi/chAl89KRoG4/hqdefault.jpg",
+   "title": "Scottie Barnes | Practice | December 17, 2026",
+   "url": "https://www.youtube.com/watch?v=chAl89KRoG4"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": null,
+   "id": "5TqpKjP7p3c",
+   "kind": "other",
+   "provider": "youtube",
+   "publishedAt": "2026-12-17T22:29:52Z",
+   "thumb": "https://i.ytimg.com/vi/5TqpKjP7p3c/hqdefault.jpg",
+   "title": "Darko Rajakovic | Practice | December 17, 2026",
+   "url": "https://www.youtube.com/watch?v=5TqpKjP7p3c"
+  },
   {
    "channel": "Toronto Raptors",
    "gameId": "401910123",

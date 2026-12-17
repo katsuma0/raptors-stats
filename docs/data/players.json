@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T15:47:31Z",
+ "generatedAt": "2026-12-17T23:36:39Z",
  "players": [
   {
    "bio": {
@@ -20,9 +20,9 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433134.png",
    "id": "4433134",
    "injury": {
-    "date": "2026-12-17T14:47Z",
+    "date": "2026-12-17T21:18Z",
     "detail": "Right knee",
-    "status": "Day-To-Day"
+    "status": "Out"
    },
    "jersey": "4",
    "last": "Barnes",
@@ -1652,8 +1652,8 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6450.png",
    "id": "6450",
    "injury": {
-    "date": "2026-12-15T15:07Z",
-    "detail": "Left knee inflammation",
+    "date": "2026-12-17T19:26Z",
+    "detail": "Left knee surgery",
     "status": "Out"
    },
    "jersey": "2",
@@ -4949,7 +4949,7 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5093267.png",
    "id": "5093267",
    "injury": {
-    "date": "2026-12-16T22:51Z",
+    "date": "2026-12-17T21:22Z",
     "detail": "Left lower leg bruise",
     "status": "Out"
    },
@@ -5862,7 +5862,7 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431893.png",
    "id": "4431893",
    "injury": {
-    "date": "2026-12-17T14:53Z",
+    "date": "2026-12-17T21:20Z",
     "detail": "Back soreness",
     "status": "Day-To-Day"
    },
@@ -13669,7 +13669,11 @@
    "first": "Kevin",
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4411057.png",
    "id": "4411057",
-   "injury": null,
+   "injury": {
+    "date": "2026-12-17T16:15Z",
+    "detail": "Hamstring",
+    "status": "Day-To-Day"
+   },
    "jersey": "11",
    "last": "McCullar Jr.",
    "links": {
