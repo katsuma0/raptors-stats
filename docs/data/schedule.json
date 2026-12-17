@@ -2191,11 +2191,72 @@
    ],
    "countsForStats": true,
    "date": "2026-12-17T00:30Z",
-   "hasDetail": false,
-   "highlights": [],
+   "hasDetail": true,
+   "highlights": [
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910123",
+     "id": "VxbtecdAOqI",
+     "kind": "game",
+     "provider": "youtube",
+     "publishedAt": "2026-12-17T03:29:59Z",
+     "thumb": "https://i.ytimg.com/vi/VxbtecdAOqI/hqdefault.jpg",
+     "title": "Raptors vs Spurs Game Highlights | December 16, 2026",
+     "url": "https://www.youtube.com/watch?v=VxbtecdAOqI"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910123",
+     "id": "08RRelrqVpo",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-17T03:53:01Z",
+     "thumb": "https://i.ytimg.com/vi/08RRelrqVpo/hqdefault.jpg",
+     "title": "Jakob Poeltl | Post Game vs Spurs | December 16, 2026",
+     "url": "https://www.youtube.com/watch?v=08RRelrqVpo"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910123",
+     "id": "mMH6WyNarJM",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-17T03:56:03Z",
+     "thumb": "https://i.ytimg.com/vi/mMH6WyNarJM/hqdefault.jpg",
+     "title": "Darko Rajakovic | Post Game vs Spurs | December 16, 2026",
+     "url": "https://www.youtube.com/watch?v=mMH6WyNarJM"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910123",
+     "id": "Q7uQA4e-HPA",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-17T04:12:49Z",
+     "thumb": "https://i.ytimg.com/vi/Q7uQA4e-HPA/hqdefault.jpg",
+     "title": "Toronto Raptors Full Media Availability | Post Game vs Spurs | December 16, 2026",
+     "url": "https://www.youtube.com/watch?v=Q7uQA4e-HPA"
+    }
+   ],
    "home": true,
    "id": "401910123",
-   "leaders": null,
+   "leaders": {
+    "ast": {
+     "id": "4432241",
+     "name": "Jamal Shead",
+     "value": 8
+    },
+    "pts": {
+     "id": "3134908",
+     "name": "Jakob Poeltl",
+     "value": 24
+    },
+    "reb": {
+     "id": "5149115",
+     "name": "Allen Graves",
+     "value": 7
+    }
+   },
    "links": {
     "espn": "https://www.espn.com/nba/game/_/gameId/401910123/spurs-raptors",
     "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Spurs%20game%20highlights%20December%2016%2C%202026"
@@ -2212,16 +2273,22 @@
     "name": "San Antonio Spurs",
     "short": "Spurs"
    },
-   "recordAfter": null,
-   "result": null,
+   "recordAfter": "10-16",
+   "result": {
+    "margin": -13,
+    "opp": 106,
+    "ot": 0,
+    "tor": 93,
+    "win": false
+   },
    "seasonType": 2,
    "seasonTypeName": "Regular Season",
-   "settled": false,
+   "settled": true,
    "status": {
-    "completed": false,
-    "detail": "Wed, December 16th at 7:30 PM EST",
+    "completed": true,
+    "detail": "Final",
     "postponed": false,
-    "state": "pre"
+    "state": "post"
    },
    "timeTBD": false,
    "venue": {
@@ -4723,6 +4790,6 @@
    }
   }
  ],
- "generatedAt": "2026-12-16T03:15:24Z",
+ "generatedAt": "2026-12-17T08:57:18Z",
  "schema": 1
 }

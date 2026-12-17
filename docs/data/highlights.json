@@ -1,7 +1,62 @@
 {
- "generatedAt": "2026-12-16T22:25:19Z",
+ "generatedAt": "2026-12-17T08:57:18Z",
  "schema": 1,
  "videos": [
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401910123",
+   "id": "Q7uQA4e-HPA",
+   "kind": "postgame",
+   "provider": "youtube",
+   "publishedAt": "2026-12-17T04:12:49Z",
+   "thumb": "https://i.ytimg.com/vi/Q7uQA4e-HPA/hqdefault.jpg",
+   "title": "Toronto Raptors Full Media Availability | Post Game vs Spurs | December 16, 2026",
+   "url": "https://www.youtube.com/watch?v=Q7uQA4e-HPA"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401910123",
+   "id": "mMH6WyNarJM",
+   "kind": "postgame",
+   "provider": "youtube",
+   "publishedAt": "2026-12-17T03:56:03Z",
+   "thumb": "https://i.ytimg.com/vi/mMH6WyNarJM/hqdefault.jpg",
+   "title": "Darko Rajakovic | Post Game vs Spurs | December 16, 2026",
+   "url": "https://www.youtube.com/watch?v=mMH6WyNarJM"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401910123",
+   "id": "08RRelrqVpo",
+   "kind": "postgame",
+   "provider": "youtube",
+   "publishedAt": "2026-12-17T03:53:01Z",
+   "thumb": "https://i.ytimg.com/vi/08RRelrqVpo/hqdefault.jpg",
+   "title": "Jakob Poeltl | Post Game vs Spurs | December 16, 2026",
+   "url": "https://www.youtube.com/watch?v=08RRelrqVpo"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401910123",
+   "id": "VxbtecdAOqI",
+   "kind": "game",
+   "provider": "youtube",
+   "publishedAt": "2026-12-17T03:29:59Z",
+   "thumb": "https://i.ytimg.com/vi/VxbtecdAOqI/hqdefault.jpg",
+   "title": "Raptors vs Spurs Game Highlights | December 16, 2026",
+   "url": "https://www.youtube.com/watch?v=VxbtecdAOqI"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": null,
+   "id": "nQhIGE3FtRU",
+   "kind": "other",
+   "provider": "youtube",
+   "publishedAt": "2026-12-17T00:02:21Z",
+   "thumb": "https://i.ytimg.com/vi/nQhIGE3FtRU/hqdefault.jpg",
+   "title": "THE SHOOTAROUND with WatsWitAndy | Raptors vs Spurs Dec 16th",
+   "url": "https://www.youtube.com/watch?v=nQhIGE3FtRU"
+  },
   {
    "channel": "Toronto Raptors",
    "gameId": null,

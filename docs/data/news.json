@@ -1,13 +1,13 @@
 {
  "articles": [
   {
-   "description": "San Antonio Spurs (22-5, first in the Western Conference) vs. Toronto Raptors (10-15, eighth in the Eastern Conference)",
-   "headline": "Toronto takes on San Antonio, aims for 4th straight home win",
-   "id": "50799050",
+   "description": "Victor Wembanyama had 26 points, 16 rebounds and matched a season-high with eight blocks, Stephon Castle scored 21 points and the San Antonio Spurs beat the Toronto Raptors 106-93 on Wednesday night, extending their winning streak to six.",
+   "headline": "Wembanyama scores 26, Toronto's Barnes leaves with right leg injury as Spurs beat Raptors 106-93",
+   "id": "50805388",
    "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910123.png?templateId=espn.all.awayhome.16x9.1",
-   "published": "2026-12-16T14:46:32Z",
-   "type": "Preview",
-   "url": "https://www.espn.com/nba/preview?gameId=401910123"
+   "published": "2026-12-17T03:07:32Z",
+   "type": "Recap",
+   "url": "https://www.espn.com/nba/recap?gameId=401910123"
   },
   {
    "description": "Brandon Miller overcame a scoreless first quarter to finish with 23 points, Coby White added 21 and the Charlotte Hornets opened a five-game homestand with a 110-99 win over the Toronto Raptors on Monday night.",
@@ -109,6 +109,6 @@
    "url": "https://www.espn.com/nba/story/_/id/50668693/raptors-rajakovic-fined-25k-rant-officiating"
   }
  ],
- "generatedAt": "2026-12-16T22:25:19Z",
+ "generatedAt": "2026-12-17T08:57:18Z",
  "schema": 1
 }
