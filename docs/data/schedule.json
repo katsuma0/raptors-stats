@@ -2343,7 +2343,9 @@
    }
   },
   {
-   "broadcasts": [],
+   "broadcasts": [
+    "NBA League Pass"
+   ],
    "countsForStats": true,
    "date": "2026-12-20T20:30Z",
    "hasDetail": false,
@@ -2387,6 +2389,7 @@
   },
   {
    "broadcasts": [
+    "NBA League Pass",
     "MNMT"
    ],
    "countsForStats": true,
@@ -2431,7 +2434,9 @@
    }
   },
   {
-   "broadcasts": [],
+   "broadcasts": [
+    "NBA League Pass"
+   ],
    "countsForStats": true,
    "date": "2026-12-24T01:00Z",
    "hasDetail": false,
@@ -2474,7 +2479,9 @@
    }
   },
   {
-   "broadcasts": [],
+   "broadcasts": [
+    "NBA League Pass"
+   ],
    "countsForStats": true,
    "date": "2026-12-27T00:00Z",
    "hasDetail": false,
@@ -2518,6 +2525,7 @@
   },
   {
    "broadcasts": [
+    "NBA League Pass",
     "GCSEN",
     "Pelicans.com"
    ],
@@ -4790,6 +4798,6 @@
    }
   }
  ],
- "generatedAt": "2026-12-17T08:57:18Z",
+ "generatedAt": "2026-12-18T23:42:26Z",
  "schema": 1
 }

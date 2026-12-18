@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T23:36:39Z",
+ "generatedAt": "2026-12-18T23:42:26Z",
  "players": [
   {
    "bio": {
@@ -4948,11 +4948,7 @@
    "first": "Collin",
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5093267.png",
    "id": "5093267",
-   "injury": {
-    "date": "2026-12-17T21:22Z",
-    "detail": "Left lower leg bruise",
-    "status": "Out"
-   },
+   "injury": null,
    "jersey": "30",
    "last": "Murray-Boyles",
    "links": {
@@ -5862,9 +5858,9 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431893.png",
    "id": "4431893",
    "injury": {
-    "date": "2026-12-17T21:20Z",
+    "date": "2026-12-18T22:25Z",
     "detail": "Back soreness",
-    "status": "Day-To-Day"
+    "status": "Out"
    },
    "jersey": "77",
    "last": "Battle",
