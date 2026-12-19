@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T08:43:03Z",
+ "generatedAt": "2026-12-19T22:05:28Z",
  "players": [
   {
    "bio": {
@@ -20,9 +20,9 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433134.png",
    "id": "4433134",
    "injury": {
-    "date": "2026-12-19T04:48Z",
+    "date": "2026-12-19T21:29Z",
     "detail": "Right knee",
-    "status": "Day-To-Day"
+    "status": "Out"
    },
    "jersey": "4",
    "last": "Barnes",
@@ -4043,7 +4043,7 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3134908.png",
    "id": "3134908",
    "injury": {
-    "date": "2026-12-19T01:37Z",
+    "date": "2026-12-19T21:36Z",
     "detail": "Right oblique strain",
     "status": "Day-To-Day"
    },
@@ -6007,7 +6007,7 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431893.png",
    "id": "4431893",
    "injury": {
-    "date": "2026-12-19T04:48Z",
+    "date": "2026-12-19T21:36Z",
     "detail": "Back soreness",
     "status": "Day-To-Day"
    },
@@ -7064,7 +7064,11 @@
    "first": "Jamal",
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432241.png",
    "id": "4432241",
-   "injury": null,
+   "injury": {
+    "date": "2026-12-19T21:31Z",
+    "detail": "Illness",
+    "status": "Day-To-Day"
+   },
    "jersey": "1",
    "last": "Shead",
    "links": {
