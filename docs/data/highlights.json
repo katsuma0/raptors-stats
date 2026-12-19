@@ -1,7 +1,18 @@
 {
- "generatedAt": "2026-12-19T08:43:03Z",
+ "generatedAt": "2026-12-19T14:45:13Z",
  "schema": 1,
  "videos": [
+  {
+   "channel": "Toronto Raptors",
+   "gameId": null,
+   "id": "18IlLbI6YCw",
+   "kind": "other",
+   "provider": "youtube",
+   "publishedAt": "2026-12-19T14:19:06Z",
+   "thumb": "https://i.ytimg.com/vi/18IlLbI6YCw/hqdefault.jpg",
+   "title": "Scottie Barnes scores 54 points & Kyle Lowry makes his mark I Open Gym presented by Bell",
+   "url": "https://www.youtube.com/watch?v=18IlLbI6YCw"
+  },
   {
    "channel": "NBA",
    "gameId": "401910139",
