@@ -1,32 +1,32 @@
 {
  "counts": {
-  "played": 26,
-  "remaining": 56,
+  "played": 27,
+  "remaining": 55,
   "total": 82
  },
- "generatedAt": "2026-12-18T23:42:26Z",
+ "generatedAt": "2026-12-19T08:43:03Z",
  "highlights": {
   "channelUrl": "https://www.youtube.com/channel/UCYBFE432C2AmNRDGEXE4uVg",
   "raptorsUploadsPlaylist": "UULFYBFE432C2AmNRDGEXE4uVg"
  },
- "lastGameId": "401910123",
- "nextGameId": "401910139",
+ "lastGameId": "401910139",
+ "nextGameId": "401910150",
  "record": {
   "conf": "8-8",
-  "diff": 0.2,
+  "diff": 0.3,
   "div": "1-4",
   "gb": "8.5",
-  "home": "5-8",
-  "l10": "4-6",
+  "home": "6-8",
+  "l10": "5-5",
   "losses": 16,
   "oppg": 111.7,
-  "pct": 0.385,
-  "ppg": 111.9,
+  "pct": 0.407,
+  "ppg": 112,
   "road": "5-8",
-  "seed": 11,
+  "seed": 9,
   "standingSummary": "4th in Atlantic Division",
-  "streak": "L3",
-  "wins": 10
+  "streak": "W1",
+  "wins": 11
  },
  "schema": 1,
  "season": {

@@ -1,6 +1,24 @@
 {
  "articles": [
   {
+   "description": "Houston Rockets (21-7, third in the Western Conference) vs. Toronto Raptors (11-16, ninth in the Eastern Conference)",
+   "headline": "Toronto and Houston set for cross-conference contest",
+   "id": "50825173",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910150.png?templateId=espn.all.awayhome.16x9.1",
+   "published": "2026-12-19T07:19:41Z",
+   "type": "Preview",
+   "url": "https://www.espn.com/nba/preview?gameId=401910150"
+  },
+  {
+   "description": "RJ Barrett scored the go-ahead basket with 51 seconds remaining in the fourth quarter, Immanuel Quickley had a season-high 30 points and the Toronto Raptors snapped a three-game losing streak by beating the Golden State Warriors 115-112 on Friday...",
+   "headline": "Quickley scores season-high 30 points as Raptors snap 3-game skid, beat Warriors 115-112",
+   "id": "50823328",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910139.png?templateId=espn.all.awayhome.16x9.1",
+   "published": "2026-12-19T03:04:32Z",
+   "type": "Recap",
+   "url": "https://www.espn.com/nba/recap?gameId=401910139"
+  },
+  {
    "description": "The secretly negotiated agreement not only blindsided the Clippers but eliminated Steve Ballmer's best line of defense, effectively ending the NBA's yearlong investigation once and for all.",
    "headline": "How Kawhi Leonard and the NBA iced out Steve Ballmer and the Clippers",
    "id": "50789886",
@@ -17,15 +35,6 @@
    "published": "2026-12-17T22:42:12Z",
    "type": "HeadlineNews",
    "url": "https://www.espn.com/nba/story/_/id/50811668/raptors-leonard-two-months-undergoing-knee-procedure"
-  },
-  {
-   "description": "Golden State Warriors (14-12, 10th in the Western Conference) vs. Toronto Raptors (10-16, 11th in the Eastern Conference)",
-   "headline": "Raptors face the Warriors on 3-game skid",
-   "id": "50807867",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910139.png?templateId=espn.all.awayhome.16x9.1",
-   "published": "2026-12-17T09:48:40Z",
-   "type": "Preview",
-   "url": "https://www.espn.com/nba/preview?gameId=401910139"
   },
   {
    "description": "Victor Wembanyama had 26 points, 16 rebounds and matched a season-high with eight blocks, Stephon Castle scored 21 points and the San Antonio Spurs beat the Toronto Raptors 106-93 on Wednesday night, extending their winning streak to six.",
@@ -98,17 +107,8 @@
    "published": "2026-12-08T05:41:12Z",
    "type": "HeadlineNews",
    "url": "https://www.espn.com/nba/story/_/id/50719275/scottie-barnes-ties-raptors-record-54-points-win"
-  },
-  {
-   "description": "Scottie Barnes matched a Toronto record with 54 points and the Raptors beat Charlotte 117-111 on Monday night, handing the struggling Hornets their ninth straight road loss.",
-   "headline": "Scottie Barnes equals Raptors record with career-high 54 points in 117-111 win over Hornets",
-   "id": "50719186",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937104.png?templateId=espn.all.awayhome.16x9.1",
-   "published": "2026-12-08T04:35:47Z",
-   "type": "Recap",
-   "url": "https://www.espn.com/nba/recap?gameId=401937104"
   }
  ],
- "generatedAt": "2026-12-17T23:36:39Z",
+ "generatedAt": "2026-12-19T08:43:03Z",
  "schema": 1
 }

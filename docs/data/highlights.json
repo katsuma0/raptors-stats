@@ -1,7 +1,73 @@
 {
- "generatedAt": "2026-12-18T23:42:26Z",
+ "generatedAt": "2026-12-19T08:43:03Z",
  "schema": 1,
  "videos": [
+  {
+   "channel": "NBA",
+   "gameId": "401910139",
+   "id": "OWI-9PPQTzY",
+   "kind": "extended",
+   "provider": "youtube",
+   "publishedAt": "2026-12-19T04:34:25Z",
+   "thumb": "https://i.ytimg.com/vi/OWI-9PPQTzY/hqdefault.jpg",
+   "title": "EXTENDED: WARRIORS at RAPTORS | FULL GAME HIGHLIGHTS | December 18, 2026",
+   "url": "https://www.youtube.com/watch?v=OWI-9PPQTzY"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401910139",
+   "id": "P2_FSt5AiCM",
+   "kind": "postgame",
+   "provider": "youtube",
+   "publishedAt": "2026-12-19T04:27:32Z",
+   "thumb": "https://i.ytimg.com/vi/P2_FSt5AiCM/hqdefault.jpg",
+   "title": "Toronto Raptors Full Media Availability | Post Game vs Warriors | December 18, 2026",
+   "url": "https://www.youtube.com/watch?v=P2_FSt5AiCM"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401910139",
+   "id": "OqTuhfeyXWg",
+   "kind": "postgame",
+   "provider": "youtube",
+   "publishedAt": "2026-12-19T04:10:34Z",
+   "thumb": "https://i.ytimg.com/vi/OqTuhfeyXWg/hqdefault.jpg",
+   "title": "Collin Murray-Boyles | Post Game vs Warriors | December 18, 2026",
+   "url": "https://www.youtube.com/watch?v=OqTuhfeyXWg"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401910139",
+   "id": "o6ndXaCd9lE",
+   "kind": "postgame",
+   "provider": "youtube",
+   "publishedAt": "2026-12-19T04:10:17Z",
+   "thumb": "https://i.ytimg.com/vi/o6ndXaCd9lE/hqdefault.jpg",
+   "title": "Immanuel Quickley | Post Game vs Warriors | December 18, 2026",
+   "url": "https://www.youtube.com/watch?v=o6ndXaCd9lE"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401910139",
+   "id": "6mwIj7eXFac",
+   "kind": "postgame",
+   "provider": "youtube",
+   "publishedAt": "2026-12-19T04:10:06Z",
+   "thumb": "https://i.ytimg.com/vi/6mwIj7eXFac/hqdefault.jpg",
+   "title": "Darko Rajakovic | Post Game vs Warriors | December 18, 2026",
+   "url": "https://www.youtube.com/watch?v=6mwIj7eXFac"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401910139",
+   "id": "MnFpdf1axls",
+   "kind": "game",
+   "provider": "youtube",
+   "publishedAt": "2026-12-19T03:21:04Z",
+   "thumb": "https://i.ytimg.com/vi/MnFpdf1axls/hqdefault.jpg",
+   "title": "Raptors vs Warriors | Game Highlights | December 18, 2026",
+   "url": "https://www.youtube.com/watch?v=MnFpdf1axls"
+  },
   {
    "channel": "Toronto Raptors",
    "gameId": null,
@@ -10,7 +76,7 @@
    "provider": "youtube",
    "publishedAt": "2026-12-18T23:26:34Z",
    "thumb": "https://i.ytimg.com/vi/opZHc5m_F1U/hqdefault.jpg",
-   "title": "Copy of THE SHOOTAROUND with WatsWitAndy | Raptors vs Warriors Dec 16th",
+   "title": "THE SHOOTAROUND with WatsWitAndy | Raptors vs Warriors Dec 16th",
    "url": "https://www.youtube.com/watch?v=opZHc5m_F1U"
   },
   {

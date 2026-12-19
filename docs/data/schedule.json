@@ -2303,11 +2303,94 @@
    ],
    "countsForStats": true,
    "date": "2026-12-19T00:00Z",
-   "hasDetail": false,
-   "highlights": [],
+   "hasDetail": true,
+   "highlights": [
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910139",
+     "id": "MnFpdf1axls",
+     "kind": "game",
+     "provider": "youtube",
+     "publishedAt": "2026-12-19T03:21:04Z",
+     "thumb": "https://i.ytimg.com/vi/MnFpdf1axls/hqdefault.jpg",
+     "title": "Raptors vs Warriors | Game Highlights | December 18, 2026",
+     "url": "https://www.youtube.com/watch?v=MnFpdf1axls"
+    },
+    {
+     "channel": "NBA",
+     "gameId": "401910139",
+     "id": "OWI-9PPQTzY",
+     "kind": "extended",
+     "provider": "youtube",
+     "publishedAt": "2026-12-19T04:34:25Z",
+     "thumb": "https://i.ytimg.com/vi/OWI-9PPQTzY/hqdefault.jpg",
+     "title": "EXTENDED: WARRIORS at RAPTORS | FULL GAME HIGHLIGHTS | December 18, 2026",
+     "url": "https://www.youtube.com/watch?v=OWI-9PPQTzY"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910139",
+     "id": "6mwIj7eXFac",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-19T04:10:06Z",
+     "thumb": "https://i.ytimg.com/vi/6mwIj7eXFac/hqdefault.jpg",
+     "title": "Darko Rajakovic | Post Game vs Warriors | December 18, 2026",
+     "url": "https://www.youtube.com/watch?v=6mwIj7eXFac"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910139",
+     "id": "o6ndXaCd9lE",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-19T04:10:17Z",
+     "thumb": "https://i.ytimg.com/vi/o6ndXaCd9lE/hqdefault.jpg",
+     "title": "Immanuel Quickley | Post Game vs Warriors | December 18, 2026",
+     "url": "https://www.youtube.com/watch?v=o6ndXaCd9lE"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910139",
+     "id": "OqTuhfeyXWg",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-19T04:10:34Z",
+     "thumb": "https://i.ytimg.com/vi/OqTuhfeyXWg/hqdefault.jpg",
+     "title": "Collin Murray-Boyles | Post Game vs Warriors | December 18, 2026",
+     "url": "https://www.youtube.com/watch?v=OqTuhfeyXWg"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910139",
+     "id": "P2_FSt5AiCM",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-19T04:27:32Z",
+     "thumb": "https://i.ytimg.com/vi/P2_FSt5AiCM/hqdefault.jpg",
+     "title": "Toronto Raptors Full Media Availability | Post Game vs Warriors | December 18, 2026",
+     "url": "https://www.youtube.com/watch?v=P2_FSt5AiCM"
+    }
+   ],
    "home": true,
    "id": "401910139",
-   "leaders": null,
+   "leaders": {
+    "ast": {
+     "id": "4432241",
+     "name": "Jamal Shead",
+     "value": 8
+    },
+    "pts": {
+     "id": "4395724",
+     "name": "Immanuel Quickley",
+     "value": 30
+    },
+    "reb": {
+     "id": "5149115",
+     "name": "Allen Graves",
+     "value": 9
+    }
+   },
    "links": {
     "espn": "https://www.espn.com/nba/game/_/gameId/401910139/warriors-raptors",
     "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Warriors%20game%20highlights%20December%2018%2C%202026"
@@ -2324,16 +2407,22 @@
     "name": "Golden State Warriors",
     "short": "Warriors"
    },
-   "recordAfter": null,
-   "result": null,
+   "recordAfter": "11-16",
+   "result": {
+    "margin": 3,
+    "opp": 112,
+    "ot": 0,
+    "tor": 115,
+    "win": true
+   },
    "seasonType": 2,
    "seasonTypeName": "Regular Season",
-   "settled": false,
+   "settled": true,
    "status": {
-    "completed": false,
-    "detail": "Fri, December 18th at 7:00 PM EST",
+    "completed": true,
+    "detail": "Final",
     "postponed": false,
-    "state": "pre"
+    "state": "post"
    },
    "timeTBD": false,
    "venue": {
@@ -4798,6 +4887,6 @@
    }
   }
  ],
- "generatedAt": "2026-12-18T23:42:26Z",
+ "generatedAt": "2026-12-19T08:43:03Z",
  "schema": 1
 }
