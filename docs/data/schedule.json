@@ -2437,11 +2437,61 @@
    ],
    "countsForStats": true,
    "date": "2026-12-20T20:30Z",
-   "hasDetail": false,
-   "highlights": [],
+   "hasDetail": true,
+   "highlights": [
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910150",
+     "id": "3RM1bde7Uf4",
+     "kind": "game",
+     "provider": "youtube",
+     "publishedAt": "2026-12-20T23:55:54Z",
+     "thumb": "https://i.ytimg.com/vi/3RM1bde7Uf4/hqdefault.jpg",
+     "title": "Raptors vs Rockets | Game Highlights | December 20, 2026",
+     "url": "https://www.youtube.com/watch?v=3RM1bde7Uf4"
+    },
+    {
+     "channel": "NBA",
+     "gameId": "401910150",
+     "id": "BdfxUHGos1U",
+     "kind": "game",
+     "provider": "youtube",
+     "publishedAt": "2026-12-20T23:19:14Z",
+     "thumb": "https://i.ytimg.com/vi/BdfxUHGos1U/hqdefault.jpg",
+     "title": "ROCKETS at RAPTORS | FULL GAME HIGHLIGHTS | December 20, 2026",
+     "url": "https://www.youtube.com/watch?v=BdfxUHGos1U"
+    },
+    {
+     "channel": "NBA",
+     "gameId": "401910150",
+     "id": "O1-iBWg-8AU",
+     "kind": "other",
+     "provider": "youtube",
+     "publishedAt": "2026-12-20T23:48:19Z",
+     "thumb": "https://i.ytimg.com/vi/O1-iBWg-8AU/hqdefault.jpg",
+     "title": "Final 3:22 UNREAL ENDING Rockets at Raptors | December 20, 2026",
+     "url": "https://www.youtube.com/watch?v=O1-iBWg-8AU"
+    }
+   ],
    "home": true,
    "id": "401910150",
-   "leaders": null,
+   "leaders": {
+    "ast": {
+     "id": "4395724",
+     "name": "Immanuel Quickley",
+     "value": 7
+    },
+    "pts": {
+     "id": "5093267",
+     "name": "Collin Murray-Boyles",
+     "value": 20
+    },
+    "reb": {
+     "id": "4395625",
+     "name": "RJ Barrett",
+     "value": 9
+    }
+   },
    "links": {
     "espn": "https://www.espn.com/nba/game/_/gameId/401910150",
     "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Rockets%20game%20highlights%20December%2020%2C%202026"
@@ -2458,16 +2508,22 @@
     "name": "Houston Rockets",
     "short": "Rockets"
    },
-   "recordAfter": null,
-   "result": null,
+   "recordAfter": "12-16",
+   "result": {
+    "margin": 2,
+    "opp": 106,
+    "ot": 0,
+    "tor": 108,
+    "win": true
+   },
    "seasonType": 2,
    "seasonTypeName": "Regular Season",
    "settled": false,
    "status": {
-    "completed": false,
-    "detail": "Sun, December 20th at 3:30 PM EST",
+    "completed": true,
+    "detail": "Final",
     "postponed": false,
-    "state": "pre"
+    "state": "post"
    },
    "timeTBD": false,
    "venue": {
@@ -4887,6 +4943,6 @@
    }
   }
  ],
- "generatedAt": "2026-12-20T20:42:46Z",
+ "generatedAt": "2026-12-20T23:58:16Z",
  "schema": 1
 }

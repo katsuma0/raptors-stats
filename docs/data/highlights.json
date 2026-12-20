@@ -1,7 +1,40 @@
 {
- "generatedAt": "2026-12-19T14:45:13Z",
+ "generatedAt": "2026-12-20T23:58:16Z",
  "schema": 1,
  "videos": [
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401910150",
+   "id": "3RM1bde7Uf4",
+   "kind": "game",
+   "provider": "youtube",
+   "publishedAt": "2026-12-20T23:55:54Z",
+   "thumb": "https://i.ytimg.com/vi/3RM1bde7Uf4/hqdefault.jpg",
+   "title": "Raptors vs Rockets | Game Highlights | December 20, 2026",
+   "url": "https://www.youtube.com/watch?v=3RM1bde7Uf4"
+  },
+  {
+   "channel": "NBA",
+   "gameId": "401910150",
+   "id": "O1-iBWg-8AU",
+   "kind": "other",
+   "provider": "youtube",
+   "publishedAt": "2026-12-20T23:48:19Z",
+   "thumb": "https://i.ytimg.com/vi/O1-iBWg-8AU/hqdefault.jpg",
+   "title": "Final 3:22 UNREAL ENDING Rockets at Raptors | December 20, 2026",
+   "url": "https://www.youtube.com/watch?v=O1-iBWg-8AU"
+  },
+  {
+   "channel": "NBA",
+   "gameId": "401910150",
+   "id": "BdfxUHGos1U",
+   "kind": "game",
+   "provider": "youtube",
+   "publishedAt": "2026-12-20T23:19:14Z",
+   "thumb": "https://i.ytimg.com/vi/BdfxUHGos1U/hqdefault.jpg",
+   "title": "ROCKETS at RAPTORS | FULL GAME HIGHLIGHTS | December 20, 2026",
+   "url": "https://www.youtube.com/watch?v=BdfxUHGos1U"
+  },
   {
    "channel": "Toronto Raptors",
    "gameId": null,
