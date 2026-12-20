@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T22:05:28Z",
+ "generatedAt": "2026-12-20T20:42:46Z",
  "players": [
   {
    "bio": {
@@ -20,7 +20,7 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433134.png",
    "id": "4433134",
    "injury": {
-    "date": "2026-12-19T21:29Z",
+    "date": "2026-12-20T19:05Z",
     "detail": "Right knee",
     "status": "Out"
    },
@@ -4043,9 +4043,9 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3134908.png",
    "id": "3134908",
    "injury": {
-    "date": "2026-12-19T21:36Z",
+    "date": "2026-12-20T19:10Z",
     "detail": "Right oblique strain",
-    "status": "Day-To-Day"
+    "status": "Out"
    },
    "jersey": "19",
    "last": "Poeltl",
@@ -6006,11 +6006,7 @@
    "first": "Jamison",
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431893.png",
    "id": "4431893",
-   "injury": {
-    "date": "2026-12-19T21:36Z",
-    "detail": "Back soreness",
-    "status": "Day-To-Day"
-   },
+   "injury": null,
    "jersey": "77",
    "last": "Battle",
    "links": {
@@ -7064,11 +7060,7 @@
    "first": "Jamal",
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432241.png",
    "id": "4432241",
-   "injury": {
-    "date": "2026-12-19T21:31Z",
-    "detail": "Illness",
-    "status": "Day-To-Day"
-   },
+   "injury": null,
    "jersey": "1",
    "last": "Shead",
    "links": {
@@ -14022,8 +14014,8 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4411057.png",
    "id": "4411057",
    "injury": {
-    "date": "2026-12-17T16:15Z",
-    "detail": "Hamstring",
+    "date": "2026-12-20T19:25Z",
+    "detail": null,
     "status": "Day-To-Day"
    },
    "jersey": "11",
@@ -14038,6 +14030,39 @@
    "posName": "Guard",
    "short": "K. McCullar Jr.",
    "slug": "kevin-mccullar-jr",
+   "stats": null
+  },
+  {
+   "bio": {
+    "age": 28,
+    "birthPlace": "Celina, TN",
+    "canadian": false,
+    "college": "Tennessee",
+    "country": "USA",
+    "debutYear": null,
+    "dob": "1998-10-29T08:00Z",
+    "experience": 1,
+    "height": "6' 2\"",
+    "heightIn": 74,
+    "weight": "207 lbs",
+    "weightLb": 207
+   },
+   "first": "Tyreke",
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4279143.png",
+   "id": "4279143",
+   "injury": null,
+   "jersey": "11",
+   "last": "Key",
+   "links": {
+    "espn": "https://www.espn.com/nba/player/_/id/4279143/tyreke-key"
+   },
+   "name": "Tyreke Key",
+   "onRoster": true,
+   "playoffs": null,
+   "pos": "G",
+   "posName": "Guard",
+   "short": "T. Key",
+   "slug": "tyreke-key",
    "stats": null
   }
  ],

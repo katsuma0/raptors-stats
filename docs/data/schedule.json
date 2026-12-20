@@ -2443,7 +2443,7 @@
    "id": "401910150",
    "leaders": null,
    "links": {
-    "espn": "https://www.espn.com/nba/game/_/gameId/401910150/rockets-raptors",
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910150",
     "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Rockets%20game%20highlights%20December%2020%2C%202026"
    },
    "neutral": false,
@@ -4887,6 +4887,6 @@
    }
   }
  ],
- "generatedAt": "2026-12-19T08:43:03Z",
+ "generatedAt": "2026-12-20T20:42:46Z",
  "schema": 1
 }
