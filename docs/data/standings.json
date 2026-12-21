@@ -194,6 +194,27 @@
      "w": 12
     },
     {
+     "abbr": "IND",
+     "conf": "7-11",
+     "diff": 0.2,
+     "div": "2-3",
+     "gb": "8.5",
+     "home": "6-7",
+     "id": "11",
+     "l": 16,
+     "l10": "6-4",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+     "name": "Indiana Pacers",
+     "oppg": 113.9,
+     "pct": 0.429,
+     "ppg": 114.1,
+     "road": "6-8",
+     "seed": 10,
+     "short": "Pacers",
+     "streak": "W1",
+     "w": 12
+    },
+    {
      "abbr": "CLE",
      "conf": "9-12",
      "diff": -2.3,
@@ -209,31 +230,10 @@
      "pct": 0.414,
      "ppg": 115.3,
      "road": "4-9",
-     "seed": 10,
+     "seed": 11,
      "short": "Cavaliers",
      "streak": "W1",
      "w": 12
-    },
-    {
-     "abbr": "IND",
-     "conf": "7-11",
-     "diff": -0.2,
-     "div": "2-3",
-     "gb": "9",
-     "home": "6-7",
-     "id": "11",
-     "l": 16,
-     "l10": "6-4",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-     "name": "Indiana Pacers",
-     "oppg": 113.6,
-     "pct": 0.407,
-     "ppg": 113.4,
-     "road": "5-8",
-     "seed": 11,
-     "short": "Pacers",
-     "streak": "L1",
-     "w": 11
     },
     {
      "abbr": "BKN",
@@ -603,20 +603,20 @@
      "conf": "4-17",
      "diff": -6.8,
      "div": "2-5",
-     "gb": "17",
-     "home": "4-7",
+     "gb": "17.5",
+     "home": "4-8",
      "id": "12",
-     "l": 21,
+     "l": 22,
      "l10": "1-9",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
      "name": "LA Clippers",
-     "oppg": 115.1,
-     "pct": 0.192,
-     "ppg": 108.3,
+     "oppg": 115.7,
+     "pct": 0.185,
+     "ppg": 108.9,
      "road": "1-14",
      "seed": 14,
      "short": "Clippers",
-     "streak": "L6",
+     "streak": "L7",
      "w": 5
     },
     {
@@ -661,8 +661,8 @@
    "teams": [
     "8",
     "4",
-    "5",
     "11",
+    "5",
     "15"
    ]
   },
@@ -711,7 +711,7 @@
    ]
   }
  ],
- "generatedAt": "2026-12-21T05:31:49Z",
+ "generatedAt": "2026-12-21T13:28:25Z",
  "raptors": {
   "conference": "east",
   "division": "Atlantic"

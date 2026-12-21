@@ -1,6 +1,15 @@
 {
  "articles": [
   {
+   "description": "Toronto Raptors (12-16, eighth in the Eastern Conference) vs. Washington Wizards (10-19, 13th in the Eastern Conference)",
+   "headline": "Quickley, Raptors take on the Wizards",
+   "id": "50846156",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910169.png?templateId=espn.all.awayhome.16x9.1",
+   "published": "2026-12-21T07:03:32Z",
+   "type": "Preview",
+   "url": "https://www.espn.com/nba/preview?gameId=401910169"
+  },
+  {
    "description": "Collin Murray-Boyles scored the go-ahead basket with 28 seconds remaining in the fourth quarter and the Toronto Raptors rallied from a 16-point deficit to beat the Houston Rockets 108-106 on Sunday afternoon.",
    "headline": "Murray-Boyles leads Toronto with 20, Raptors rally from 16-point deficit to beat Rockets 108-106",
    "id": "50842499",
@@ -98,17 +107,8 @@
    "published": "2026-12-08T06:35:04Z",
    "type": "HeadlineNews",
    "url": "https://www.espn.com/nba/story/_/id/50717780/nba-disputes-porter-claims-league-knew-gambling"
-  },
-  {
-   "description": "Scottie Barnes tied the Raptors' franchise record with 54 points to help carry Toronto to a win over the Hornets on Monday night.",
-   "headline": "Scottie Barnes ties Raptors' record with 54 points in win",
-   "id": "50719275",
-   "image": "https://a.espncdn.com/photo/2026/1208/r1757121_600x400_3-2.jpg",
-   "published": "2026-12-08T05:41:12Z",
-   "type": "HeadlineNews",
-   "url": "https://www.espn.com/nba/story/_/id/50719275/scottie-barnes-ties-raptors-record-54-points-win"
   }
  ],
- "generatedAt": "2026-12-21T05:31:49Z",
+ "generatedAt": "2026-12-21T13:28:25Z",
  "schema": 1
 }
