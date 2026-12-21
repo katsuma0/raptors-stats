@@ -2462,6 +2462,50 @@
      "url": "https://www.youtube.com/watch?v=BdfxUHGos1U"
     },
     {
+     "channel": "Toronto Raptors",
+     "gameId": "401910150",
+     "id": "4m2_aTFC6-I",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-21T00:44:33Z",
+     "thumb": "https://i.ytimg.com/vi/4m2_aTFC6-I/hqdefault.jpg",
+     "title": "Darko Rajakovic | Post Game vs Rockets | December 20, 2026",
+     "url": "https://www.youtube.com/watch?v=4m2_aTFC6-I"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910150",
+     "id": "7o8gDV4kyxk",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-21T00:59:57Z",
+     "thumb": "https://i.ytimg.com/vi/7o8gDV4kyxk/hqdefault.jpg",
+     "title": "Collin Murray-Boyles | Post Game vs Rockets | December 20, 2026",
+     "url": "https://www.youtube.com/watch?v=7o8gDV4kyxk"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910150",
+     "id": "qCqo8SqTB44",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-21T01:02:30Z",
+     "thumb": "https://i.ytimg.com/vi/qCqo8SqTB44/hqdefault.jpg",
+     "title": "Ja'Kobe Walter | Post Game vs Rockets | December 20, 2026",
+     "url": "https://www.youtube.com/watch?v=qCqo8SqTB44"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910150",
+     "id": "gY_-Dr7U6GM",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-21T01:05:47Z",
+     "thumb": "https://i.ytimg.com/vi/gY_-Dr7U6GM/hqdefault.jpg",
+     "title": "Toronto Raptors Full Media Availability | Post Game vs Rockets | December 20, 2026",
+     "url": "https://www.youtube.com/watch?v=gY_-Dr7U6GM"
+    },
+    {
      "channel": "NBA",
      "gameId": "401910150",
      "id": "O1-iBWg-8AU",
@@ -2493,7 +2537,7 @@
     }
    },
    "links": {
-    "espn": "https://www.espn.com/nba/game/_/gameId/401910150",
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910150/rockets-raptors",
     "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Rockets%20game%20highlights%20December%2020%2C%202026"
    },
    "neutral": false,
@@ -2518,7 +2562,7 @@
    },
    "seasonType": 2,
    "seasonTypeName": "Regular Season",
-   "settled": false,
+   "settled": true,
    "status": {
     "completed": true,
     "detail": "Final",
@@ -4943,6 +4987,6 @@
    }
   }
  ],
- "generatedAt": "2026-12-20T23:58:16Z",
+ "generatedAt": "2026-12-21T05:31:49Z",
  "schema": 1
 }

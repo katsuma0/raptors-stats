@@ -1,13 +1,13 @@
 {
  "articles": [
   {
-   "description": "Houston Rockets (21-7, third in the Western Conference) vs. Toronto Raptors (11-16, ninth in the Eastern Conference)",
-   "headline": "Toronto and Houston set for cross-conference contest",
-   "id": "50825173",
+   "description": "Collin Murray-Boyles scored the go-ahead basket with 28 seconds remaining in the fourth quarter and the Toronto Raptors rallied from a 16-point deficit to beat the Houston Rockets 108-106 on Sunday afternoon.",
+   "headline": "Murray-Boyles leads Toronto with 20, Raptors rally from 16-point deficit to beat Rockets 108-106",
+   "id": "50842499",
    "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910150.png?templateId=espn.all.awayhome.16x9.1",
-   "published": "2026-12-19T07:19:41Z",
-   "type": "Preview",
-   "url": "https://www.espn.com/nba/preview?gameId=401910150"
+   "published": "2026-12-20T23:27:35Z",
+   "type": "Recap",
+   "url": "https://www.espn.com/nba/recap?gameId=401910150"
   },
   {
    "description": "RJ Barrett scored the go-ahead basket with 51 seconds remaining in the fourth quarter, Immanuel Quickley had a season-high 30 points and the Toronto Raptors snapped a three-game losing streak by beating the Golden State Warriors 115-112 on Friday...",
@@ -109,6 +109,6 @@
    "url": "https://www.espn.com/nba/story/_/id/50719275/scottie-barnes-ties-raptors-record-54-points-win"
   }
  ],
- "generatedAt": "2026-12-19T08:43:03Z",
+ "generatedAt": "2026-12-21T05:31:49Z",
  "schema": 1
 }
