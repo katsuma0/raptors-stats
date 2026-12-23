@@ -2584,7 +2584,74 @@
    "countsForStats": true,
    "date": "2026-12-23T00:00Z",
    "hasDetail": true,
-   "highlights": [],
+   "highlights": [
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910169",
+     "id": "cc9s_L5H-TY",
+     "kind": "game",
+     "provider": "youtube",
+     "publishedAt": "2026-12-23T03:14:39Z",
+     "thumb": "https://i.ytimg.com/vi/cc9s_L5H-TY/hqdefault.jpg",
+     "title": "Raptors at Wizards | Game Highlights | December 22, 2026",
+     "url": "https://www.youtube.com/watch?v=cc9s_L5H-TY"
+    },
+    {
+     "channel": "NBA",
+     "gameId": "401910169",
+     "id": "GSw2fMCh63I",
+     "kind": "game",
+     "provider": "youtube",
+     "publishedAt": "2026-12-23T02:59:15Z",
+     "thumb": "https://i.ytimg.com/vi/GSw2fMCh63I/hqdefault.jpg",
+     "title": "RAPTORS at WIZARDS | FULL GAME HIGHLIGHTS | December 22, 2026",
+     "url": "https://www.youtube.com/watch?v=GSw2fMCh63I"
+    },
+    {
+     "channel": "NBA",
+     "gameId": "401910169",
+     "id": "TB6Jau0jWUo",
+     "kind": "player",
+     "provider": "youtube",
+     "publishedAt": "2026-12-23T03:03:08Z",
+     "thumb": "https://i.ytimg.com/vi/TB6Jau0jWUo/hqdefault.jpg",
+     "title": "Immanuel Quickley ERUPTS for 40 PTS vs Wizards | December 22, 2026",
+     "url": "https://www.youtube.com/watch?v=TB6Jau0jWUo"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910169",
+     "id": "TsyGJTgZknU",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-23T04:07:38Z",
+     "thumb": "https://i.ytimg.com/vi/TsyGJTgZknU/hqdefault.jpg",
+     "title": "Darko Rajakovic | Post Game at Wizards | December 22, 2026",
+     "url": "https://www.youtube.com/watch?v=TsyGJTgZknU"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910169",
+     "id": "j5EL_J7f-Vc",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-23T04:08:35Z",
+     "thumb": "https://i.ytimg.com/vi/j5EL_J7f-Vc/hqdefault.jpg",
+     "title": "Immanuel Quickley | Post Game at Wizards | December 22, 2026",
+     "url": "https://www.youtube.com/watch?v=j5EL_J7f-Vc"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910169",
+     "id": "JVRUTb4KWDM",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-23T04:14:30Z",
+     "thumb": "https://i.ytimg.com/vi/JVRUTb4KWDM/hqdefault.jpg",
+     "title": "Toronto Raptors Full Media Availability | Post Game at Wizards | December 22, 2026",
+     "url": "https://www.youtube.com/watch?v=JVRUTb4KWDM"
+    }
+   ],
    "home": false,
    "id": "401910169",
    "leaders": {
@@ -2630,7 +2697,7 @@
    },
    "seasonType": 2,
    "seasonTypeName": "Regular Season",
-   "settled": false,
+   "settled": true,
    "status": {
     "completed": true,
     "detail": "Final",
@@ -5009,6 +5076,6 @@
    }
   }
  ],
- "generatedAt": "2026-12-23T02:49:38Z",
+ "generatedAt": "2026-12-23T09:14:40Z",
  "schema": 1
 }
