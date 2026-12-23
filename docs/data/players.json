@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T02:49:38Z",
+ "generatedAt": "2026-12-23T16:50:13Z",
  "players": [
   {
    "bio": {
@@ -5213,9 +5213,9 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3134908.png",
    "id": "3134908",
    "injury": {
-    "date": "2026-12-22T22:42Z",
+    "date": "2026-12-23T15:00Z",
     "detail": "Right oblique strain",
-    "status": "Out"
+    "status": "Day-To-Day"
    },
    "jersey": "19",
    "last": "Poeltl",

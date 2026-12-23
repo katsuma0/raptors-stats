@@ -3785,9 +3785,7 @@
    }
   },
   {
-   "broadcasts": [
-    "DAZN CHA"
-   ],
+   "broadcasts": [],
    "countsForStats": true,
    "date": "2027-02-07T23:00Z",
    "hasDetail": false,
@@ -4008,9 +4006,7 @@
    }
   },
   {
-   "broadcasts": [
-    "DAZN CHA"
-   ],
+   "broadcasts": [],
    "countsForStats": true,
    "date": "2027-02-18T00:00Z",
    "hasDetail": false,
@@ -5076,6 +5072,6 @@
    }
   }
  ],
- "generatedAt": "2026-12-23T09:14:40Z",
+ "generatedAt": "2026-12-23T16:50:13Z",
  "schema": 1
 }
