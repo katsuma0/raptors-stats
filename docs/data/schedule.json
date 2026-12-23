@@ -2583,11 +2583,27 @@
    ],
    "countsForStats": true,
    "date": "2026-12-23T00:00Z",
-   "hasDetail": false,
+   "hasDetail": true,
    "highlights": [],
    "home": false,
    "id": "401910169",
-   "leaders": null,
+   "leaders": {
+    "ast": {
+     "id": "4395724",
+     "name": "Immanuel Quickley",
+     "value": 6
+    },
+    "pts": {
+     "id": "4395724",
+     "name": "Immanuel Quickley",
+     "value": 40
+    },
+    "reb": {
+     "id": "5093267",
+     "name": "Collin Murray-Boyles",
+     "value": 11
+    }
+   },
    "links": {
     "espn": "https://www.espn.com/nba/game/_/gameId/401910169/raptors-wizards",
     "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Wizards%20game%20highlights%20December%2022%2C%202026"
@@ -2604,16 +2620,22 @@
     "name": "Washington Wizards",
     "short": "Wizards"
    },
-   "recordAfter": null,
-   "result": null,
+   "recordAfter": "12-17",
+   "result": {
+    "margin": -7,
+    "opp": 109,
+    "ot": 0,
+    "tor": 102,
+    "win": false
+   },
    "seasonType": 2,
    "seasonTypeName": "Regular Season",
    "settled": false,
    "status": {
-    "completed": false,
-    "detail": "Tue, December 22nd at 7:00 PM EST",
+    "completed": true,
+    "detail": "Final",
     "postponed": false,
-    "state": "pre"
+    "state": "post"
    },
    "timeTBD": false,
    "venue": {
@@ -4987,6 +5009,6 @@
    }
   }
  ],
- "generatedAt": "2026-12-21T05:31:49Z",
+ "generatedAt": "2026-12-23T02:49:38Z",
  "schema": 1
 }

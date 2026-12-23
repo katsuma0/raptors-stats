@@ -174,23 +174,23 @@
     },
     {
      "abbr": "TOR",
-     "conf": "8-8",
-     "diff": 0.4,
+     "conf": "8-9",
+     "diff": 0.2,
      "div": "1-4",
-     "gb": "8.5",
+     "gb": "9",
      "home": "7-8",
      "id": "28",
-     "l": 16,
-     "l10": "5-5",
+     "l": 17,
+     "l10": "4-6",
      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
      "name": "Toronto Raptors",
-     "oppg": 111.5,
-     "pct": 0.429,
-     "ppg": 111.9,
-     "road": "5-8",
+     "oppg": 111.4,
+     "pct": 0.414,
+     "ppg": 111.6,
+     "road": "5-9",
      "seed": 9,
      "short": "Raptors",
-     "streak": "W2",
+     "streak": "L1",
      "w": 12
     },
     {
@@ -257,6 +257,27 @@
      "w": 11
     },
     {
+     "abbr": "WSH",
+     "conf": "11-16",
+     "diff": -5.9,
+     "div": "3-7",
+     "gb": "10.5",
+     "home": "6-8",
+     "id": "27",
+     "l": 19,
+     "l10": "4-6",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+     "name": "Washington Wizards",
+     "oppg": 114.7,
+     "pct": 0.367,
+     "ppg": 108.8,
+     "road": "5-11",
+     "seed": 13,
+     "short": "Wizards",
+     "streak": "W1",
+     "w": 11
+    },
+    {
      "abbr": "CHA",
      "conf": "8-13",
      "diff": -4.6,
@@ -272,30 +293,9 @@
      "pct": 0.357,
      "ppg": 103.9,
      "road": "2-9",
-     "seed": 13,
+     "seed": 14,
      "short": "Hornets",
      "streak": "W1",
-     "w": 10
-    },
-    {
-     "abbr": "WSH",
-     "conf": "10-16",
-     "diff": -6.4,
-     "div": "3-7",
-     "gb": "11",
-     "home": "5-8",
-     "id": "27",
-     "l": 19,
-     "l10": "3-7",
-     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
-     "name": "Washington Wizards",
-     "oppg": 115.2,
-     "pct": 0.345,
-     "ppg": 108.8,
-     "road": "5-11",
-     "seed": 14,
-     "short": "Wizards",
-     "streak": "L1",
      "w": 10
     },
     {
@@ -673,8 +673,8 @@
     "14",
     "1",
     "19",
-    "30",
-    "27"
+    "27",
+    "30"
    ]
   },
   {
@@ -711,7 +711,7 @@
    ]
   }
  ],
- "generatedAt": "2026-12-22T10:06:30Z",
+ "generatedAt": "2026-12-23T02:49:38Z",
  "raptors": {
   "conference": "east",
   "division": "Atlantic"

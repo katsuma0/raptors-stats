@@ -248,6 +248,14 @@
    "passes": 3,
    "settled": true
   },
+  "401910169": {
+   "done": false,
+   "endedAt": "2026-12-23T02:40:31Z",
+   "firstFinalAt": "2026-12-23T02:49:38Z",
+   "lastScrapedAt": "2026-12-23T02:49:38Z",
+   "passes": 1,
+   "settled": false
+  },
   "401937104": {
    "done": true,
    "endedAt": "2026-12-08T03:11:30Z",
@@ -265,9 +273,9 @@
    "settled": true
   }
  },
- "lastFullRefreshAt": "2026-12-22T17:32:31Z",
- "lastHeartbeatAt": "2026-12-22T17:32:31Z",
- "lastSuccessAt": "2026-12-22T17:32:31Z",
+ "lastFullRefreshAt": "2026-12-23T02:49:38Z",
+ "lastHeartbeatAt": "2026-12-23T02:49:38Z",
+ "lastSuccessAt": "2026-12-23T02:49:38Z",
  "schema": 1,
  "seasonYear": 2027
 }
