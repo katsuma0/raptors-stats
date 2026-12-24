@@ -2723,7 +2723,7 @@
    "id": "401910180",
    "leaders": null,
    "links": {
-    "espn": "https://www.espn.com/nba/game/_/gameId/401910180/raptors-grizzlies",
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910180",
     "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Grizzlies%20game%20highlights%20December%2023%2C%202026"
    },
    "neutral": false,
@@ -5072,6 +5072,6 @@
    }
   }
  ],
- "generatedAt": "2026-12-23T16:50:13Z",
+ "generatedAt": "2026-12-24T02:00:30Z",
  "schema": 1
 }
