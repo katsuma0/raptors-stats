@@ -1,7 +1,18 @@
 {
- "generatedAt": "2026-12-24T08:48:42Z",
+ "generatedAt": "2026-12-24T15:58:11Z",
  "schema": 1,
  "videos": [
+  {
+   "channel": "Toronto Raptors",
+   "gameId": null,
+   "id": "0yQzBFPnLQA",
+   "kind": "other",
+   "provider": "youtube",
+   "publishedAt": "2026-12-24T14:00:11Z",
+   "thumb": "https://i.ytimg.com/vi/0yQzBFPnLQA/hqdefault.jpg",
+   "title": "Kyle Lowry Charges to Play at Your Christmas Party",
+   "url": "https://www.youtube.com/watch?v=0yQzBFPnLQA"
+  },
   {
    "channel": "Toronto Raptors",
    "gameId": "401910180",
