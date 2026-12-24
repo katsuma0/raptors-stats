@@ -1,13 +1,13 @@
 {
  "articles": [
   {
-   "description": "Toronto Raptors (12-17, ninth in the Eastern Conference) vs. Memphis Grizzlies (20-11, fifth in the Western Conference)",
-   "headline": "Memphis hosts Toronto after Quickley's 40-point game",
-   "id": "50865294",
+   "description": "Cedric Coward scored 24 points, Cam Spencer added 21 points and 11 assists as the Memphis Grizzlies dominated Toronto from start to finish for a 141-104 victory over the Raptors on Wednesday night.",
+   "headline": "Cedric Coward scores 24, Cam Spencer adds 21 as Grizzlies dominate Raptors for 141-104 victory",
+   "id": "50870912",
    "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910180.png?templateId=espn.all.awayhome.16x9.1",
-   "published": "2026-12-23T07:40:35Z",
-   "type": "Preview",
-   "url": "https://www.espn.com/nba/preview?gameId=401910180"
+   "published": "2026-12-24T04:35:32Z",
+   "type": "Recap",
+   "url": "https://www.espn.com/nba/recap?gameId=401910180"
   },
   {
    "description": "AJ Dybantsa and Kyshawn George each scored 23 points, and the Washington Wizards beat the Toronto Raptors 109-102 on Tuesday night.",
@@ -109,6 +109,6 @@
    "url": "https://www.espn.com/nba/story/_/id/50727843/raptors-kawhi-leonard-knee-says-not-playing-frustrating"
   }
  ],
- "generatedAt": "2026-12-23T09:14:40Z",
+ "generatedAt": "2026-12-24T08:48:42Z",
  "schema": 1
 }
