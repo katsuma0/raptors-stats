@@ -1,6 +1,15 @@
 {
  "articles": [
   {
+   "description": "Toronto Raptors (12-18, 11th in the Eastern Conference) vs. Orlando Magic (15-14, sixth in the Eastern Conference)",
+   "headline": "Toronto faces Orlando, looks to end road slide",
+   "id": "50877456",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910191.png?templateId=espn.all.awayhome.16x9.1",
+   "published": "2026-12-25T07:03:36Z",
+   "type": "Preview",
+   "url": "https://www.espn.com/nba/preview?gameId=401910191"
+  },
+  {
    "description": "Cedric Coward scored 24 points, Cam Spencer added 21 points and 11 assists as the Memphis Grizzlies dominated Toronto from start to finish for a 141-104 victory over the Raptors on Wednesday night.",
    "headline": "Cedric Coward scores 24, Cam Spencer adds 21 as Grizzlies dominate Raptors for 141-104 victory",
    "id": "50870912",
@@ -98,17 +107,8 @@
    "published": "2026-12-09T22:25:51Z",
    "type": "HeadlineNews",
    "url": "https://www.espn.com/nba/story/_/id/50734990/kawhi-leonard-assigned-g-league-latest-recovery-step"
-  },
-  {
-   "description": "Kawhi Leonard (knee) says it's frustrating not to be able to help Toronto win, but he's crediting his teammates for playing well without him.",
-   "headline": "Raptors' Kawhi Leonard (knee) says not playing is 'frustrating'",
-   "id": "50727843",
-   "image": "https://a.espncdn.com/photo/2026/1209/r1757574_600x400_3-2.jpg",
-   "published": "2026-12-09T19:52:47Z",
-   "type": "HeadlineNews",
-   "url": "https://www.espn.com/nba/story/_/id/50727843/raptors-kawhi-leonard-knee-says-not-playing-frustrating"
   }
  ],
- "generatedAt": "2026-12-24T08:48:42Z",
+ "generatedAt": "2026-12-25T08:12:44Z",
  "schema": 1
 }
