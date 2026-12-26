@@ -1,7 +1,18 @@
 {
- "generatedAt": "2026-12-24T15:58:11Z",
+ "generatedAt": "2026-12-26T22:46:23Z",
  "schema": 1,
  "videos": [
+  {
+   "channel": "Toronto Raptors",
+   "gameId": null,
+   "id": "-8_8bSmuadY",
+   "kind": "other",
+   "provider": "youtube",
+   "publishedAt": "2026-12-26T17:00:09Z",
+   "thumb": "https://i.ytimg.com/vi/-8_8bSmuadY/hqdefault.jpg",
+   "title": "Celebrate the Holidays with the Toronto Raptors I Open Gym presented by Bell",
+   "url": "https://www.youtube.com/watch?v=-8_8bSmuadY"
+  },
   {
    "channel": "Toronto Raptors",
    "gameId": null,
@@ -67,17 +78,6 @@
    "thumb": "https://i.ytimg.com/vi/lLvJ4mfzKfk/hqdefault.jpg",
    "title": "Cuffing season, but make it winter. Concourse Crush Ep. 4 ❄️",
    "url": "https://www.youtube.com/watch?v=lLvJ4mfzKfk"
-  },
-  {
-   "channel": "Toronto Raptors",
-   "gameId": null,
-   "id": "-8_8bSmuadY",
-   "kind": "other",
-   "provider": "youtube",
-   "publishedAt": "2026-12-23T20:19:30Z",
-   "thumb": "https://i.ytimg.com/vi/-8_8bSmuadY/hqdefault.jpg",
-   "title": "Celebrate the Holidays with the Toronto Raptors I Open Gym presented by Bell",
-   "url": "https://www.youtube.com/watch?v=-8_8bSmuadY"
   },
   {
    "channel": "Toronto Raptors",
