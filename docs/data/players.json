@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T08:48:42Z",
+ "generatedAt": "2026-12-26T01:07:57Z",
  "players": [
   {
    "bio": {
@@ -5329,7 +5329,7 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3134908.png",
    "id": "3134908",
    "injury": {
-    "date": "2026-12-23T23:39Z",
+    "date": "2026-12-25T21:55Z",
     "detail": "Right oblique strain",
     "status": "Out"
    },
@@ -6355,9 +6355,9 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431893.png",
    "id": "4431893",
    "injury": {
-    "date": "2026-12-23T23:40Z",
-    "detail": "Ankle",
-    "status": "Out"
+    "date": "2026-12-25T22:11Z",
+    "detail": "Left ankle",
+    "status": "Day-To-Day"
    },
    "jersey": "77",
    "last": "Battle",
