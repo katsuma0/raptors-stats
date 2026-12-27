@@ -1,13 +1,22 @@
 {
  "articles": [
   {
-   "description": "Toronto Raptors (12-18, 11th in the Eastern Conference) vs. Orlando Magic (15-14, sixth in the Eastern Conference)",
-   "headline": "Toronto faces Orlando, looks to end road slide",
-   "id": "50877456",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910191.png?templateId=espn.all.awayhome.16x9.1",
-   "published": "2026-12-25T07:03:36Z",
+   "description": "New Orleans Pelicans (8-25, 13th in the Western Conference) vs. Toronto Raptors (12-19, 12th in the Eastern Conference)",
+   "headline": "New Orleans takes on Toronto on 7-game skid",
+   "id": "50889836",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910207.png?templateId=espn.all.awayhome.16x9.1",
+   "published": "2026-12-27T07:04:32Z",
    "type": "Preview",
-   "url": "https://www.espn.com/nba/preview?gameId=401910191"
+   "url": "https://www.espn.com/nba/preview?gameId=401910207"
+  },
+  {
+   "description": "Desmond Bane had 29 points, and Anthony Black had 18 points with seven rebounds to spark Orlando to a 94-84 comeback win over Toronto on Saturday night.",
+   "headline": "Desmond Bane scores 29, Anthony Black has 18 to lead Orlando to 94-84 comeback win over Toronto",
+   "id": "50888467",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910191.png?templateId=espn.all.awayhome.16x9.1",
+   "published": "2026-12-27T02:55:32Z",
+   "type": "Recap",
+   "url": "https://www.espn.com/nba/recap?gameId=401910191"
   },
   {
    "description": "Cedric Coward scored 24 points, Cam Spencer added 21 points and 11 assists as the Memphis Grizzlies dominated Toronto from start to finish for a 141-104 victory over the Raptors on Wednesday night.",
@@ -98,17 +107,8 @@
    "published": "2026-12-11T04:50:32Z",
    "type": "Recap",
    "url": "https://www.espn.com/nba/recap?gameId=401937112"
-  },
-  {
-   "description": "Kawhi Leonard was assigned to the Raptors' G League affiliate on Wednesday and there's optimism he could return to the court in the coming weeks.",
-   "headline": "Kawhi Leonard assigned to G League for practice amid knee rehab",
-   "id": "50734990",
-   "image": "https://a.espncdn.com/photo/2026/1022/r1734364_600x400_3-2.jpg",
-   "published": "2026-12-09T22:25:51Z",
-   "type": "HeadlineNews",
-   "url": "https://www.espn.com/nba/story/_/id/50734990/kawhi-leonard-assigned-g-league-latest-recovery-step"
   }
  ],
- "generatedAt": "2026-12-25T08:12:44Z",
+ "generatedAt": "2026-12-27T08:46:26Z",
  "schema": 1
 }

@@ -1,7 +1,62 @@
 {
- "generatedAt": "2026-12-26T22:46:23Z",
+ "generatedAt": "2026-12-27T08:46:26Z",
  "schema": 1,
  "videos": [
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401910191",
+   "id": "Xbb2UW6SxyU",
+   "kind": "postgame",
+   "provider": "youtube",
+   "publishedAt": "2026-12-27T03:59:35Z",
+   "thumb": "https://i.ytimg.com/vi/Xbb2UW6SxyU/hqdefault.jpg",
+   "title": "Toronto Raptors Full Media Availability | Post Game at Magic | December 26, 2026",
+   "url": "https://www.youtube.com/watch?v=Xbb2UW6SxyU"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401910191",
+   "id": "IIHW9kjIdx4",
+   "kind": "postgame",
+   "provider": "youtube",
+   "publishedAt": "2026-12-27T03:59:31Z",
+   "thumb": "https://i.ytimg.com/vi/IIHW9kjIdx4/hqdefault.jpg",
+   "title": "RJ Barrett | Post Game at Magic | December 26, 2026",
+   "url": "https://www.youtube.com/watch?v=IIHW9kjIdx4"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401910191",
+   "id": "qMPsCYf4nps",
+   "kind": "postgame",
+   "provider": "youtube",
+   "publishedAt": "2026-12-27T03:59:28Z",
+   "thumb": "https://i.ytimg.com/vi/qMPsCYf4nps/hqdefault.jpg",
+   "title": "Darko Rajakovic | Post Game at Magic | December 26, 2026",
+   "url": "https://www.youtube.com/watch?v=qMPsCYf4nps"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401910191",
+   "id": "X6VVmYbQR8g",
+   "kind": "game",
+   "provider": "youtube",
+   "publishedAt": "2026-12-27T03:08:18Z",
+   "thumb": "https://i.ytimg.com/vi/X6VVmYbQR8g/hqdefault.jpg",
+   "title": "Raptors at Magic | Game Highlights | December 26, 2026",
+   "url": "https://www.youtube.com/watch?v=X6VVmYbQR8g"
+  },
+  {
+   "channel": "NBA",
+   "gameId": "401910191",
+   "id": "jvshclRakYY",
+   "kind": "game",
+   "provider": "youtube",
+   "publishedAt": "2026-12-27T02:53:27Z",
+   "thumb": "https://i.ytimg.com/vi/jvshclRakYY/hqdefault.jpg",
+   "title": "RAPTORS at MAGIC | FULL GAME HIGHLIGHTS | December 26, 2026",
+   "url": "https://www.youtube.com/watch?v=jvshclRakYY"
+  },
   {
    "channel": "Toronto Raptors",
    "gameId": null,
