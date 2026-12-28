@@ -351,7 +351,7 @@
    "win": false
   }
  ],
- "generatedAt": "2026-12-27T08:46:26Z",
+ "generatedAt": "2026-12-28T06:18:14Z",
  "gp": 31,
  "leaders": {
   "ast": [
@@ -732,12 +732,12 @@
  "leagueRanks": {
   "diff": {
    "of": 30,
-   "rank": 19,
+   "rank": 20,
    "value": -1.4
   },
   "oppg": {
    "of": 30,
-   "rank": 13,
+   "rank": 12,
    "value": 111.8
   },
   "pct": {
