@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T23:58:23Z",
+ "generatedAt": "2026-12-28T17:10:06Z",
  "players": [
   {
    "bio": {
@@ -11142,7 +11142,11 @@
    "first": "Nate",
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432586.png",
    "id": "4432586",
-   "injury": null,
+   "injury": {
+    "date": "2026-12-28T17:03Z",
+    "detail": null,
+    "status": "Day-To-Day"
+   },
    "jersey": "12",
    "last": "Bittle",
    "links": {

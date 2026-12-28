@@ -1,6 +1,15 @@
 {
  "articles": [
   {
+   "description": "An Anthony Davis deal seems like a matter of when, not if. We have every angle covered, including five blockbusters the Wizards could consider.",
+   "headline": "Anthony Davis trade guide: 76ers, Warriors, Hawks, Blazers, Raptors proposals",
+   "id": "50860930",
+   "image": "https://a.espncdn.com/photo/2026/1206/r1756601_1296x729_16-9.jpg",
+   "published": "2026-12-28T15:43:59Z",
+   "type": "Story",
+   "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks"
+  },
+  {
    "description": "New Orleans Pelicans (8-25, 13th in the Western Conference) vs. Toronto Raptors (12-19, 12th in the Eastern Conference)",
    "headline": "New Orleans takes on Toronto on 7-game skid",
    "id": "50889836",
@@ -98,17 +107,8 @@
    "published": "2026-12-13T23:29:47Z",
    "type": "Recap",
    "url": "https://www.espn.com/nba/recap?gameId=401910099"
-  },
-  {
-   "description": "Scottie Barnes had 27 points and a season-high 11 assists, Jamison Battle scored all 23 of his points in the first half and the Toronto Raptors beat the Milwaukee Bucks 130-119 on Thursday night.",
-   "headline": "Barnes continues his torrid stretch as Raptors beat Bucks 130-119",
-   "id": "50748327",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937112.png?templateId=espn.all.awayhome.16x9.1",
-   "published": "2026-12-11T04:50:32Z",
-   "type": "Recap",
-   "url": "https://www.espn.com/nba/recap?gameId=401937112"
   }
  ],
- "generatedAt": "2026-12-27T08:46:26Z",
+ "generatedAt": "2026-12-28T17:10:06Z",
  "schema": 1
 }
