@@ -2971,7 +2971,7 @@
    "id": "401910207",
    "leaders": null,
    "links": {
-    "espn": "https://www.espn.com/nba/game/_/gameId/401910207/pelicans-raptors",
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910207",
     "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Pelicans%20game%20highlights%20December%2028%2C%202026"
    },
    "neutral": false,
@@ -5231,6 +5231,6 @@
    }
   }
  ],
- "generatedAt": "2026-12-27T23:58:23Z",
+ "generatedAt": "2026-12-29T01:06:02Z",
  "schema": 1
 }

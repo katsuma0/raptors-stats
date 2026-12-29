@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T17:10:06Z",
+ "generatedAt": "2026-12-29T01:06:02Z",
  "players": [
   {
    "bio": {
@@ -20,7 +20,7 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433134.png",
    "id": "4433134",
    "injury": {
-    "date": "2026-12-27T21:16Z",
+    "date": "2026-12-28T19:09Z",
     "detail": "Right knee",
     "status": "Out"
    },
@@ -6495,11 +6495,7 @@
    "first": "Jamison",
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431893.png",
    "id": "4431893",
-   "injury": {
-    "date": "2026-12-27T21:21Z",
-    "detail": "Left ankle",
-    "status": "Day-To-Day"
-   },
+   "injury": null,
    "jersey": "77",
    "last": "Battle",
    "links": {
@@ -11142,11 +11138,7 @@
    "first": "Nate",
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432586.png",
    "id": "4432586",
-   "injury": {
-    "date": "2026-12-28T17:03Z",
-    "detail": null,
-    "status": "Day-To-Day"
-   },
+   "injury": null,
    "jersey": "12",
    "last": "Bittle",
    "links": {
