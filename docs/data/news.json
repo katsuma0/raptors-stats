@@ -1,6 +1,24 @@
 {
  "articles": [
   {
+   "description": "Washington Wizards (12-21, 14th in the Eastern Conference) vs. Toronto Raptors (13-19, 12th in the Eastern Conference)",
+   "headline": "Toronto takes home win streak into matchup with Washington",
+   "id": "50907430",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910221.png?templateId=espn.all.awayhome.16x9.1",
+   "published": "2026-12-29T07:04:33Z",
+   "type": "Preview",
+   "url": "https://www.espn.com/nba/preview?gameId=401910221"
+  },
+  {
+   "description": "RJ Barrett scored 27 points, Immanuel Quickley had 15 of his 23 in a decisive third quarter and the Toronto Raptors beat New Orleans 108-95 on Monday night, handing the slumping Pelicans their eighth straight loss and 11th in 12 games.",
+   "headline": "Barrett scores 27 points as Raptors win 108-95, hand slumping Pelicans 11th loss in 12",
+   "id": "50906178",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910207.png?templateId=espn.all.awayhome.16x9.1",
+   "published": "2026-12-29T03:13:36Z",
+   "type": "Recap",
+   "url": "https://www.espn.com/nba/recap?gameId=401910207"
+  },
+  {
    "description": "An Anthony Davis deal seems like a matter of when, not if. We have every angle covered, including five blockbusters the Wizards could consider.",
    "headline": "Anthony Davis trade guide: 76ers, Warriors, Hawks, Blazers, Raptors proposals",
    "id": "50860930",
@@ -8,15 +26,6 @@
    "published": "2026-12-28T15:43:59Z",
    "type": "Story",
    "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks"
-  },
-  {
-   "description": "New Orleans Pelicans (8-25, 13th in the Western Conference) vs. Toronto Raptors (12-19, 12th in the Eastern Conference)",
-   "headline": "New Orleans takes on Toronto on 7-game skid",
-   "id": "50889836",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910207.png?templateId=espn.all.awayhome.16x9.1",
-   "published": "2026-12-27T07:04:32Z",
-   "type": "Preview",
-   "url": "https://www.espn.com/nba/preview?gameId=401910207"
   },
   {
    "description": "Desmond Bane had 29 points, and Anthony Black had 18 points with seven rebounds to spark Orlando to a 94-84 comeback win over Toronto on Saturday night.",
@@ -98,17 +107,8 @@
    "published": "2026-12-15T03:00:33Z",
    "type": "Recap",
    "url": "https://www.espn.com/nba/recap?gameId=401910104"
-  },
-  {
-   "description": "Shai Gilgeous-Alexander scored 32 points, and the Oklahoma City Thunder rallied in the fourth quarter for a 116-110 win over the Toronto Raptors on Sunday.",
-   "headline": "Thunder rally in the 4th quarter and beat the Raptors 116-110",
-   "id": "50774659",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910099.png?templateId=espn.all.awayhome.16x9.1",
-   "published": "2026-12-13T23:29:47Z",
-   "type": "Recap",
-   "url": "https://www.espn.com/nba/recap?gameId=401910099"
   }
  ],
- "generatedAt": "2026-12-28T17:10:06Z",
+ "generatedAt": "2026-12-29T08:18:21Z",
  "schema": 1
 }
