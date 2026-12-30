@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T08:18:21Z",
+ "generatedAt": "2026-12-30T02:57:14Z",
  "players": [
   {
    "bio": {
@@ -2145,7 +2145,11 @@
    "first": "Immanuel",
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395724.png",
    "id": "4395724",
-   "injury": null,
+   "injury": {
+    "date": "2026-12-29T21:31Z",
+    "detail": "Finger",
+    "status": "Day-To-Day"
+   },
    "jersey": "5",
    "last": "Quickley",
    "links": {
@@ -11399,7 +11403,11 @@
    "first": "Nate",
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432586.png",
    "id": "4432586",
-   "injury": null,
+   "injury": {
+    "date": "2026-12-29T22:06Z",
+    "detail": "Right lower leg inflammation",
+    "status": "Day-To-Day"
+   },
    "jersey": "12",
    "last": "Bittle",
    "links": {
