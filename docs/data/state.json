@@ -281,11 +281,11 @@
    "settled": true
   },
   "401910221": {
-   "done": false,
+   "done": true,
    "endedAt": "2026-12-31T03:08:34Z",
    "firstFinalAt": "2026-12-31T03:55:46Z",
-   "lastScrapedAt": "2026-12-31T12:16:25Z",
-   "passes": 2,
+   "lastScrapedAt": "2026-12-31T20:07:59Z",
+   "passes": 3,
    "settled": true
   },
   "401937104": {
@@ -305,9 +305,9 @@
    "settled": true
   }
  },
- "lastFullRefreshAt": "2026-12-31T12:16:25Z",
- "lastHeartbeatAt": "2026-12-31T12:16:25Z",
- "lastSuccessAt": "2026-12-31T12:16:25Z",
+ "lastFullRefreshAt": "2026-12-31T20:07:59Z",
+ "lastHeartbeatAt": "2026-12-31T20:07:59Z",
+ "lastSuccessAt": "2026-12-31T20:07:59Z",
  "schema": 1,
  "seasonYear": 2027
 }
