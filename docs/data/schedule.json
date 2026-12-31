@@ -3101,7 +3101,85 @@
    "countsForStats": true,
    "date": "2026-12-31T00:30Z",
    "hasDetail": true,
-   "highlights": [],
+   "highlights": [
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910221",
+     "id": "bBZasK-Xw1c",
+     "kind": "game",
+     "provider": "youtube",
+     "publishedAt": "2026-12-31T03:41:34Z",
+     "thumb": "https://i.ytimg.com/vi/bBZasK-Xw1c/hqdefault.jpg",
+     "title": "Raptors vs. Wizards | Game Highlights | December 30, 2026",
+     "url": "https://www.youtube.com/watch?v=bBZasK-Xw1c"
+    },
+    {
+     "channel": "NBA",
+     "gameId": "401910221",
+     "id": "gemiy0LiVR0",
+     "kind": "game",
+     "provider": "youtube",
+     "publishedAt": "2026-12-31T03:26:44Z",
+     "thumb": "https://i.ytimg.com/vi/gemiy0LiVR0/hqdefault.jpg",
+     "title": "WIZARDS at RAPTORS | FULL GAME HIGHLIGHTS | December 30, 2026",
+     "url": "https://www.youtube.com/watch?v=gemiy0LiVR0"
+    },
+    {
+     "channel": "NBA",
+     "gameId": "401910221",
+     "id": "TifH6XHLuTo",
+     "kind": "player",
+     "provider": "youtube",
+     "publishedAt": "2026-12-31T04:01:41Z",
+     "thumb": "https://i.ytimg.com/vi/TifH6XHLuTo/hqdefault.jpg",
+     "title": "RJ Barrett DOMINATED with 35 PTS & 6 AST | December 30, 2026",
+     "url": "https://www.youtube.com/watch?v=TifH6XHLuTo"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910221",
+     "id": "KquQil5O5D4",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-31T04:25:18Z",
+     "thumb": "https://i.ytimg.com/vi/KquQil5O5D4/hqdefault.jpg",
+     "title": "Darko Rajakovic | Post Game vs Wizards | December 30, 2026",
+     "url": "https://www.youtube.com/watch?v=KquQil5O5D4"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910221",
+     "id": "JgJqOqUfA1w",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-31T04:28:07Z",
+     "thumb": "https://i.ytimg.com/vi/JgJqOqUfA1w/hqdefault.jpg",
+     "title": "RJ Barrett | Post Game vs Wizards | December 30, 2026",
+     "url": "https://www.youtube.com/watch?v=JgJqOqUfA1w"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910221",
+     "id": "i2yx_2gTGco",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-31T04:28:45Z",
+     "thumb": "https://i.ytimg.com/vi/i2yx_2gTGco/hqdefault.jpg",
+     "title": "Jamal Shead | Post Game vs Wizards | December 30, 2026",
+     "url": "https://www.youtube.com/watch?v=i2yx_2gTGco"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910221",
+     "id": "iNjqEo9OEwo",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2026-12-31T04:39:02Z",
+     "thumb": "https://i.ytimg.com/vi/iNjqEo9OEwo/hqdefault.jpg",
+     "title": "Toronto Raptors Full Media Availability | Post Game vs Wizards | December 30, 2026",
+     "url": "https://www.youtube.com/watch?v=iNjqEo9OEwo"
+    }
+   ],
    "home": true,
    "id": "401910221",
    "leaders": {
@@ -3147,7 +3225,7 @@
    },
    "seasonType": 2,
    "seasonTypeName": "Regular Season",
-   "settled": false,
+   "settled": true,
    "status": {
     "completed": true,
     "detail": "Final",
@@ -5342,6 +5420,6 @@
    }
   }
  ],
- "generatedAt": "2026-12-31T03:55:46Z",
+ "generatedAt": "2026-12-31T12:16:25Z",
  "schema": 1
 }
