@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T02:57:14Z",
+ "generatedAt": "2026-12-31T03:55:46Z",
  "players": [
   {
    "bio": {
@@ -910,33 +910,33 @@
    "slug": "rj-barrett",
    "stats": {
     "adv": {
-     "astTo": 1.68,
-     "gameScore": 13.1,
-     "stocks": 0.9,
-     "usg": 26.9
+     "astTo": 1.7,
+     "gameScore": 13.6,
+     "stocks": 0.8,
+     "usg": 27.3
     },
     "avg": {
-     "ast": 4.2,
+     "ast": 4.3,
      "blk": 0.3,
      "dreb": 4.5,
-     "fga": 16.7,
-     "fgm": 7.7,
-     "fta": 5.3,
-     "ftm": 3.2,
-     "min": 33.6,
+     "fga": 16.8,
+     "fgm": 7.9,
+     "fta": 5.6,
+     "ftm": 3.5,
+     "min": 33.7,
      "oreb": 1.4,
      "pf": 2.7,
-     "plusMinus": -2.9,
-     "pts": 20,
-     "reb": 6,
+     "plusMinus": -2,
+     "pts": 20.6,
+     "reb": 5.9,
      "stl": 0.5,
      "tov": 2.5,
-     "tpa": 5.1,
+     "tpa": 5.2,
      "tpm": 1.4
     },
     "dd": 2,
-    "gp": 23,
-    "gs": 23,
+    "gp": 24,
+    "gs": 24,
     "highs": {
      "ast": {
       "gameId": "401909968",
@@ -951,8 +951,8 @@
       "value": 39
      },
      "pts": {
-      "gameId": "401909976",
-      "value": 31
+      "gameId": "401910221",
+      "value": 35
      },
      "reb": {
       "gameId": "401909976",
@@ -968,13 +968,13 @@
      }
     },
     "last5": {
-     "ast": 4,
-     "fgPct": 44.9,
+     "ast": 4.4,
+     "fgPct": 48.9,
      "gp": 5,
      "min": 34.4,
-     "pts": 19.8,
-     "reb": 6,
-     "tpPct": 20.8
+     "pts": 23.6,
+     "reb": 5.2,
+     "tpPct": 26.9
     },
     "log": [
      {
@@ -1643,21 +1643,50 @@
       "tpa": 4,
       "tpm": 1,
       "win": true
+     },
+     {
+      "ast": 6,
+      "blk": 0,
+      "date": "2026-12-31T00:30Z",
+      "dnpReason": null,
+      "dreb": 5,
+      "fga": 20,
+      "fgm": 12,
+      "fta": 13,
+      "ftm": 9,
+      "gameId": "401910221",
+      "gameScore": 25.7,
+      "home": true,
+      "min": 36,
+      "opp": "WSH",
+      "oreb": 0,
+      "pf": 3,
+      "played": true,
+      "plusMinus": 18,
+      "pts": 35,
+      "reb": 5,
+      "score": "113-100",
+      "starter": true,
+      "stl": 0,
+      "tov": 3,
+      "tpa": 7,
+      "tpm": 2,
+      "win": true
      }
     ],
     "pct": {
-     "efg": 50.4,
-     "fg": 46.2,
-     "ft": 61.2,
+     "efg": 51.1,
+     "fg": 46.9,
+     "ft": 61.9,
      "tp": 27.4,
-     "ts": 52.7
+     "ts": 53.6
     },
     "per36": {
      "ast": 4.5,
      "blk": 0.4,
-     "pts": 21.4,
-     "reb": 6.4,
-     "stl": 0.6,
+     "pts": 22,
+     "reb": 6.3,
+     "stl": 0.5,
      "tov": 2.7
     },
     "splits": {
@@ -1701,25 +1730,25 @@
       {
        "label": "Dec",
        "line": {
-        "ast": 4,
-        "fgPct": 44.4,
-        "gp": 9,
-        "min": 32.9,
-        "pts": 18.7,
+        "ast": 4.2,
+        "fgPct": 46.3,
+        "gp": 10,
+        "min": 33.2,
+        "pts": 20.3,
         "reb": 5.2,
-        "tpPct": 25.6
+        "tpPct": 26
        },
        "month": "2026-12"
       }
      ],
      "home": {
-      "ast": 4.6,
-      "fgPct": 43.9,
-      "gp": 11,
-      "min": 34.5,
-      "pts": 18.2,
+      "ast": 4.8,
+      "fgPct": 45.5,
+      "gp": 12,
+      "min": 34.6,
+      "pts": 19.6,
       "reb": 5.6,
-      "tpPct": 19.6
+      "tpPct": 20.7
      },
      "losses": {
       "ast": 4.1,
@@ -1731,22 +1760,22 @@
       "tpPct": 31.9
      },
      "starter": {
-      "ast": 4.2,
-      "fgPct": 46.2,
-      "gp": 23,
-      "min": 33.6,
-      "pts": 20,
-      "reb": 6,
+      "ast": 4.3,
+      "fgPct": 46.9,
+      "gp": 24,
+      "min": 33.7,
+      "pts": 20.6,
+      "reb": 5.9,
       "tpPct": 27.4
      },
      "wins": {
-      "ast": 4.2,
-      "fgPct": 48.4,
-      "gp": 9,
-      "min": 33.3,
-      "pts": 22.2,
-      "reb": 6.6,
-      "tpPct": 20
+      "ast": 4.4,
+      "fgPct": 49.7,
+      "gp": 10,
+      "min": 33.6,
+      "pts": 23.5,
+      "reb": 6.4,
+      "tpPct": 21.2
      }
     },
     "td": 0,
@@ -1756,53 +1785,53 @@
      "min": 2,
      "pts": 2,
      "reb": 5,
-     "stl": 12,
+     "stl": 13,
      "tpm": 5
     },
     "totals": {
-     "ast": 96,
+     "ast": 102,
      "blk": 8,
-     "dreb": 104,
-     "fga": 383,
-     "fgm": 177,
-     "fta": 121,
-     "ftm": 74,
-     "min": 773,
+     "dreb": 109,
+     "fga": 403,
+     "fgm": 189,
+     "fta": 134,
+     "ftm": 83,
+     "min": 809,
      "oreb": 33,
-     "pf": 62,
-     "plusMinus": -66,
-     "pts": 460,
-     "reb": 137,
+     "pf": 65,
+     "plusMinus": -48,
+     "pts": 495,
+     "reb": 142,
      "stl": 12,
-     "tov": 57,
-     "tpa": 117,
-     "tpm": 32
+     "tov": 60,
+     "tpa": 124,
+     "tpm": 34
     },
     "trend": {
-     "ast": -0.2,
-     "pts": -0.2,
-     "reb": 0
+     "ast": 0.1,
+     "pts": 3,
+     "reb": -0.7
     },
     "zones": {
      "above3": [
-      28,
-      97
+      30,
+      104
      ],
      "corner3": [
       4,
       20
      ],
      "mid": [
-      10,
-      27
+      11,
+      29
      ],
      "paint": [
-      43,
-      95
+      45,
+      99
      ],
      "ra": [
-      92,
-      144
+      99,
+      151
      ]
     }
    }
@@ -2073,7 +2102,7 @@
     "teamRank": {
      "ast": 8,
      "blk": 5,
-     "min": 5,
+     "min": 6,
      "pts": 3,
      "reb": 1,
      "stl": 1,
@@ -2146,9 +2175,9 @@
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395724.png",
    "id": "4395724",
    "injury": {
-    "date": "2026-12-29T21:31Z",
+    "date": "2026-12-30T23:04Z",
     "detail": "Finger",
-    "status": "Day-To-Day"
+    "status": "Out"
    },
    "jersey": "5",
    "last": "Quickley",
@@ -3209,11 +3238,11 @@
     "td": 1,
     "teamRank": {
      "ast": 1,
-     "blk": 15,
+     "blk": 14,
      "min": 3,
      "pts": 4,
      "reb": 7,
-     "stl": 8,
+     "stl": 7,
      "tpm": 1
     },
     "totals": {
@@ -3297,33 +3326,33 @@
    "slug": "collin-murray-boyles",
    "stats": {
     "adv": {
-     "astTo": 1.2,
+     "astTo": 1.22,
      "gameScore": 10.9,
-     "stocks": 3.2,
-     "usg": 20
+     "stocks": 3.1,
+     "usg": 20.1
     },
     "avg": {
-     "ast": 2.1,
+     "ast": 2.2,
      "blk": 1.3,
-     "dreb": 3.8,
+     "dreb": 3.9,
      "fga": 8.5,
      "fgm": 4.2,
-     "fta": 3.3,
+     "fta": 3.4,
      "ftm": 2.7,
-     "min": 24.8,
-     "oreb": 2.2,
+     "min": 25.1,
+     "oreb": 2.1,
      "pf": 3.1,
-     "plusMinus": 1.1,
-     "pts": 11.5,
+     "plusMinus": 1.4,
+     "pts": 11.7,
      "reb": 6,
      "stl": 1.8,
      "tov": 1.8,
      "tpa": 1.6,
-     "tpm": 0.5
+     "tpm": 0.6
     },
     "dd": 2,
-    "gp": 26,
-    "gs": 13,
+    "gp": 27,
+    "gs": 14,
     "highs": {
      "ast": {
       "gameId": "401910150",
@@ -3355,13 +3384,13 @@
      }
     },
     "last5": {
-     "ast": 3.6,
-     "fgPct": 54.8,
+     "ast": 3.4,
+     "fgPct": 56.1,
      "gp": 5,
      "min": 29.6,
-     "pts": 16.4,
-     "reb": 9.4,
-     "tpPct": 42.9
+     "pts": 15.6,
+     "reb": 9.2,
+     "tpPct": 66.7
     },
     "log": [
      {
@@ -4175,21 +4204,50 @@
       "tpa": 1,
       "tpm": 0,
       "win": true
+     },
+     {
+      "ast": 5,
+      "blk": 1,
+      "date": "2026-12-31T00:30Z",
+      "dnpReason": null,
+      "dreb": 5,
+      "fga": 10,
+      "fgm": 5,
+      "fta": 6,
+      "ftm": 5,
+      "gameId": "401910221",
+      "gameScore": 13.1,
+      "home": true,
+      "min": 31,
+      "opp": "WSH",
+      "oreb": 2,
+      "pf": 4,
+      "played": true,
+      "plusMinus": 8,
+      "pts": 16,
+      "reb": 7,
+      "score": "113-100",
+      "starter": true,
+      "stl": 0,
+      "tov": 3,
+      "tpa": 1,
+      "tpm": 1,
+      "win": true
      }
     ],
     "pct": {
-     "efg": 52.3,
+     "efg": 52.4,
      "fg": 49.1,
-     "ft": 79.3,
-     "tp": 33.3,
-     "ts": 57.9
+     "ft": 79.6,
+     "tp": 34.9,
+     "ts": 58.1
     },
     "per36": {
-     "ast": 3.1,
+     "ast": 3.2,
      "blk": 1.9,
-     "pts": 16.7,
+     "pts": 16.8,
      "reb": 8.6,
-     "stl": 2.7,
+     "stl": 2.6,
      "tov": 2.6
     },
     "splits": {
@@ -4241,25 +4299,25 @@
       {
        "label": "Dec",
        "line": {
-        "ast": 3.1,
-        "fgPct": 51.7,
-        "gp": 9,
-        "min": 26.7,
-        "pts": 14,
-        "reb": 7.6,
-        "tpPct": 50
+        "ast": 3.3,
+        "fgPct": 51.5,
+        "gp": 10,
+        "min": 27.1,
+        "pts": 14.2,
+        "reb": 7.5,
+        "tpPct": 53.8
        },
        "month": "2026-12"
       }
      ],
      "home": {
-      "ast": 2.3,
-      "fgPct": 46.3,
-      "gp": 14,
-      "min": 23.9,
-      "pts": 10.8,
+      "ast": 2.5,
+      "fgPct": 46.6,
+      "gp": 15,
+      "min": 24.4,
+      "pts": 11.1,
       "reb": 6.4,
-      "tpPct": 28
+      "tpPct": 30.8
      },
      "losses": {
       "ast": 2.2,
@@ -4271,22 +4329,22 @@
       "tpPct": 30.4
      },
      "starter": {
-      "ast": 2.7,
-      "fgPct": 50.8,
-      "gp": 13,
-      "min": 27.9,
-      "pts": 12.8,
+      "ast": 2.9,
+      "fgPct": 50.7,
+      "gp": 14,
+      "min": 28.1,
+      "pts": 13,
       "reb": 6.5,
-      "tpPct": 30.4
+      "tpPct": 33.3
      },
      "wins": {
-      "ast": 2,
-      "fgPct": 52.4,
-      "gp": 12,
-      "min": 24.6,
-      "pts": 14.2,
-      "reb": 6.3,
-      "tpPct": 36.8
+      "ast": 2.2,
+      "fgPct": 52.2,
+      "gp": 13,
+      "min": 25.1,
+      "pts": 14.3,
+      "reb": 6.4,
+      "tpPct": 40
      }
     },
     "td": 0,
@@ -4300,33 +4358,33 @@
      "tpm": 11
     },
     "totals": {
-     "ast": 55,
-     "blk": 34,
-     "dreb": 99,
-     "fga": 220,
-     "fgm": 108,
-     "fta": 87,
-     "ftm": 69,
-     "min": 646,
-     "oreb": 56,
-     "pf": 80,
-     "plusMinus": 29,
-     "pts": 299,
-     "reb": 155,
+     "ast": 60,
+     "blk": 35,
+     "dreb": 104,
+     "fga": 230,
+     "fgm": 113,
+     "fta": 93,
+     "ftm": 74,
+     "min": 677,
+     "oreb": 58,
+     "pf": 84,
+     "plusMinus": 37,
+     "pts": 315,
+     "reb": 162,
      "stl": 48,
-     "tov": 46,
-     "tpa": 42,
-     "tpm": 14
+     "tov": 49,
+     "tpa": 43,
+     "tpm": 15
     },
     "trend": {
-     "ast": 1.5,
-     "pts": 4.9,
-     "reb": 3.4
+     "ast": 1.2,
+     "pts": 3.9,
+     "reb": 3.2
     },
     "zones": {
      "above3": [
-      6,
-      27
+      7,
+      28
      ],
      "corner3": [
       8,
@@ -4338,11 +4396,1120 @@
      ],
      "paint": [
       13,
-      37
+      39
+     ],
+     "ra": [
+      82,
+      133
+     ]
+    }
+   }
+  },
+  {
+   "bio": {
+    "age": 31,
+    "birthPlace": "Vienna",
+    "canadian": false,
+    "college": "Utah",
+    "country": "Austria",
+    "debutYear": 2016,
+    "dob": "1995-10-15T07:00Z",
+    "experience": 10,
+    "height": "7' 0\"",
+    "heightIn": 84,
+    "weight": "253 lbs",
+    "weightLb": 253
+   },
+   "first": "Jakob",
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3134908.png",
+   "id": "3134908",
+   "injury": null,
+   "jersey": "19",
+   "last": "Poeltl",
+   "links": {
+    "espn": "https://www.espn.com/nba/player/_/id/3134908/jakob-poeltl"
+   },
+   "name": "Jakob Poeltl",
+   "onRoster": true,
+   "playoffs": null,
+   "pos": "C",
+   "posName": "Center",
+   "short": "J. Poeltl",
+   "slug": "jakob-poeltl",
+   "stats": {
+    "adv": {
+     "astTo": 1.29,
+     "gameScore": 10.4,
+     "stocks": 1.9,
+     "usg": 17
+    },
+    "avg": {
+     "ast": 1.8,
+     "blk": 0.9,
+     "dreb": 4.8,
+     "fga": 8,
+     "fgm": 4.8,
+     "fta": 2.2,
+     "ftm": 1.4,
+     "min": 26.1,
+     "oreb": 2.6,
+     "pf": 3.5,
+     "plusMinus": 0.3,
+     "pts": 11,
+     "reb": 7.4,
+     "stl": 1,
+     "tov": 1.4,
+     "tpa": 0,
+     "tpm": 0
+    },
+    "dd": 6,
+    "gp": 28,
+    "gs": 25,
+    "highs": {
+     "ast": {
+      "gameId": "401910088",
+      "value": 5
+     },
+     "blk": {
+      "gameId": "401909955",
+      "value": 4
+     },
+     "min": {
+      "gameId": "401909329",
+      "value": 35
+     },
+     "pts": {
+      "gameId": "401910123",
+      "value": 24
+     },
+     "reb": {
+      "gameId": "401910099",
+      "value": 13
+     },
+     "stl": {
+      "gameId": "401909329",
+      "value": 3
+     },
+     "tpm": null
+    },
+    "last5": {
+     "ast": 1.4,
+     "fgPct": 64.2,
+     "gp": 5,
+     "min": 25.8,
+     "pts": 15.2,
+     "reb": 7.2,
+     "tpPct": null
+    },
+    "log": [
+     {
+      "ast": 0,
+      "blk": 1,
+      "date": "2026-10-21T23:30Z",
+      "dnpReason": null,
+      "dreb": 6,
+      "fga": 1,
+      "fgm": 1,
+      "fta": 3,
+      "ftm": 1,
+      "gameId": "401909837",
+      "gameScore": 3.8,
+      "home": true,
+      "min": 22,
+      "opp": "CHI",
+      "oreb": 0,
+      "pf": 4,
+      "played": true,
+      "plusMinus": 15,
+      "pts": 3,
+      "reb": 6,
+      "score": "135-92",
+      "starter": true,
+      "stl": 1,
+      "tov": 0,
+      "tpa": 0,
+      "tpm": 0,
+      "win": true
+     },
+     {
+      "ast": 2,
+      "blk": 1,
+      "date": "2026-10-23T23:00Z",
+      "dnpReason": null,
+      "dreb": 7,
+      "fga": 3,
+      "fgm": 2,
+      "fta": 2,
+      "ftm": 2,
+      "gameId": "401909846",
+      "gameScore": 9.1,
+      "home": false,
+      "min": 27,
+      "opp": "WSH",
+      "oreb": 2,
+      "pf": 3,
+      "played": true,
+      "plusMinus": -3,
+      "pts": 6,
+      "reb": 9,
+      "score": "112-102",
+      "starter": true,
+      "stl": 1,
+      "tov": 1,
+      "tpa": 0,
+      "tpm": 0,
+      "win": true
+     },
+     {
+      "ast": 0,
+      "blk": 0,
+      "date": "2026-10-25T23:00Z",
+      "dnpReason": null,
+      "dreb": 1,
+      "fga": 2,
+      "fgm": 0,
+      "fta": 0,
+      "ftm": 0,
+      "gameId": "401909864",
+      "gameScore": -3.3,
+      "home": false,
+      "min": 19,
+      "opp": "MIN",
+      "oreb": 0,
+      "pf": 3,
+      "played": true,
+      "plusMinus": -18,
+      "pts": 0,
+      "reb": 1,
+      "score": "94-117",
+      "starter": true,
+      "stl": 0,
+      "tov": 1,
+      "tpa": 0,
+      "tpm": 0,
+      "win": false
+     },
+     {
+      "ast": 0,
+      "blk": 0,
+      "date": "2026-10-28T23:30Z",
+      "dnpReason": null,
+      "dreb": 2,
+      "fga": 1,
+      "fgm": 1,
+      "fta": 2,
+      "ftm": 0,
+      "gameId": "401909885",
+      "gameScore": -1.5,
+      "home": true,
+      "min": 10,
+      "opp": "ORL",
+      "oreb": 0,
+      "pf": 5,
+      "played": true,
+      "plusMinus": 11,
+      "pts": 2,
+      "reb": 2,
+      "score": "129-99",
+      "starter": true,
+      "stl": 0,
+      "tov": 1,
+      "tpa": 0,
+      "tpm": 0,
+      "win": true
+     },
+     {
+      "ast": 3,
+      "blk": 0,
+      "date": "2026-10-30T23:30Z",
+      "dnpReason": null,
+      "dreb": 5,
+      "fga": 10,
+      "fgm": 5,
+      "fta": 2,
+      "ftm": 2,
+      "gameId": "401909281",
+      "gameScore": 13.8,
+      "home": true,
+      "min": 23,
+      "opp": "ORL",
+      "oreb": 6,
+      "pf": 5,
+      "played": true,
+      "plusMinus": 8,
+      "pts": 12,
+      "reb": 11,
+      "score": "114-121",
+      "starter": true,
+      "stl": 1,
+      "tov": 0,
+      "tpa": 0,
+      "tpm": 0,
+      "win": false
+     },
+     {
+      "ast": 0,
+      "blk": 0,
+      "date": "2026-11-02T02:00Z",
+      "dnpReason": "LEFT SHOULDER",
+      "dreb": 0,
+      "fga": 0,
+      "fgm": 0,
+      "fta": 0,
+      "ftm": 0,
+      "gameId": "401909906",
+      "gameScore": 0,
+      "home": false,
+      "min": 0,
+      "opp": "LAL",
+      "oreb": 0,
+      "pf": 0,
+      "played": false,
+      "plusMinus": 0,
+      "pts": 0,
+      "reb": 0,
+      "score": "125-131",
+      "starter": false,
+      "stl": 0,
+      "tov": 0,
+      "tpa": 0,
+      "tpm": 0,
+      "win": false
+     },
+     {
+      "ast": 1,
+      "blk": 0,
+      "date": "2026-11-05T02:00Z",
+      "dnpReason": null,
+      "dreb": 4,
+      "fga": 5,
+      "fgm": 4,
+      "fta": 0,
+      "ftm": 0,
+      "gameId": "401909931",
+      "gameScore": 7.1,
+      "home": false,
+      "min": 19,
+      "opp": "DEN",
+      "oreb": 1,
+      "pf": 4,
+      "played": true,
+      "plusMinus": -11,
+      "pts": 8,
+      "reb": 5,
+      "score": "109-128",
+      "starter": false,
+      "stl": 0,
+      "tov": 0,
+      "tpa": 0,
+      "tpm": 0,
+      "win": false
+     },
+     {
+      "ast": 2,
+      "blk": 1,
+      "date": "2026-11-07T01:00Z",
+      "dnpReason": null,
+      "dreb": 5,
+      "fga": 14,
+      "fgm": 9,
+      "fta": 1,
+      "ftm": 1,
+      "gameId": "401909292",
+      "gameScore": 20.4,
+      "home": false,
+      "min": 31,
+      "opp": "MIL",
+      "oreb": 6,
+      "pf": 3,
+      "played": true,
+      "plusMinus": 6,
+      "pts": 19,
+      "reb": 11,
+      "score": "121-107",
+      "starter": true,
+      "stl": 3,
+      "tov": 2,
+      "tpa": 0,
+      "tpm": 0,
+      "win": true
+     },
+     {
+      "ast": 2,
+      "blk": 4,
+      "date": "2026-11-10T00:30Z",
+      "dnpReason": null,
+      "dreb": 2,
+      "fga": 12,
+      "fgm": 9,
+      "fta": 0,
+      "ftm": 0,
+      "gameId": "401909955",
+      "gameScore": 17.5,
+      "home": true,
+      "min": 31,
+      "opp": "MEM",
+      "oreb": 5,
+      "pf": 5,
+      "played": true,
+      "plusMinus": -15,
+      "pts": 18,
+      "reb": 7,
+      "score": "102-118",
+      "starter": true,
+      "stl": 1,
+      "tov": 3,
+      "tpa": 0,
+      "tpm": 0,
+      "win": false
+     },
+     {
+      "ast": 1,
+      "blk": 1,
+      "date": "2026-11-12T00:00Z",
+      "dnpReason": null,
+      "dreb": 8,
+      "fga": 5,
+      "fgm": 3,
+      "fta": 0,
+      "ftm": 0,
+      "gameId": "401909968",
+      "gameScore": 3.6,
+      "home": true,
+      "min": 32,
+      "opp": "BOS",
+      "oreb": 1,
+      "pf": 4,
+      "played": true,
+      "plusMinus": -18,
+      "pts": 6,
+      "reb": 9,
+      "score": "93-98",
+      "starter": true,
+      "stl": 0,
+      "tov": 3,
+      "tpa": 0,
+      "tpm": 0,
+      "win": false
+     },
+     {
+      "ast": 3,
+      "blk": 0,
+      "date": "2026-11-13T00:00Z",
+      "dnpReason": null,
+      "dreb": 4,
+      "fga": 7,
+      "fgm": 3,
+      "fta": 4,
+      "ftm": 3,
+      "gameId": "401909976",
+      "gameScore": 8.3,
+      "home": false,
+      "min": 25,
+      "opp": "PHI",
+      "oreb": 1,
+      "pf": 4,
+      "played": true,
+      "plusMinus": 7,
+      "pts": 9,
+      "reb": 5,
+      "score": "112-123",
+      "starter": true,
+      "stl": 1,
+      "tov": 0,
+      "tpa": 0,
+      "tpm": 0,
+      "win": false
+     },
+     {
+      "ast": 1,
+      "blk": 0,
+      "date": "2026-11-15T23:00Z",
+      "dnpReason": null,
+      "dreb": 3,
+      "fga": 7,
+      "fgm": 5,
+      "fta": 3,
+      "ftm": 1,
+      "gameId": "401909990",
+      "gameScore": 9.7,
+      "home": true,
+      "min": 17,
+      "opp": "NY",
+      "oreb": 2,
+      "pf": 4,
+      "played": true,
+      "plusMinus": 2,
+      "pts": 11,
+      "reb": 5,
+      "score": "108-112",
+      "starter": false,
+      "stl": 1,
+      "tov": 0,
+      "tpa": 0,
+      "tpm": 0,
+      "win": false
+     },
+     {
+      "ast": 1,
+      "blk": 0,
+      "date": "2026-11-18T00:30Z",
+      "dnpReason": null,
+      "dreb": 5,
+      "fga": 3,
+      "fgm": 1,
+      "fta": 2,
+      "ftm": 1,
+      "gameId": "401910002",
+      "gameScore": 4.4,
+      "home": true,
+      "min": 18,
+      "opp": "NY",
+      "oreb": 1,
+      "pf": 1,
+      "played": true,
+      "plusMinus": 6,
+      "pts": 3,
+      "reb": 6,
+      "score": "102-111",
+      "starter": false,
+      "stl": 1,
+      "tov": 0,
+      "tpa": 0,
+      "tpm": 0,
+      "win": false
+     },
+     {
+      "ast": 5,
+      "blk": 1,
+      "date": "2026-11-19T00:30Z",
+      "dnpReason": null,
+      "dreb": 6,
+      "fga": 8,
+      "fgm": 3,
+      "fta": 3,
+      "ftm": 2,
+      "gameId": "401910012",
+      "gameScore": 10.1,
+      "home": true,
+      "min": 29,
+      "opp": "WSH",
+      "oreb": 3,
+      "pf": 3,
+      "played": true,
+      "plusMinus": -9,
+      "pts": 8,
+      "reb": 9,
+      "score": "99-103",
+      "starter": true,
+      "stl": 3,
+      "tov": 3,
+      "tpa": 0,
+      "tpm": 0,
+      "win": false
+     },
+     {
+      "ast": 3,
+      "blk": 2,
+      "date": "2026-11-21T00:30Z",
+      "dnpReason": null,
+      "dreb": 7,
+      "fga": 7,
+      "fgm": 5,
+      "fta": 0,
+      "ftm": 0,
+      "gameId": "401909308",
+      "gameScore": 13.3,
+      "home": false,
+      "min": 32,
+      "opp": "DET",
+      "oreb": 2,
+      "pf": 2,
+      "played": true,
+      "plusMinus": 9,
+      "pts": 10,
+      "reb": 9,
+      "score": "105-102",
+      "starter": true,
+      "stl": 0,
+      "tov": 0,
+      "tpa": 0,
+      "tpm": 0,
+      "win": true
+     },
+     {
+      "ast": 3,
+      "blk": 1,
+      "date": "2026-11-24T00:30Z",
+      "dnpReason": null,
+      "dreb": 6,
+      "fga": 10,
+      "fgm": 5,
+      "fta": 6,
+      "ftm": 5,
+      "gameId": "401910039",
+      "gameScore": 13.6,
+      "home": true,
+      "min": 28,
+      "opp": "MIL",
+      "oreb": 4,
+      "pf": 6,
+      "played": true,
+      "plusMinus": -1,
+      "pts": 15,
+      "reb": 10,
+      "score": "111-116",
+      "starter": true,
+      "stl": 1,
+      "tov": 2,
+      "tpa": 0,
+      "tpm": 0,
+      "win": false
+     },
+     {
+      "ast": 2,
+      "blk": 0,
+      "date": "2026-11-28T00:30Z",
+      "dnpReason": null,
+      "dreb": 4,
+      "fga": 12,
+      "fgm": 7,
+      "fta": 4,
+      "ftm": 3,
+      "gameId": "401909329",
+      "gameScore": 18.9,
+      "home": true,
+      "min": 35,
+      "opp": "BKN",
+      "oreb": 5,
+      "pf": 3,
+      "played": true,
+      "plusMinus": 15,
+      "pts": 17,
+      "reb": 9,
+      "score": "124-100",
+      "starter": true,
+      "stl": 3,
+      "tov": 0,
+      "tpa": 0,
+      "tpm": 0,
+      "win": true
+     },
+     {
+      "ast": 3,
+      "blk": 2,
+      "date": "2026-11-29T23:00Z",
+      "dnpReason": null,
+      "dreb": 6,
+      "fga": 3,
+      "fgm": 1,
+      "fta": 4,
+      "ftm": 4,
+      "gameId": "401910057",
+      "gameScore": 7.7,
+      "home": true,
+      "min": 27,
+      "opp": "DEN",
+      "oreb": 1,
+      "pf": 4,
+      "played": true,
+      "plusMinus": 5,
+      "pts": 6,
+      "reb": 7,
+      "score": "118-105",
+      "starter": true,
+      "stl": 2,
+      "tov": 3,
+      "tpa": 0,
+      "tpm": 0,
+      "win": true
+     },
+     {
+      "ast": 2,
+      "blk": 1,
+      "date": "2026-12-02T01:30Z",
+      "dnpReason": null,
+      "dreb": 4,
+      "fga": 9,
+      "fgm": 5,
+      "fta": 2,
+      "ftm": 1,
+      "gameId": "401910072",
+      "gameScore": 6.8,
+      "home": false,
+      "min": 28,
+      "opp": "HOU",
+      "oreb": 4,
+      "pf": 4,
+      "played": true,
+      "plusMinus": 0,
+      "pts": 11,
+      "reb": 8,
+      "score": "114-119",
+      "starter": true,
+      "stl": 0,
+      "tov": 4,
+      "tpa": 0,
+      "tpm": 0,
+      "win": false
+     },
+     {
+      "ast": 5,
+      "blk": 1,
+      "date": "2026-12-03T01:00Z",
+      "dnpReason": null,
+      "dreb": 8,
+      "fga": 11,
+      "fgm": 7,
+      "fta": 2,
+      "ftm": 2,
+      "gameId": "401910088",
+      "gameScore": 15.3,
+      "home": false,
+      "min": 30,
+      "opp": "SA",
+      "oreb": 2,
+      "pf": 2,
+      "played": true,
+      "plusMinus": 7,
+      "pts": 16,
+      "reb": 10,
+      "score": "109-120",
+      "starter": true,
+      "stl": 0,
+      "tov": 3,
+      "tpa": 0,
+      "tpm": 0,
+      "win": false
+     },
+     {
+      "ast": 2,
+      "blk": 3,
+      "date": "2026-12-08T00:30Z",
+      "dnpReason": null,
+      "dreb": 2,
+      "fga": 11,
+      "fgm": 8,
+      "fta": 3,
+      "ftm": 2,
+      "gameId": "401937104",
+      "gameScore": 18.2,
+      "home": true,
+      "min": 34,
+      "opp": "CHA",
+      "oreb": 8,
+      "pf": 4,
+      "played": true,
+      "plusMinus": -7,
+      "pts": 18,
+      "reb": 10,
+      "score": "117-111",
+      "starter": true,
+      "stl": 1,
+      "tov": 4,
+      "tpa": 0,
+      "tpm": 0,
+      "win": true
+     },
+     {
+      "ast": 0,
+      "blk": 0,
+      "date": "2026-12-11T01:00Z",
+      "dnpReason": null,
+      "dreb": 3,
+      "fga": 8,
+      "fgm": 4,
+      "fta": 2,
+      "ftm": 2,
+      "gameId": "401937112",
+      "gameScore": 11.9,
+      "home": false,
+      "min": 23,
+      "opp": "MIL",
+      "oreb": 6,
+      "pf": 3,
+      "played": true,
+      "plusMinus": -9,
+      "pts": 10,
+      "reb": 9,
+      "score": "130-119",
+      "starter": true,
+      "stl": 2,
+      "tov": 0,
+      "tpa": 0,
+      "tpm": 0,
+      "win": true
+     },
+     {
+      "ast": 1,
+      "blk": 2,
+      "date": "2026-12-13T20:30Z",
+      "dnpReason": null,
+      "dreb": 9,
+      "fga": 14,
+      "fgm": 7,
+      "fta": 0,
+      "ftm": 0,
+      "gameId": "401910099",
+      "gameScore": 13,
+      "home": false,
+      "min": 33,
+      "opp": "OKC",
+      "oreb": 4,
+      "pf": 4,
+      "played": true,
+      "plusMinus": 0,
+      "pts": 14,
+      "reb": 13,
+      "score": "110-116",
+      "starter": true,
+      "stl": 1,
+      "tov": 1,
+      "tpa": 0,
+      "tpm": 0,
+      "win": false
+     },
+     {
+      "ast": 0,
+      "blk": 0,
+      "date": "2026-12-15T00:00Z",
+      "dnpReason": null,
+      "dreb": 1,
+      "fga": 7,
+      "fgm": 5,
+      "fta": 2,
+      "ftm": 0,
+      "gameId": "401910104",
+      "gameScore": 3.6,
+      "home": false,
+      "min": 29,
+      "opp": "CHA",
+      "oreb": 0,
+      "pf": 5,
+      "played": true,
+      "plusMinus": -6,
+      "pts": 10,
+      "reb": 1,
+      "score": "99-110",
+      "starter": true,
+      "stl": 1,
+      "tov": 2,
+      "tpa": 0,
+      "tpm": 0,
+      "win": false
+     },
+     {
+      "ast": 1,
+      "blk": 1,
+      "date": "2026-12-17T00:30Z",
+      "dnpReason": null,
+      "dreb": 3,
+      "fga": 16,
+      "fgm": 11,
+      "fta": 5,
+      "ftm": 2,
+      "gameId": "401910123",
+      "gameScore": 16.8,
+      "home": true,
+      "min": 30,
+      "opp": "SA",
+      "oreb": 1,
+      "pf": 3,
+      "played": true,
+      "plusMinus": -20,
+      "pts": 24,
+      "reb": 4,
+      "score": "93-106",
+      "starter": true,
+      "stl": 1,
+      "tov": 2,
+      "tpa": 0,
+      "tpm": 0,
+      "win": false
+     },
+     {
+      "ast": 0,
+      "blk": 1,
+      "date": "2026-12-19T00:00Z",
+      "dnpReason": null,
+      "dreb": 5,
+      "fga": 4,
+      "fgm": 2,
+      "fta": 4,
+      "ftm": 4,
+      "gameId": "401910139",
+      "gameScore": 7.4,
+      "home": true,
+      "min": 15,
+      "opp": "GS",
+      "oreb": 0,
+      "pf": 2,
+      "played": true,
+      "plusMinus": 15,
+      "pts": 8,
+      "reb": 5,
+      "score": "115-112",
+      "starter": true,
+      "stl": 1,
+      "tov": 1,
+      "tpa": 0,
+      "tpm": 0,
+      "win": true
+     },
+     {
+      "ast": 0,
+      "blk": 1,
+      "date": "2026-12-27T00:00Z",
+      "dnpReason": null,
+      "dreb": 7,
+      "fga": 8,
+      "fgm": 2,
+      "fta": 2,
+      "ftm": 1,
+      "gameId": "401910191",
+      "gameScore": 3.6,
+      "home": false,
+      "min": 24,
+      "opp": "ORL",
+      "oreb": 2,
+      "pf": 1,
+      "played": true,
+      "plusMinus": -3,
+      "pts": 5,
+      "reb": 9,
+      "score": "84-94",
+      "starter": true,
+      "stl": 0,
+      "tov": 0,
+      "tpa": 0,
+      "tpm": 0,
+      "win": false
+     },
+     {
+      "ast": 4,
+      "blk": 1,
+      "date": "2026-12-29T00:30Z",
+      "dnpReason": null,
+      "dreb": 4,
+      "fga": 11,
+      "fgm": 10,
+      "fta": 0,
+      "ftm": 0,
+      "gameId": "401910207",
+      "gameScore": 20.9,
+      "home": true,
+      "min": 29,
+      "opp": "NO",
+      "oreb": 5,
+      "pf": 4,
+      "played": true,
+      "plusMinus": 33,
+      "pts": 20,
+      "reb": 9,
+      "score": "108-95",
+      "starter": true,
+      "stl": 0,
+      "tov": 2,
+      "tpa": 0,
+      "tpm": 0,
+      "win": true
+     },
+     {
+      "ast": 2,
+      "blk": 0,
+      "date": "2026-12-31T00:30Z",
+      "dnpReason": null,
+      "dreb": 7,
+      "fga": 14,
+      "fgm": 9,
+      "fta": 3,
+      "ftm": 1,
+      "gameId": "401910221",
+      "gameScore": 16.7,
+      "home": true,
+      "min": 31,
+      "opp": "WSH",
+      "oreb": 2,
+      "pf": 3,
+      "played": true,
+      "plusMinus": -12,
+      "pts": 19,
+      "reb": 9,
+      "score": "113-100",
+      "starter": true,
+      "stl": 1,
+      "tov": 0,
+      "tpa": 0,
+      "tpm": 0,
+      "win": true
+     }
+    ],
+    "pct": {
+     "efg": 60.1,
+     "fg": 60.1,
+     "ft": 65.6,
+     "tp": null,
+     "ts": 61.6
+    },
+    "per36": {
+     "ast": 2.4,
+     "blk": 1.2,
+     "pts": 15.2,
+     "reb": 10.2,
+     "stl": 1.3,
+     "tov": 1.9
+    },
+    "splits": {
+     "away": {
+      "ast": 1.6,
+      "fgPct": 55.8,
+      "gp": 12,
+      "min": 26.7,
+      "pts": 9.8,
+      "reb": 7.5,
+      "tpPct": null
+     },
+     "bench": {
+      "ast": 1,
+      "fgPct": 66.7,
+      "gp": 3,
+      "min": 18,
+      "pts": 7.3,
+      "reb": 5.3,
+      "tpPct": null
+     },
+     "byMonth": [
+      {
+       "label": "Oct",
+       "line": {
+        "ast": 1,
+        "fgPct": 52.9,
+        "gp": 5,
+        "min": 20.2,
+        "pts": 4.6,
+        "reb": 5.8,
+        "tpPct": null
+       },
+       "month": "2026-10"
+      },
+      {
+       "label": "Nov",
+       "line": {
+        "ast": 2.3,
+        "fgPct": 59.1,
+        "gp": 12,
+        "min": 27,
+        "pts": 10.8,
+        "reb": 7.7,
+        "tpPct": null
+       },
+       "month": "2026-11"
+      },
+      {
+       "label": "Dec",
+       "line": {
+        "ast": 1.5,
+        "fgPct": 61.9,
+        "gp": 11,
+        "min": 27.8,
+        "pts": 14.1,
+        "reb": 7.9,
+        "tpPct": null
+       },
+       "month": "2026-12"
+      }
+     ],
+     "home": {
+      "ast": 1.9,
+      "fgPct": 63.3,
+      "gp": 16,
+      "min": 25.7,
+      "pts": 11.9,
+      "reb": 7.4,
+      "tpPct": null
+     },
+     "losses": {
+      "ast": 1.8,
+      "fgPct": 56,
+      "gp": 16,
+      "min": 25.9,
+      "pts": 10.6,
+      "reb": 7.1,
+      "tpPct": null
+     },
+     "starter": {
+      "ast": 1.8,
+      "fgPct": 59.6,
+      "gp": 25,
+      "min": 27.1,
+      "pts": 11.4,
+      "reb": 7.7,
+      "tpPct": null
+     },
+     "wins": {
+      "ast": 1.7,
+      "fgPct": 66.3,
+      "gp": 12,
+      "min": 26.3,
+      "pts": 11.5,
+      "reb": 7.9,
+      "tpPct": null
+     }
+    },
+    "td": 0,
+    "teamRank": {
+     "ast": 7,
+     "blk": 3,
+     "min": 5,
+     "pts": 6,
+     "reb": 2,
+     "stl": 6,
+     "tpm": 13
+    },
+    "totals": {
+     "ast": 49,
+     "blk": 25,
+     "dreb": 134,
+     "fga": 223,
+     "fgm": 134,
+     "fta": 61,
+     "ftm": 40,
+     "min": 731,
+     "oreb": 74,
+     "pf": 98,
+     "plusMinus": 7,
+     "pts": 308,
+     "reb": 208,
+     "stl": 27,
+     "tov": 38,
+     "tpa": 0,
+     "tpm": 0
+    },
+    "trend": {
+     "ast": -0.4,
+     "pts": 4.2,
+     "reb": -0.2
+    },
+    "zones": {
+     "above3": [
+      0,
+      0
+     ],
+     "corner3": [
+      0,
+      0
+     ],
+     "mid": [
+      9,
+      18
+     ],
+     "paint": [
+      47,
+      85
      ],
      "ra": [
       78,
-      126
+      120
      ]
     }
    }
@@ -4380,8 +5547,8 @@
    "slug": "jakobe-walter",
    "stats": {
     "adv": {
-     "astTo": 2.21,
-     "gameScore": 7.6,
+     "astTo": 2.1,
+     "gameScore": 7.5,
      "stocks": 1.3,
      "usg": 15.5
     },
@@ -4393,10 +5560,10 @@
      "fgm": 3.4,
      "fta": 2.5,
      "ftm": 1.9,
-     "min": 30.9,
-     "oreb": 1,
+     "min": 31.1,
+     "oreb": 1.1,
      "pf": 2.8,
-     "plusMinus": -0.9,
+     "plusMinus": -0.8,
      "pts": 10.8,
      "reb": 3.6,
      "stl": 1.1,
@@ -4405,8 +5572,8 @@
      "tpm": 2.1
     },
     "dd": 0,
-    "gp": 32,
-    "gs": 24,
+    "gp": 33,
+    "gs": 25,
     "highs": {
      "ast": {
       "gameId": "401910012",
@@ -4429,7 +5596,7 @@
       "value": 8
      },
      "stl": {
-      "gameId": "401909837",
+      "gameId": "401910221",
       "value": 3
      },
      "tpm": {
@@ -4438,13 +5605,13 @@
      }
     },
     "last5": {
-     "ast": 1.4,
-     "fgPct": 28.6,
+     "ast": 1.2,
+     "fgPct": 22.5,
      "gp": 5,
-     "min": 28.4,
-     "pts": 8.2,
-     "reb": 2,
-     "tpPct": 29
+     "min": 29.4,
+     "pts": 6.6,
+     "reb": 2.2,
+     "tpPct": 23.3
     },
     "log": [
      {
@@ -5374,21 +6541,50 @@
       "tpa": 8,
       "tpm": 3,
       "win": true
+     },
+     {
+      "ast": 1,
+      "blk": 0,
+      "date": "2026-12-31T00:30Z",
+      "dnpReason": null,
+      "dreb": 2,
+      "fga": 10,
+      "fgm": 3,
+      "fta": 3,
+      "ftm": 2,
+      "gameId": "401910221",
+      "gameScore": 5.3,
+      "home": true,
+      "min": 37,
+      "opp": "WSH",
+      "oreb": 2,
+      "pf": 3,
+      "played": true,
+      "plusMinus": 3,
+      "pts": 9,
+      "reb": 4,
+      "score": "113-100",
+      "starter": true,
+      "stl": 3,
+      "tov": 2,
+      "tpa": 7,
+      "tpm": 1,
+      "win": true
      }
     ],
     "pct": {
-     "efg": 48.5,
-     "fg": 37.1,
-     "ft": 76.3,
-     "tp": 33.5,
-     "ts": 52.6
+     "efg": 48,
+     "fg": 36.8,
+     "ft": 75.9,
+     "tp": 32.9,
+     "ts": 52.1
     },
     "per36": {
      "ast": 2.3,
      "blk": 0.2,
-     "pts": 12.6,
+     "pts": 12.4,
      "reb": 4.2,
-     "stl": 1.2,
+     "stl": 1.3,
      "tov": 1.1
     },
     "splits": {
@@ -5440,25 +6636,25 @@
       {
        "label": "Dec",
        "line": {
-        "ast": 1.7,
-        "fgPct": 34.3,
-        "gp": 13,
-        "min": 30.1,
+        "ast": 1.6,
+        "fgPct": 33.9,
+        "gp": 14,
+        "min": 30.6,
         "pts": 9.4,
         "reb": 3.1,
-        "tpPct": 32.8
+        "tpPct": 31.1
        },
        "month": "2026-12"
       }
      ],
      "home": {
       "ast": 2.1,
-      "fgPct": 42.7,
-      "gp": 16,
-      "min": 31.5,
-      "pts": 12.8,
+      "fgPct": 41.9,
+      "gp": 17,
+      "min": 31.8,
+      "pts": 12.5,
       "reb": 3.8,
-      "tpPct": 39.1
+      "tpPct": 37.6
      },
      "losses": {
       "ast": 1.7,
@@ -5471,21 +6667,21 @@
      },
      "starter": {
       "ast": 1.8,
-      "fgPct": 37.7,
-      "gp": 24,
-      "min": 31.7,
-      "pts": 11.2,
+      "fgPct": 37.4,
+      "gp": 25,
+      "min": 31.9,
+      "pts": 11.1,
       "reb": 3.7,
-      "tpPct": 33.3
+      "tpPct": 32.5
      },
      "wins": {
-      "ast": 2.5,
-      "fgPct": 34.2,
-      "gp": 13,
-      "min": 29.4,
-      "pts": 9.7,
+      "ast": 2.4,
+      "fgPct": 33.9,
+      "gp": 14,
+      "min": 29.9,
+      "pts": 9.6,
       "reb": 4.1,
-      "tpPct": 30.7
+      "tpPct": 29.3
      }
     },
     "td": 0,
@@ -5493,1135 +6689,55 @@
      "ast": 6,
      "blk": 11,
      "min": 4,
-     "pts": 6,
+     "pts": 7,
      "reb": 8,
      "stl": 5,
      "tpm": 3
     },
     "totals": {
-     "ast": 64,
+     "ast": 65,
      "blk": 6,
-     "dreb": 83,
-     "fga": 294,
-     "fgm": 109,
-     "fta": 80,
-     "ftm": 61,
-     "min": 990,
-     "oreb": 33,
-     "pf": 88,
-     "plusMinus": -29,
-     "pts": 346,
-     "reb": 116,
-     "stl": 34,
-     "tov": 29,
-     "tpa": 200,
-     "tpm": 67
+     "dreb": 85,
+     "fga": 304,
+     "fgm": 112,
+     "fta": 83,
+     "ftm": 63,
+     "min": 1027,
+     "oreb": 35,
+     "pf": 91,
+     "plusMinus": -26,
+     "pts": 355,
+     "reb": 120,
+     "stl": 37,
+     "tov": 31,
+     "tpa": 207,
+     "tpm": 68
     },
     "trend": {
-     "ast": -0.6,
-     "pts": -2.6,
-     "reb": -1.6
+     "ast": -0.8,
+     "pts": -4.2,
+     "reb": -1.4
     },
     "zones": {
      "above3": [
-      40,
-      125
+      41,
+      129
      ],
      "corner3": [
       27,
-      75
+      78
      ],
      "mid": [
       6,
-      12
+      13
      ],
      "paint": [
-      8,
-      34
-     ],
-     "ra": [
-      28,
-      48
-     ]
-    }
-   }
-  },
-  {
-   "bio": {
-    "age": 31,
-    "birthPlace": "Vienna",
-    "canadian": false,
-    "college": "Utah",
-    "country": "Austria",
-    "debutYear": 2016,
-    "dob": "1995-10-15T07:00Z",
-    "experience": 10,
-    "height": "7' 0\"",
-    "heightIn": 84,
-    "weight": "253 lbs",
-    "weightLb": 253
-   },
-   "first": "Jakob",
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3134908.png",
-   "id": "3134908",
-   "injury": null,
-   "jersey": "19",
-   "last": "Poeltl",
-   "links": {
-    "espn": "https://www.espn.com/nba/player/_/id/3134908/jakob-poeltl"
-   },
-   "name": "Jakob Poeltl",
-   "onRoster": true,
-   "playoffs": null,
-   "pos": "C",
-   "posName": "Center",
-   "short": "J. Poeltl",
-   "slug": "jakob-poeltl",
-   "stats": {
-    "adv": {
-     "astTo": 1.24,
-     "gameScore": 10.1,
-     "stocks": 1.9,
-     "usg": 16.7
-    },
-    "avg": {
-     "ast": 1.7,
-     "blk": 0.9,
-     "dreb": 4.7,
-     "fga": 7.7,
-     "fgm": 4.6,
-     "fta": 2.1,
-     "ftm": 1.4,
-     "min": 25.9,
-     "oreb": 2.7,
-     "pf": 3.5,
-     "plusMinus": 0.7,
-     "pts": 10.7,
-     "reb": 7.4,
-     "stl": 1,
-     "tov": 1.4,
-     "tpa": 0,
-     "tpm": 0
-    },
-    "dd": 6,
-    "gp": 27,
-    "gs": 24,
-    "highs": {
-     "ast": {
-      "gameId": "401910088",
-      "value": 5
-     },
-     "blk": {
-      "gameId": "401909955",
-      "value": 4
-     },
-     "min": {
-      "gameId": "401909329",
-      "value": 35
-     },
-     "pts": {
-      "gameId": "401910123",
-      "value": 24
-     },
-     "reb": {
-      "gameId": "401910099",
-      "value": 13
-     },
-     "stl": {
-      "gameId": "401909329",
-      "value": 3
-     },
-     "tpm": null
-    },
-    "last5": {
-     "ast": 1,
-     "fgPct": 65.2,
-     "gp": 5,
-     "min": 25.4,
-     "pts": 13.4,
-     "reb": 5.6,
-     "tpPct": null
-    },
-    "log": [
-     {
-      "ast": 0,
-      "blk": 1,
-      "date": "2026-10-21T23:30Z",
-      "dnpReason": null,
-      "dreb": 6,
-      "fga": 1,
-      "fgm": 1,
-      "fta": 3,
-      "ftm": 1,
-      "gameId": "401909837",
-      "gameScore": 3.8,
-      "home": true,
-      "min": 22,
-      "opp": "CHI",
-      "oreb": 0,
-      "pf": 4,
-      "played": true,
-      "plusMinus": 15,
-      "pts": 3,
-      "reb": 6,
-      "score": "135-92",
-      "starter": true,
-      "stl": 1,
-      "tov": 0,
-      "tpa": 0,
-      "tpm": 0,
-      "win": true
-     },
-     {
-      "ast": 2,
-      "blk": 1,
-      "date": "2026-10-23T23:00Z",
-      "dnpReason": null,
-      "dreb": 7,
-      "fga": 3,
-      "fgm": 2,
-      "fta": 2,
-      "ftm": 2,
-      "gameId": "401909846",
-      "gameScore": 9.1,
-      "home": false,
-      "min": 27,
-      "opp": "WSH",
-      "oreb": 2,
-      "pf": 3,
-      "played": true,
-      "plusMinus": -3,
-      "pts": 6,
-      "reb": 9,
-      "score": "112-102",
-      "starter": true,
-      "stl": 1,
-      "tov": 1,
-      "tpa": 0,
-      "tpm": 0,
-      "win": true
-     },
-     {
-      "ast": 0,
-      "blk": 0,
-      "date": "2026-10-25T23:00Z",
-      "dnpReason": null,
-      "dreb": 1,
-      "fga": 2,
-      "fgm": 0,
-      "fta": 0,
-      "ftm": 0,
-      "gameId": "401909864",
-      "gameScore": -3.3,
-      "home": false,
-      "min": 19,
-      "opp": "MIN",
-      "oreb": 0,
-      "pf": 3,
-      "played": true,
-      "plusMinus": -18,
-      "pts": 0,
-      "reb": 1,
-      "score": "94-117",
-      "starter": true,
-      "stl": 0,
-      "tov": 1,
-      "tpa": 0,
-      "tpm": 0,
-      "win": false
-     },
-     {
-      "ast": 0,
-      "blk": 0,
-      "date": "2026-10-28T23:30Z",
-      "dnpReason": null,
-      "dreb": 2,
-      "fga": 1,
-      "fgm": 1,
-      "fta": 2,
-      "ftm": 0,
-      "gameId": "401909885",
-      "gameScore": -1.5,
-      "home": true,
-      "min": 10,
-      "opp": "ORL",
-      "oreb": 0,
-      "pf": 5,
-      "played": true,
-      "plusMinus": 11,
-      "pts": 2,
-      "reb": 2,
-      "score": "129-99",
-      "starter": true,
-      "stl": 0,
-      "tov": 1,
-      "tpa": 0,
-      "tpm": 0,
-      "win": true
-     },
-     {
-      "ast": 3,
-      "blk": 0,
-      "date": "2026-10-30T23:30Z",
-      "dnpReason": null,
-      "dreb": 5,
-      "fga": 10,
-      "fgm": 5,
-      "fta": 2,
-      "ftm": 2,
-      "gameId": "401909281",
-      "gameScore": 13.8,
-      "home": true,
-      "min": 23,
-      "opp": "ORL",
-      "oreb": 6,
-      "pf": 5,
-      "played": true,
-      "plusMinus": 8,
-      "pts": 12,
-      "reb": 11,
-      "score": "114-121",
-      "starter": true,
-      "stl": 1,
-      "tov": 0,
-      "tpa": 0,
-      "tpm": 0,
-      "win": false
-     },
-     {
-      "ast": 0,
-      "blk": 0,
-      "date": "2026-11-02T02:00Z",
-      "dnpReason": "LEFT SHOULDER",
-      "dreb": 0,
-      "fga": 0,
-      "fgm": 0,
-      "fta": 0,
-      "ftm": 0,
-      "gameId": "401909906",
-      "gameScore": 0,
-      "home": false,
-      "min": 0,
-      "opp": "LAL",
-      "oreb": 0,
-      "pf": 0,
-      "played": false,
-      "plusMinus": 0,
-      "pts": 0,
-      "reb": 0,
-      "score": "125-131",
-      "starter": false,
-      "stl": 0,
-      "tov": 0,
-      "tpa": 0,
-      "tpm": 0,
-      "win": false
-     },
-     {
-      "ast": 1,
-      "blk": 0,
-      "date": "2026-11-05T02:00Z",
-      "dnpReason": null,
-      "dreb": 4,
-      "fga": 5,
-      "fgm": 4,
-      "fta": 0,
-      "ftm": 0,
-      "gameId": "401909931",
-      "gameScore": 7.1,
-      "home": false,
-      "min": 19,
-      "opp": "DEN",
-      "oreb": 1,
-      "pf": 4,
-      "played": true,
-      "plusMinus": -11,
-      "pts": 8,
-      "reb": 5,
-      "score": "109-128",
-      "starter": false,
-      "stl": 0,
-      "tov": 0,
-      "tpa": 0,
-      "tpm": 0,
-      "win": false
-     },
-     {
-      "ast": 2,
-      "blk": 1,
-      "date": "2026-11-07T01:00Z",
-      "dnpReason": null,
-      "dreb": 5,
-      "fga": 14,
-      "fgm": 9,
-      "fta": 1,
-      "ftm": 1,
-      "gameId": "401909292",
-      "gameScore": 20.4,
-      "home": false,
-      "min": 31,
-      "opp": "MIL",
-      "oreb": 6,
-      "pf": 3,
-      "played": true,
-      "plusMinus": 6,
-      "pts": 19,
-      "reb": 11,
-      "score": "121-107",
-      "starter": true,
-      "stl": 3,
-      "tov": 2,
-      "tpa": 0,
-      "tpm": 0,
-      "win": true
-     },
-     {
-      "ast": 2,
-      "blk": 4,
-      "date": "2026-11-10T00:30Z",
-      "dnpReason": null,
-      "dreb": 2,
-      "fga": 12,
-      "fgm": 9,
-      "fta": 0,
-      "ftm": 0,
-      "gameId": "401909955",
-      "gameScore": 17.5,
-      "home": true,
-      "min": 31,
-      "opp": "MEM",
-      "oreb": 5,
-      "pf": 5,
-      "played": true,
-      "plusMinus": -15,
-      "pts": 18,
-      "reb": 7,
-      "score": "102-118",
-      "starter": true,
-      "stl": 1,
-      "tov": 3,
-      "tpa": 0,
-      "tpm": 0,
-      "win": false
-     },
-     {
-      "ast": 1,
-      "blk": 1,
-      "date": "2026-11-12T00:00Z",
-      "dnpReason": null,
-      "dreb": 8,
-      "fga": 5,
-      "fgm": 3,
-      "fta": 0,
-      "ftm": 0,
-      "gameId": "401909968",
-      "gameScore": 3.6,
-      "home": true,
-      "min": 32,
-      "opp": "BOS",
-      "oreb": 1,
-      "pf": 4,
-      "played": true,
-      "plusMinus": -18,
-      "pts": 6,
-      "reb": 9,
-      "score": "93-98",
-      "starter": true,
-      "stl": 0,
-      "tov": 3,
-      "tpa": 0,
-      "tpm": 0,
-      "win": false
-     },
-     {
-      "ast": 3,
-      "blk": 0,
-      "date": "2026-11-13T00:00Z",
-      "dnpReason": null,
-      "dreb": 4,
-      "fga": 7,
-      "fgm": 3,
-      "fta": 4,
-      "ftm": 3,
-      "gameId": "401909976",
-      "gameScore": 8.3,
-      "home": false,
-      "min": 25,
-      "opp": "PHI",
-      "oreb": 1,
-      "pf": 4,
-      "played": true,
-      "plusMinus": 7,
-      "pts": 9,
-      "reb": 5,
-      "score": "112-123",
-      "starter": true,
-      "stl": 1,
-      "tov": 0,
-      "tpa": 0,
-      "tpm": 0,
-      "win": false
-     },
-     {
-      "ast": 1,
-      "blk": 0,
-      "date": "2026-11-15T23:00Z",
-      "dnpReason": null,
-      "dreb": 3,
-      "fga": 7,
-      "fgm": 5,
-      "fta": 3,
-      "ftm": 1,
-      "gameId": "401909990",
-      "gameScore": 9.7,
-      "home": true,
-      "min": 17,
-      "opp": "NY",
-      "oreb": 2,
-      "pf": 4,
-      "played": true,
-      "plusMinus": 2,
-      "pts": 11,
-      "reb": 5,
-      "score": "108-112",
-      "starter": false,
-      "stl": 1,
-      "tov": 0,
-      "tpa": 0,
-      "tpm": 0,
-      "win": false
-     },
-     {
-      "ast": 1,
-      "blk": 0,
-      "date": "2026-11-18T00:30Z",
-      "dnpReason": null,
-      "dreb": 5,
-      "fga": 3,
-      "fgm": 1,
-      "fta": 2,
-      "ftm": 1,
-      "gameId": "401910002",
-      "gameScore": 4.4,
-      "home": true,
-      "min": 18,
-      "opp": "NY",
-      "oreb": 1,
-      "pf": 1,
-      "played": true,
-      "plusMinus": 6,
-      "pts": 3,
-      "reb": 6,
-      "score": "102-111",
-      "starter": false,
-      "stl": 1,
-      "tov": 0,
-      "tpa": 0,
-      "tpm": 0,
-      "win": false
-     },
-     {
-      "ast": 5,
-      "blk": 1,
-      "date": "2026-11-19T00:30Z",
-      "dnpReason": null,
-      "dreb": 6,
-      "fga": 8,
-      "fgm": 3,
-      "fta": 3,
-      "ftm": 2,
-      "gameId": "401910012",
-      "gameScore": 10.1,
-      "home": true,
-      "min": 29,
-      "opp": "WSH",
-      "oreb": 3,
-      "pf": 3,
-      "played": true,
-      "plusMinus": -9,
-      "pts": 8,
-      "reb": 9,
-      "score": "99-103",
-      "starter": true,
-      "stl": 3,
-      "tov": 3,
-      "tpa": 0,
-      "tpm": 0,
-      "win": false
-     },
-     {
-      "ast": 3,
-      "blk": 2,
-      "date": "2026-11-21T00:30Z",
-      "dnpReason": null,
-      "dreb": 7,
-      "fga": 7,
-      "fgm": 5,
-      "fta": 0,
-      "ftm": 0,
-      "gameId": "401909308",
-      "gameScore": 13.3,
-      "home": false,
-      "min": 32,
-      "opp": "DET",
-      "oreb": 2,
-      "pf": 2,
-      "played": true,
-      "plusMinus": 9,
-      "pts": 10,
-      "reb": 9,
-      "score": "105-102",
-      "starter": true,
-      "stl": 0,
-      "tov": 0,
-      "tpa": 0,
-      "tpm": 0,
-      "win": true
-     },
-     {
-      "ast": 3,
-      "blk": 1,
-      "date": "2026-11-24T00:30Z",
-      "dnpReason": null,
-      "dreb": 6,
-      "fga": 10,
-      "fgm": 5,
-      "fta": 6,
-      "ftm": 5,
-      "gameId": "401910039",
-      "gameScore": 13.6,
-      "home": true,
-      "min": 28,
-      "opp": "MIL",
-      "oreb": 4,
-      "pf": 6,
-      "played": true,
-      "plusMinus": -1,
-      "pts": 15,
-      "reb": 10,
-      "score": "111-116",
-      "starter": true,
-      "stl": 1,
-      "tov": 2,
-      "tpa": 0,
-      "tpm": 0,
-      "win": false
-     },
-     {
-      "ast": 2,
-      "blk": 0,
-      "date": "2026-11-28T00:30Z",
-      "dnpReason": null,
-      "dreb": 4,
-      "fga": 12,
-      "fgm": 7,
-      "fta": 4,
-      "ftm": 3,
-      "gameId": "401909329",
-      "gameScore": 18.9,
-      "home": true,
-      "min": 35,
-      "opp": "BKN",
-      "oreb": 5,
-      "pf": 3,
-      "played": true,
-      "plusMinus": 15,
-      "pts": 17,
-      "reb": 9,
-      "score": "124-100",
-      "starter": true,
-      "stl": 3,
-      "tov": 0,
-      "tpa": 0,
-      "tpm": 0,
-      "win": true
-     },
-     {
-      "ast": 3,
-      "blk": 2,
-      "date": "2026-11-29T23:00Z",
-      "dnpReason": null,
-      "dreb": 6,
-      "fga": 3,
-      "fgm": 1,
-      "fta": 4,
-      "ftm": 4,
-      "gameId": "401910057",
-      "gameScore": 7.7,
-      "home": true,
-      "min": 27,
-      "opp": "DEN",
-      "oreb": 1,
-      "pf": 4,
-      "played": true,
-      "plusMinus": 5,
-      "pts": 6,
-      "reb": 7,
-      "score": "118-105",
-      "starter": true,
-      "stl": 2,
-      "tov": 3,
-      "tpa": 0,
-      "tpm": 0,
-      "win": true
-     },
-     {
-      "ast": 2,
-      "blk": 1,
-      "date": "2026-12-02T01:30Z",
-      "dnpReason": null,
-      "dreb": 4,
-      "fga": 9,
-      "fgm": 5,
-      "fta": 2,
-      "ftm": 1,
-      "gameId": "401910072",
-      "gameScore": 6.8,
-      "home": false,
-      "min": 28,
-      "opp": "HOU",
-      "oreb": 4,
-      "pf": 4,
-      "played": true,
-      "plusMinus": 0,
-      "pts": 11,
-      "reb": 8,
-      "score": "114-119",
-      "starter": true,
-      "stl": 0,
-      "tov": 4,
-      "tpa": 0,
-      "tpm": 0,
-      "win": false
-     },
-     {
-      "ast": 5,
-      "blk": 1,
-      "date": "2026-12-03T01:00Z",
-      "dnpReason": null,
-      "dreb": 8,
-      "fga": 11,
-      "fgm": 7,
-      "fta": 2,
-      "ftm": 2,
-      "gameId": "401910088",
-      "gameScore": 15.3,
-      "home": false,
-      "min": 30,
-      "opp": "SA",
-      "oreb": 2,
-      "pf": 2,
-      "played": true,
-      "plusMinus": 7,
-      "pts": 16,
-      "reb": 10,
-      "score": "109-120",
-      "starter": true,
-      "stl": 0,
-      "tov": 3,
-      "tpa": 0,
-      "tpm": 0,
-      "win": false
-     },
-     {
-      "ast": 2,
-      "blk": 3,
-      "date": "2026-12-08T00:30Z",
-      "dnpReason": null,
-      "dreb": 2,
-      "fga": 11,
-      "fgm": 8,
-      "fta": 3,
-      "ftm": 2,
-      "gameId": "401937104",
-      "gameScore": 18.2,
-      "home": true,
-      "min": 34,
-      "opp": "CHA",
-      "oreb": 8,
-      "pf": 4,
-      "played": true,
-      "plusMinus": -7,
-      "pts": 18,
-      "reb": 10,
-      "score": "117-111",
-      "starter": true,
-      "stl": 1,
-      "tov": 4,
-      "tpa": 0,
-      "tpm": 0,
-      "win": true
-     },
-     {
-      "ast": 0,
-      "blk": 0,
-      "date": "2026-12-11T01:00Z",
-      "dnpReason": null,
-      "dreb": 3,
-      "fga": 8,
-      "fgm": 4,
-      "fta": 2,
-      "ftm": 2,
-      "gameId": "401937112",
-      "gameScore": 11.9,
-      "home": false,
-      "min": 23,
-      "opp": "MIL",
-      "oreb": 6,
-      "pf": 3,
-      "played": true,
-      "plusMinus": -9,
-      "pts": 10,
-      "reb": 9,
-      "score": "130-119",
-      "starter": true,
-      "stl": 2,
-      "tov": 0,
-      "tpa": 0,
-      "tpm": 0,
-      "win": true
-     },
-     {
-      "ast": 1,
-      "blk": 2,
-      "date": "2026-12-13T20:30Z",
-      "dnpReason": null,
-      "dreb": 9,
-      "fga": 14,
-      "fgm": 7,
-      "fta": 0,
-      "ftm": 0,
-      "gameId": "401910099",
-      "gameScore": 13,
-      "home": false,
-      "min": 33,
-      "opp": "OKC",
-      "oreb": 4,
-      "pf": 4,
-      "played": true,
-      "plusMinus": 0,
-      "pts": 14,
-      "reb": 13,
-      "score": "110-116",
-      "starter": true,
-      "stl": 1,
-      "tov": 1,
-      "tpa": 0,
-      "tpm": 0,
-      "win": false
-     },
-     {
-      "ast": 0,
-      "blk": 0,
-      "date": "2026-12-15T00:00Z",
-      "dnpReason": null,
-      "dreb": 1,
-      "fga": 7,
-      "fgm": 5,
-      "fta": 2,
-      "ftm": 0,
-      "gameId": "401910104",
-      "gameScore": 3.6,
-      "home": false,
-      "min": 29,
-      "opp": "CHA",
-      "oreb": 0,
-      "pf": 5,
-      "played": true,
-      "plusMinus": -6,
-      "pts": 10,
-      "reb": 1,
-      "score": "99-110",
-      "starter": true,
-      "stl": 1,
-      "tov": 2,
-      "tpa": 0,
-      "tpm": 0,
-      "win": false
-     },
-     {
-      "ast": 1,
-      "blk": 1,
-      "date": "2026-12-17T00:30Z",
-      "dnpReason": null,
-      "dreb": 3,
-      "fga": 16,
-      "fgm": 11,
-      "fta": 5,
-      "ftm": 2,
-      "gameId": "401910123",
-      "gameScore": 16.8,
-      "home": true,
-      "min": 30,
-      "opp": "SA",
-      "oreb": 1,
-      "pf": 3,
-      "played": true,
-      "plusMinus": -20,
-      "pts": 24,
-      "reb": 4,
-      "score": "93-106",
-      "starter": true,
-      "stl": 1,
-      "tov": 2,
-      "tpa": 0,
-      "tpm": 0,
-      "win": false
-     },
-     {
-      "ast": 0,
-      "blk": 1,
-      "date": "2026-12-19T00:00Z",
-      "dnpReason": null,
-      "dreb": 5,
-      "fga": 4,
-      "fgm": 2,
-      "fta": 4,
-      "ftm": 4,
-      "gameId": "401910139",
-      "gameScore": 7.4,
-      "home": true,
-      "min": 15,
-      "opp": "GS",
-      "oreb": 0,
-      "pf": 2,
-      "played": true,
-      "plusMinus": 15,
-      "pts": 8,
-      "reb": 5,
-      "score": "115-112",
-      "starter": true,
-      "stl": 1,
-      "tov": 1,
-      "tpa": 0,
-      "tpm": 0,
-      "win": true
-     },
-     {
-      "ast": 0,
-      "blk": 1,
-      "date": "2026-12-27T00:00Z",
-      "dnpReason": null,
-      "dreb": 7,
-      "fga": 8,
-      "fgm": 2,
-      "fta": 2,
-      "ftm": 1,
-      "gameId": "401910191",
-      "gameScore": 3.6,
-      "home": false,
-      "min": 24,
-      "opp": "ORL",
-      "oreb": 2,
-      "pf": 1,
-      "played": true,
-      "plusMinus": -3,
-      "pts": 5,
-      "reb": 9,
-      "score": "84-94",
-      "starter": true,
-      "stl": 0,
-      "tov": 0,
-      "tpa": 0,
-      "tpm": 0,
-      "win": false
-     },
-     {
-      "ast": 4,
-      "blk": 1,
-      "date": "2026-12-29T00:30Z",
-      "dnpReason": null,
-      "dreb": 4,
-      "fga": 11,
-      "fgm": 10,
-      "fta": 0,
-      "ftm": 0,
-      "gameId": "401910207",
-      "gameScore": 20.9,
-      "home": true,
-      "min": 29,
-      "opp": "NO",
-      "oreb": 5,
-      "pf": 4,
-      "played": true,
-      "plusMinus": 33,
-      "pts": 20,
-      "reb": 9,
-      "score": "108-95",
-      "starter": true,
-      "stl": 0,
-      "tov": 2,
-      "tpa": 0,
-      "tpm": 0,
-      "win": true
-     }
-    ],
-    "pct": {
-     "efg": 59.8,
-     "fg": 59.8,
-     "ft": 67.2,
-     "tp": null,
-     "ts": 61.6
-    },
-    "per36": {
-     "ast": 2.4,
-     "blk": 1.3,
-     "pts": 14.9,
-     "reb": 10.2,
-     "stl": 1.3,
-     "tov": 2
-    },
-    "splits": {
-     "away": {
-      "ast": 1.6,
-      "fgPct": 55.8,
-      "gp": 12,
-      "min": 26.7,
-      "pts": 9.8,
-      "reb": 7.5,
-      "tpPct": null
-     },
-     "bench": {
-      "ast": 1,
-      "fgPct": 66.7,
-      "gp": 3,
-      "min": 18,
-      "pts": 7.3,
-      "reb": 5.3,
-      "tpPct": null
-     },
-     "byMonth": [
-      {
-       "label": "Oct",
-       "line": {
-        "ast": 1,
-        "fgPct": 52.9,
-        "gp": 5,
-        "min": 20.2,
-        "pts": 4.6,
-        "reb": 5.8,
-        "tpPct": null
-       },
-       "month": "2026-10"
-      },
-      {
-       "label": "Nov",
-       "line": {
-        "ast": 2.3,
-        "fgPct": 59.1,
-        "gp": 12,
-        "min": 27,
-        "pts": 10.8,
-        "reb": 7.7,
-        "tpPct": null
-       },
-       "month": "2026-11"
-      },
-      {
-       "label": "Dec",
-       "line": {
-        "ast": 1.5,
-        "fgPct": 61.6,
-        "gp": 10,
-        "min": 27.5,
-        "pts": 13.6,
-        "reb": 7.8,
-        "tpPct": null
-       },
-       "month": "2026-12"
-      }
-     ],
-     "home": {
-      "ast": 1.9,
-      "fgPct": 63.2,
-      "gp": 15,
-      "min": 25.3,
-      "pts": 11.4,
-      "reb": 7.3,
-      "tpPct": null
-     },
-     "losses": {
-      "ast": 1.8,
-      "fgPct": 56,
-      "gp": 16,
-      "min": 25.9,
-      "pts": 10.6,
-      "reb": 7.1,
-      "tpPct": null
-     },
-     "starter": {
-      "ast": 1.8,
-      "fgPct": 59.3,
-      "gp": 24,
-      "min": 26.9,
-      "pts": 11.1,
-      "reb": 7.6,
-      "tpPct": null
-     },
-     "wins": {
-      "ast": 1.6,
-      "fgPct": 66.7,
-      "gp": 11,
-      "min": 25.9,
-      "pts": 10.8,
-      "reb": 7.8,
-      "tpPct": null
-     }
-    },
-    "td": 0,
-    "teamRank": {
-     "ast": 7,
-     "blk": 3,
-     "min": 6,
-     "pts": 7,
-     "reb": 2,
-     "stl": 6,
-     "tpm": 13
-    },
-    "totals": {
-     "ast": 47,
-     "blk": 25,
-     "dreb": 127,
-     "fga": 209,
-     "fgm": 125,
-     "fta": 58,
-     "ftm": 39,
-     "min": 700,
-     "oreb": 72,
-     "pf": 95,
-     "plusMinus": 19,
-     "pts": 289,
-     "reb": 199,
-     "stl": 26,
-     "tov": 38,
-     "tpa": 0,
-     "tpm": 0
-    },
-    "trend": {
-     "ast": -0.7,
-     "pts": 2.7,
-     "reb": -1.8
-    },
-    "zones": {
-     "above3": [
-      0,
-      0
-     ],
-     "corner3": [
-      0,
-      0
-     ],
-     "mid": [
       9,
-      18
-     ],
-     "paint": [
-      43,
-      79
+      35
      ],
      "ra": [
-      73,
-      112
+      29,
+      49
      ]
     }
    }
@@ -6659,10 +6775,10 @@
    "slug": "jamison-battle",
    "stats": {
     "adv": {
-     "astTo": 0.93,
+     "astTo": 1,
      "gameScore": 7,
-     "stocks": 0.5,
-     "usg": 16.6
+     "stocks": 0.6,
+     "usg": 16.7
     },
     "avg": {
      "ast": 0.5,
@@ -6671,20 +6787,20 @@
      "fga": 7.1,
      "fgm": 3.4,
      "fta": 0.9,
-     "ftm": 0.8,
-     "min": 20.5,
+     "ftm": 0.7,
+     "min": 20.3,
      "oreb": 0.9,
      "pf": 1.6,
-     "plusMinus": 0.8,
+     "plusMinus": 1.1,
      "pts": 9.6,
-     "reb": 3.1,
+     "reb": 3.2,
      "stl": 0.5,
      "tov": 0.5,
      "tpa": 5,
      "tpm": 2.1
     },
     "dd": 1,
-    "gp": 28,
+    "gp": 29,
     "gs": 3,
     "highs": {
      "ast": {
@@ -6718,12 +6834,12 @@
     },
     "last5": {
      "ast": 0.8,
-     "fgPct": 40,
+     "fgPct": 43.6,
      "gp": 5,
-     "min": 23,
-     "pts": 9.6,
-     "reb": 5.8,
-     "tpPct": 32.1
+     "min": 22.4,
+     "pts": 9.8,
+     "reb": 6,
+     "tpPct": 38.5
     },
     "log": [
      {
@@ -7624,20 +7740,49 @@
       "tpa": 3,
       "tpm": 1,
       "win": true
+     },
+     {
+      "ast": 1,
+      "blk": 0,
+      "date": "2026-12-31T00:30Z",
+      "dnpReason": null,
+      "dreb": 5,
+      "fga": 6,
+      "fgm": 3,
+      "fta": 0,
+      "ftm": 0,
+      "gameId": "401910221",
+      "gameScore": 7.8,
+      "home": true,
+      "min": 14,
+      "opp": "WSH",
+      "oreb": 0,
+      "pf": 1,
+      "played": true,
+      "plusMinus": 10,
+      "pts": 8,
+      "reb": 5,
+      "score": "113-100",
+      "starter": false,
+      "stl": 1,
+      "tov": 0,
+      "tpa": 4,
+      "tpm": 2,
+      "win": true
      }
     ],
     "pct": {
-     "efg": 62.6,
-     "fg": 47.7,
+     "efg": 62.7,
+     "fg": 47.8,
      "ft": 84,
-     "tp": 41.8,
-     "ts": 64.3
+     "tp": 42.1,
+     "ts": 64.4
     },
     "per36": {
-     "ast": 0.8,
+     "ast": 0.9,
      "blk": 0.1,
-     "pts": 16.9,
-     "reb": 5.5,
+     "pts": 17,
+     "reb": 5.7,
      "stl": 0.9,
      "tov": 0.9
     },
@@ -7652,13 +7797,13 @@
       "tpPct": 43
      },
      "bench": {
-      "ast": 0.4,
-      "fgPct": 47.9,
-      "gp": 25,
-      "min": 19.2,
+      "ast": 0.5,
+      "fgPct": 48,
+      "gp": 26,
+      "min": 19,
       "pts": 9,
-      "reb": 2.6,
-      "tpPct": 41
+      "reb": 2.7,
+      "tpPct": 41.3
      },
      "byMonth": [
       {
@@ -7691,24 +7836,24 @@
        "label": "Dec",
        "line": {
         "ast": 0.7,
-        "fgPct": 46.7,
-        "gp": 9,
-        "min": 24.1,
-        "pts": 11.2,
+        "fgPct": 46.9,
+        "gp": 10,
+        "min": 23.1,
+        "pts": 10.9,
         "reb": 5.2,
-        "tpPct": 42.3
+        "tpPct": 42.9
        },
        "month": "2026-12"
       }
      ],
      "home": {
       "ast": 0.5,
-      "fgPct": 46.7,
-      "gp": 14,
-      "min": 19.9,
+      "fgPct": 46.9,
+      "gp": 15,
+      "min": 19.5,
       "pts": 8.5,
-      "reb": 3,
-      "tpPct": 40.3
+      "reb": 3.1,
+      "tpPct": 40.9
      },
      "losses": {
       "ast": 0.5,
@@ -7729,13 +7874,13 @@
       "tpPct": 47.4
      },
      "wins": {
-      "ast": 0.4,
-      "fgPct": 51.3,
-      "gp": 12,
-      "min": 20,
-      "pts": 9.3,
-      "reb": 3.1,
-      "tpPct": 46.3
+      "ast": 0.5,
+      "fgPct": 51.2,
+      "gp": 13,
+      "min": 19.5,
+      "pts": 9.2,
+      "reb": 3.2,
+      "tpPct": 46.6
      }
     },
     "td": 0,
@@ -7745,41 +7890,41 @@
      "min": 10,
      "pts": 8,
      "reb": 9,
-     "stl": 13,
+     "stl": 12,
      "tpm": 2
     },
     "totals": {
-     "ast": 13,
+     "ast": 14,
      "blk": 1,
-     "dreb": 63,
-     "fga": 199,
-     "fgm": 95,
+     "dreb": 68,
+     "fga": 205,
+     "fgm": 98,
      "fta": 25,
      "ftm": 21,
-     "min": 574,
+     "min": 588,
      "oreb": 25,
-     "pf": 46,
-     "plusMinus": 21,
-     "pts": 270,
-     "reb": 88,
-     "stl": 14,
+     "pf": 47,
+     "plusMinus": 31,
+     "pts": 278,
+     "reb": 93,
+     "stl": 15,
      "tov": 14,
-     "tpa": 141,
-     "tpm": 59
+     "tpa": 145,
+     "tpm": 61
     },
     "trend": {
      "ast": 0.3,
-     "pts": 0,
-     "reb": 2.7
+     "pts": 0.2,
+     "reb": 2.8
     },
     "zones": {
      "above3": [
-      34,
-      87
+      35,
+      88
      ],
      "corner3": [
-      25,
-      54
+      26,
+      57
      ],
      "mid": [
       2,
@@ -7790,8 +7935,8 @@
       16
      ],
      "ra": [
-      24,
-      34
+      25,
+      36
      ]
     }
    }
@@ -7830,32 +7975,32 @@
    "stats": {
     "adv": {
      "astTo": 3.25,
-     "gameScore": 6.6,
+     "gameScore": 6.9,
      "stocks": 1.2,
-     "usg": 17.5
+     "usg": 17.8
     },
     "avg": {
-     "ast": 5.8,
-     "blk": 0.3,
+     "ast": 5.9,
+     "blk": 0.2,
      "dreb": 1.5,
-     "fga": 7,
-     "fgm": 2.5,
+     "fga": 7.2,
+     "fgm": 2.7,
      "fta": 2.1,
      "ftm": 1.7,
-     "min": 23.5,
-     "oreb": 0.4,
+     "min": 23.8,
+     "oreb": 0.5,
      "pf": 2.5,
-     "plusMinus": -3.3,
-     "pts": 7.6,
-     "reb": 1.9,
+     "plusMinus": -3.2,
+     "pts": 7.8,
+     "reb": 2,
      "stl": 0.9,
      "tov": 1.8,
-     "tpa": 3.1,
+     "tpa": 3.2,
      "tpm": 0.8
     },
-    "dd": 2,
-    "gp": 32,
-    "gs": 7,
+    "dd": 3,
+    "gp": 33,
+    "gs": 8,
     "highs": {
      "ast": {
       "gameId": "401909292",
@@ -7874,7 +8019,7 @@
       "value": 23
      },
      "reb": {
-      "gameId": "401910169",
+      "gameId": "401910221",
       "value": 5
      },
      "stl": {
@@ -7887,13 +8032,13 @@
      }
     },
     "last5": {
-     "ast": 4.4,
-     "fgPct": 28.9,
+     "ast": 5.4,
+     "fgPct": 33.3,
      "gp": 5,
-     "min": 25,
-     "pts": 7,
-     "reb": 2.4,
-     "tpPct": 11.8
+     "min": 26.4,
+     "pts": 8.2,
+     "reb": 3.4,
+     "tpPct": 12.5
     },
     "log": [
      {
@@ -8823,20 +8968,49 @@
       "tpa": 3,
       "tpm": 0,
       "win": true
+     },
+     {
+      "ast": 10,
+      "blk": 0,
+      "date": "2026-12-31T00:30Z",
+      "dnpReason": null,
+      "dreb": 3,
+      "fga": 14,
+      "fgm": 7,
+      "fta": 2,
+      "ftm": 2,
+      "gameId": "401910221",
+      "gameScore": 15.1,
+      "home": true,
+      "min": 34,
+      "opp": "WSH",
+      "oreb": 2,
+      "pf": 3,
+      "played": true,
+      "plusMinus": -1,
+      "pts": 17,
+      "reb": 5,
+      "score": "113-100",
+      "starter": true,
+      "stl": 0,
+      "tov": 3,
+      "tpa": 4,
+      "tpm": 1,
+      "win": true
      }
     ],
     "pct": {
-     "efg": 42.4,
-     "fg": 36.3,
-     "ft": 80.3,
-     "tp": 27,
-     "ts": 48
+     "efg": 43,
+     "fg": 37.1,
+     "ft": 80.9,
+     "tp": 26.9,
+     "ts": 48.5
     },
     "per36": {
-     "ast": 8.8,
+     "ast": 8.9,
      "blk": 0.4,
-     "pts": 11.6,
-     "reb": 2.9,
+     "pts": 11.8,
+     "reb": 3,
      "stl": 1.4,
      "tov": 2.7
     },
@@ -8889,25 +9063,25 @@
       {
        "label": "Dec",
        "line": {
-        "ast": 5,
-        "fgPct": 33.7,
-        "gp": 13,
-        "min": 24.4,
-        "pts": 7.7,
-        "reb": 1.8,
-        "tpPct": 23.7
+        "ast": 5.4,
+        "fgPct": 35.8,
+        "gp": 14,
+        "min": 25.1,
+        "pts": 8.4,
+        "reb": 2,
+        "tpPct": 23.8
        },
        "month": "2026-12"
       }
      ],
      "home": {
-      "ast": 6.6,
-      "fgPct": 37.2,
-      "gp": 16,
-      "min": 23.9,
-      "pts": 7.7,
-      "reb": 2.1,
-      "tpPct": 28
+      "ast": 6.8,
+      "fgPct": 38.6,
+      "gp": 17,
+      "min": 24.5,
+      "pts": 8.2,
+      "reb": 2.2,
+      "tpPct": 27.8
      },
      "losses": {
       "ast": 5.2,
@@ -8919,78 +9093,78 @@
       "tpPct": 32.9
      },
      "starter": {
-      "ast": 8.1,
-      "fgPct": 38,
-      "gp": 7,
-      "min": 31.6,
-      "pts": 12.9,
-      "reb": 2.1,
-      "tpPct": 25.7
+      "ast": 8.4,
+      "fgPct": 39.8,
+      "gp": 8,
+      "min": 31.9,
+      "pts": 13.4,
+      "reb": 2.5,
+      "tpPct": 25.6
      },
      "wins": {
-      "ast": 6.6,
-      "fgPct": 36,
-      "gp": 13,
-      "min": 23.2,
-      "pts": 5.7,
-      "reb": 2.1,
-      "tpPct": 13.3
+      "ast": 6.9,
+      "fgPct": 38.2,
+      "gp": 14,
+      "min": 23.9,
+      "pts": 6.5,
+      "reb": 2.3,
+      "tpPct": 14.7
      }
     },
     "td": 0,
     "teamRank": {
      "ast": 2,
-     "blk": 9,
+     "blk": 10,
      "min": 8,
      "pts": 9,
      "reb": 13,
-     "stl": 7,
+     "stl": 8,
      "tpm": 7
     },
     "totals": {
-     "ast": 185,
+     "ast": 195,
      "blk": 8,
-     "dreb": 47,
-     "fga": 223,
-     "fgm": 81,
-     "fta": 66,
-     "ftm": 53,
-     "min": 753,
-     "oreb": 13,
-     "pf": 81,
-     "plusMinus": -105,
-     "pts": 242,
-     "reb": 60,
+     "dreb": 50,
+     "fga": 237,
+     "fgm": 88,
+     "fta": 68,
+     "ftm": 55,
+     "min": 787,
+     "oreb": 15,
+     "pf": 84,
+     "plusMinus": -106,
+     "pts": 259,
+     "reb": 65,
      "stl": 30,
-     "tov": 57,
-     "tpa": 100,
-     "tpm": 27
+     "tov": 60,
+     "tpa": 104,
+     "tpm": 28
     },
     "trend": {
-     "ast": -1.4,
-     "pts": -0.6,
-     "reb": 0.5
+     "ast": -0.5,
+     "pts": 0.4,
+     "reb": 1.4
     },
     "zones": {
      "above3": [
-      21,
-      83
+      22,
+      87
      ],
      "corner3": [
       6,
       17
      ],
      "mid": [
-      12,
-      24
+      14,
+      27
      ],
      "paint": [
-      19,
-      50
+      20,
+      53
      ],
      "ra": [
-      23,
-      49
+      26,
+      53
      ]
     }
    }
@@ -9028,32 +9202,32 @@
    "slug": "allen-graves",
    "stats": {
     "adv": {
-     "astTo": 1.69,
+     "astTo": 1.77,
      "gameScore": 5.4,
      "stocks": 1.1,
-     "usg": 13.2
+     "usg": 12.9
     },
     "avg": {
      "ast": 0.7,
      "blk": 0.3,
      "dreb": 2.2,
-     "fga": 5.4,
-     "fgm": 2.2,
+     "fga": 5.3,
+     "fgm": 2.1,
      "fta": 1.3,
      "ftm": 1,
-     "min": 20.7,
+     "min": 20.8,
      "oreb": 2.1,
      "pf": 2.2,
-     "plusMinus": -0.2,
-     "pts": 6.1,
+     "plusMinus": 0.4,
+     "pts": 6,
      "reb": 4.3,
      "stl": 0.8,
      "tov": 0.4,
-     "tpa": 2.7,
+     "tpa": 2.6,
      "tpm": 0.8
     },
     "dd": 1,
-    "gp": 32,
+    "gp": 33,
     "gs": 13,
     "highs": {
      "ast": {
@@ -9087,12 +9261,12 @@
     },
     "last5": {
      "ast": 0.4,
-     "fgPct": 24.1,
+     "fgPct": 25,
      "gp": 5,
-     "min": 26,
-     "pts": 4,
-     "reb": 6,
-     "tpPct": 7.1
+     "min": 25,
+     "pts": 4.2,
+     "reb": 5.2,
+     "tpPct": 13.3
     },
     "log": [
      {
@@ -10022,21 +10196,50 @@
       "tpa": 3,
       "tpm": 0,
       "win": true
+     },
+     {
+      "ast": 1,
+      "blk": 2,
+      "date": "2026-12-31T00:30Z",
+      "dnpReason": null,
+      "dreb": 0,
+      "fga": 2,
+      "fgm": 1,
+      "fta": 2,
+      "ftm": 2,
+      "gameId": "401910221",
+      "gameScore": 6.7,
+      "home": true,
+      "min": 25,
+      "opp": "WSH",
+      "oreb": 2,
+      "pf": 2,
+      "played": true,
+      "plusMinus": 19,
+      "pts": 5,
+      "reb": 2,
+      "score": "113-100",
+      "starter": false,
+      "stl": 0,
+      "tov": 0,
+      "tpa": 2,
+      "tpm": 1,
+      "win": true
      }
     ],
     "pct": {
-     "efg": 47.1,
-     "fg": 39.9,
-     "ft": 75.6,
-     "tp": 29.4,
-     "ts": 50.8
+     "efg": 47.4,
+     "fg": 40,
+     "ft": 76.7,
+     "tp": 29.9,
+     "ts": 51.3
     },
     "per36": {
      "ast": 1.2,
-     "blk": 0.5,
-     "pts": 10.5,
-     "reb": 7.6,
-     "stl": 1.4,
+     "blk": 0.6,
+     "pts": 10.4,
+     "reb": 7.4,
+     "stl": 1.3,
      "tov": 0.7
     },
     "splits": {
@@ -10050,13 +10253,13 @@
       "tpPct": 26.2
      },
      "bench": {
-      "ast": 0.6,
-      "fgPct": 39,
-      "gp": 19,
-      "min": 15.7,
+      "ast": 0.7,
+      "fgPct": 39.3,
+      "gp": 20,
+      "min": 16.2,
       "pts": 4.6,
       "reb": 3.1,
-      "tpPct": 26.2
+      "tpPct": 27.3
      },
      "byMonth": [
       {
@@ -10088,25 +10291,25 @@
       {
        "label": "Dec",
        "line": {
-        "ast": 0.5,
-        "fgPct": 35.3,
-        "gp": 13,
-        "min": 24.5,
-        "pts": 6.3,
-        "reb": 5.6,
-        "tpPct": 23.5
+        "ast": 0.6,
+        "fgPct": 35.6,
+        "gp": 14,
+        "min": 24.6,
+        "pts": 6.2,
+        "reb": 5.4,
+        "tpPct": 25
        },
        "month": "2026-12"
       }
      ],
      "home": {
       "ast": 0.6,
-      "fgPct": 39,
-      "gp": 16,
-      "min": 21.9,
+      "fgPct": 39.3,
+      "gp": 17,
+      "min": 22.1,
       "pts": 5.6,
-      "reb": 4.6,
-      "tpPct": 32.6
+      "reb": 4.4,
+      "tpPct": 33.3
      },
      "losses": {
       "ast": 0.7,
@@ -10128,56 +10331,56 @@
      },
      "wins": {
       "ast": 0.6,
-      "fgPct": 39,
-      "gp": 13,
-      "min": 20.5,
+      "fgPct": 39.3,
+      "gp": 14,
+      "min": 20.8,
       "pts": 5.3,
-      "reb": 4.5,
-      "tpPct": 22.6
+      "reb": 4.4,
+      "tpPct": 24.2
      }
     },
     "td": 0,
     "teamRank": {
      "ast": 14,
-     "blk": 8,
+     "blk": 7,
      "min": 9,
      "pts": 10,
      "reb": 6,
      "stl": 9,
-     "tpm": 9
+     "tpm": 8
     },
     "totals": {
-     "ast": 22,
-     "blk": 9,
+     "ast": 23,
+     "blk": 11,
      "dreb": 71,
-     "fga": 173,
-     "fgm": 69,
-     "fta": 41,
-     "ftm": 31,
-     "min": 662,
-     "oreb": 68,
-     "pf": 69,
-     "plusMinus": -7,
-     "pts": 194,
-     "reb": 139,
+     "fga": 175,
+     "fgm": 70,
+     "fta": 43,
+     "ftm": 33,
+     "min": 687,
+     "oreb": 70,
+     "pf": 71,
+     "plusMinus": 12,
+     "pts": 199,
+     "reb": 141,
      "stl": 25,
      "tov": 13,
-     "tpa": 85,
-     "tpm": 25
+     "tpa": 87,
+     "tpm": 26
     },
     "trend": {
      "ast": -0.3,
-     "pts": -2.1,
-     "reb": 1.7
+     "pts": -1.8,
+     "reb": 0.9
     },
     "zones": {
      "above3": [
-      12,
-      48
+      13,
+      49
      ],
      "corner3": [
       13,
-      37
+      38
      ],
      "mid": [
       2,
@@ -10228,31 +10431,31 @@
    "stats": {
     "adv": {
      "astTo": 0.92,
-     "gameScore": 3.8,
-     "stocks": 0.6,
-     "usg": 15
+     "gameScore": 3.6,
+     "stocks": 0.5,
+     "usg": 14.8
     },
     "avg": {
-     "ast": 0.8,
+     "ast": 0.7,
      "blk": 0.1,
      "dreb": 1.5,
-     "fga": 3.6,
+     "fga": 3.5,
      "fgm": 1.8,
-     "fta": 1,
+     "fta": 0.9,
      "ftm": 0.6,
-     "min": 13.8,
+     "min": 13.7,
      "oreb": 0.7,
-     "pf": 1.4,
-     "plusMinus": -0.4,
-     "pts": 5.1,
-     "reb": 2.2,
+     "pf": 1.3,
+     "plusMinus": -0.6,
+     "pts": 4.9,
+     "reb": 2.1,
      "stl": 0.5,
      "tov": 0.8,
      "tpa": 1.8,
      "tpm": 0.8
     },
     "dd": 0,
-    "gp": 30,
+    "gp": 31,
     "gs": 0,
     "highs": {
      "ast": {
@@ -10285,13 +10488,13 @@
      }
     },
     "last5": {
-     "ast": 0.8,
-     "fgPct": 39.1,
+     "ast": 0.6,
+     "fgPct": 36.8,
      "gp": 5,
-     "min": 17,
-     "pts": 5.2,
-     "reb": 3,
-     "tpPct": 46.2
+     "min": 16,
+     "pts": 4,
+     "reb": 2.2,
+     "tpPct": 41.7
     },
     "log": [
      {
@@ -11221,22 +11424,51 @@
       "tpa": 6,
       "tpm": 2,
       "win": true
+     },
+     {
+      "ast": 0,
+      "blk": 0,
+      "date": "2026-12-31T00:30Z",
+      "dnpReason": null,
+      "dreb": 1,
+      "fga": 1,
+      "fgm": 0,
+      "fta": 0,
+      "ftm": 0,
+      "gameId": "401910221",
+      "gameScore": -0.4,
+      "home": true,
+      "min": 10,
+      "opp": "WSH",
+      "oreb": 0,
+      "pf": 0,
+      "played": true,
+      "plusMinus": -5,
+      "pts": 0,
+      "reb": 1,
+      "score": "113-100",
+      "starter": false,
+      "stl": 0,
+      "tov": 0,
+      "tpa": 1,
+      "tpm": 0,
+      "win": true
      }
     ],
     "pct": {
-     "efg": 62,
-     "fg": 50.9,
+     "efg": 61.5,
+     "fg": 50.5,
      "ft": 62.1,
-     "tp": 44.4,
-     "ts": 62.9
+     "tp": 43.6,
+     "ts": 62.4
     },
     "per36": {
-     "ast": 2,
+     "ast": 1.9,
      "blk": 0.2,
-     "pts": 13.2,
+     "pts": 12.9,
      "reb": 5.6,
      "stl": 1.3,
-     "tov": 2.2
+     "tov": 2.1
     },
     "splits": {
      "away": {
@@ -11249,13 +11481,13 @@
       "tpPct": 48.3
      },
      "bench": {
-      "ast": 0.8,
-      "fgPct": 50.9,
-      "gp": 30,
-      "min": 13.8,
-      "pts": 5.1,
-      "reb": 2.2,
-      "tpPct": 44.4
+      "ast": 0.7,
+      "fgPct": 50.5,
+      "gp": 31,
+      "min": 13.7,
+      "pts": 4.9,
+      "reb": 2.1,
+      "tpPct": 43.6
      },
      "byMonth": [
       {
@@ -11287,25 +11519,25 @@
       {
        "label": "Dec",
        "line": {
-        "ast": 0.9,
-        "fgPct": 44.8,
-        "gp": 12,
-        "min": 17.3,
-        "pts": 6,
-        "reb": 2.8,
-        "tpPct": 38.5
+        "ast": 0.8,
+        "fgPct": 44.1,
+        "gp": 13,
+        "min": 16.7,
+        "pts": 5.5,
+        "reb": 2.7,
+        "tpPct": 37
        },
        "month": "2026-12"
       }
      ],
      "home": {
       "ast": 0.5,
-      "fgPct": 46.9,
-      "gp": 15,
-      "min": 12.5,
-      "pts": 4.3,
+      "fgPct": 46,
+      "gp": 16,
+      "min": 12.4,
+      "pts": 4,
       "reb": 1.9,
-      "tpPct": 40
+      "tpPct": 38.5
      },
      "losses": {
       "ast": 0.9,
@@ -11319,52 +11551,52 @@
      "starter": null,
      "wins": {
       "ast": 0.5,
-      "fgPct": 57.4,
-      "gp": 13,
-      "min": 11.5,
-      "pts": 5.9,
+      "fgPct": 56.3,
+      "gp": 14,
+      "min": 11.4,
+      "pts": 5.5,
       "reb": 1.6,
-      "tpPct": 52
+      "tpPct": 50
      }
     },
     "td": 0,
     "teamRank": {
-     "ast": 12,
+     "ast": 13,
      "blk": 13,
      "min": 12,
      "pts": 11,
      "reb": 11,
-     "stl": 13,
-     "tpm": 8
+     "stl": 14,
+     "tpm": 9
     },
     "totals": {
      "ast": 23,
      "blk": 2,
-     "dreb": 44,
-     "fga": 108,
+     "dreb": 45,
+     "fga": 109,
      "fgm": 55,
      "fta": 29,
      "ftm": 18,
-     "min": 415,
+     "min": 425,
      "oreb": 21,
      "pf": 41,
-     "plusMinus": -13,
+     "plusMinus": -18,
      "pts": 152,
-     "reb": 65,
+     "reb": 66,
      "stl": 15,
      "tov": 25,
-     "tpa": 54,
+     "tpa": 55,
      "tpm": 24
     },
     "trend": {
-     "ast": 0,
-     "pts": 0.1,
-     "reb": 0.8
+     "ast": -0.1,
+     "pts": -0.9,
+     "reb": 0.1
     },
     "zones": {
      "above3": [
       11,
-      28
+      29
      ],
      "corner3": [
       13,
@@ -11403,11 +11635,7 @@
    "first": "Nate",
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432586.png",
    "id": "4432586",
-   "injury": {
-    "date": "2026-12-29T22:06Z",
-    "detail": "Right lower leg inflammation",
-    "status": "Day-To-Day"
-   },
+   "injury": null,
    "jersey": "12",
    "last": "Bittle",
    "links": {
@@ -11423,31 +11651,31 @@
    "stats": {
     "adv": {
      "astTo": 0.67,
-     "gameScore": 3,
-     "stocks": 1.2,
+     "gameScore": 2.7,
+     "stocks": 1.1,
      "usg": 17.7
     },
     "avg": {
      "ast": 0.4,
-     "blk": 0.9,
-     "dreb": 1.2,
+     "blk": 0.8,
+     "dreb": 1.3,
      "fga": 3.3,
-     "fgm": 1.7,
+     "fgm": 1.5,
      "fta": 0,
      "ftm": 0,
-     "min": 9.7,
+     "min": 9.5,
      "oreb": 0.6,
-     "pf": 1.9,
-     "plusMinus": -1,
-     "pts": 4.1,
-     "reb": 1.8,
+     "pf": 1.7,
+     "plusMinus": 0.2,
+     "pts": 3.7,
+     "reb": 1.9,
      "stl": 0.3,
-     "tov": 0.7,
+     "tov": 0.6,
      "tpa": 2.1,
-     "tpm": 0.8
+     "tpm": 0.7
     },
     "dd": 0,
-    "gp": 9,
+    "gp": 10,
     "gs": 0,
     "highs": {
      "ast": {
@@ -11480,13 +11708,13 @@
      }
     },
     "last5": {
-     "ast": 0.4,
-     "fgPct": 61.9,
+     "ast": 0.2,
+     "fgPct": 58.8,
      "gp": 5,
-     "min": 10.6,
-     "pts": 6.4,
-     "reb": 2.4,
-     "tpPct": 50
+     "min": 9.8,
+     "pts": 5.2,
+     "reb": 2.2,
+     "tpPct": 54.5
     },
     "log": [
      {
@@ -11836,22 +12064,51 @@
       "tpa": 0,
       "tpm": 0,
       "win": true
+     },
+     {
+      "ast": 0,
+      "blk": 0,
+      "date": "2026-12-31T00:30Z",
+      "dnpReason": null,
+      "dreb": 2,
+      "fga": 3,
+      "fgm": 0,
+      "fta": 0,
+      "ftm": 0,
+      "gameId": "401910221",
+      "gameScore": -0.8,
+      "home": true,
+      "min": 8,
+      "opp": "WSH",
+      "oreb": 1,
+      "pf": 0,
+      "played": true,
+      "plusMinus": 11,
+      "pts": 0,
+      "reb": 3,
+      "score": "113-100",
+      "starter": false,
+      "stl": 0,
+      "tov": 0,
+      "tpa": 2,
+      "tpm": 0,
+      "win": true
      }
     ],
     "pct": {
-     "efg": 61.7,
-     "fg": 50,
+     "efg": 56.1,
+     "fg": 45.5,
      "ft": null,
-     "tp": 36.8,
-     "ts": 61.7
+     "tp": 33.3,
+     "ts": 56.1
     },
     "per36": {
-     "ast": 1.7,
-     "blk": 3.3,
-     "pts": 15.3,
-     "reb": 6.6,
-     "stl": 1.2,
-     "tov": 2.5
+     "ast": 1.5,
+     "blk": 3,
+     "pts": 14,
+     "reb": 7.2,
+     "stl": 1.1,
+     "tov": 2.3
     },
     "splits": {
      "away": {
@@ -11865,35 +12122,35 @@
      },
      "bench": {
       "ast": 0.4,
-      "fgPct": 50,
-      "gp": 9,
-      "min": 9.7,
-      "pts": 4.1,
-      "reb": 1.8,
-      "tpPct": 36.8
+      "fgPct": 45.5,
+      "gp": 10,
+      "min": 9.5,
+      "pts": 3.7,
+      "reb": 1.9,
+      "tpPct": 33.3
      },
      "byMonth": [
       {
        "label": "Dec",
        "line": {
         "ast": 0.4,
-        "fgPct": 50,
-        "gp": 9,
-        "min": 9.7,
-        "pts": 4.1,
-        "reb": 1.8,
-        "tpPct": 36.8
+        "fgPct": 45.5,
+        "gp": 10,
+        "min": 9.5,
+        "pts": 3.7,
+        "reb": 1.9,
+        "tpPct": 33.3
        },
        "month": "2026-12"
       }
      ],
      "home": {
-      "ast": 0.7,
-      "fgPct": 33.3,
-      "gp": 3,
+      "ast": 0.5,
+      "fgPct": 25,
+      "gp": 4,
       "min": 8,
-      "pts": 2,
-      "reb": 2.7,
+      "pts": 1.5,
+      "reb": 2.8,
       "tpPct": 0
      },
      "losses": {
@@ -11907,12 +12164,12 @@
      },
      "starter": null,
      "wins": {
-      "ast": 0.5,
-      "fgPct": 42.9,
-      "gp": 2,
-      "min": 8.5,
-      "pts": 3,
-      "reb": 2.5,
+      "ast": 0.3,
+      "fgPct": 30,
+      "gp": 3,
+      "min": 8.3,
+      "pts": 2,
+      "reb": 2.7,
       "tpPct": 0
      }
     },
@@ -11923,37 +12180,37 @@
      "min": 13,
      "pts": 12,
      "reb": 14,
-     "stl": 15,
+     "stl": 16,
      "tpm": 10
     },
     "totals": {
      "ast": 4,
      "blk": 8,
-     "dreb": 11,
-     "fga": 30,
+     "dreb": 13,
+     "fga": 33,
      "fgm": 15,
      "fta": 0,
      "ftm": 0,
-     "min": 87,
-     "oreb": 5,
+     "min": 95,
+     "oreb": 6,
      "pf": 17,
-     "plusMinus": -9,
+     "plusMinus": 2,
      "pts": 37,
-     "reb": 16,
+     "reb": 19,
      "stl": 3,
      "tov": 6,
-     "tpa": 19,
+     "tpa": 21,
      "tpm": 7
     },
     "trend": {
-     "ast": 0,
-     "pts": 2.3,
-     "reb": 0.6
+     "ast": -0.2,
+     "pts": 1.5,
+     "reb": 0.3
     },
     "zones": {
      "above3": [
       6,
-      13
+      15
      ],
      "corner3": [
       1,
@@ -11969,7 +12226,7 @@
      ],
      "ra": [
       7,
-      9
+      10
      ]
     }
    }
@@ -13035,6 +13292,35 @@
       "tpa": 0,
       "tpm": 0,
       "win": false
+     },
+     {
+      "ast": 0,
+      "blk": 0,
+      "date": "2026-12-31T00:30Z",
+      "dnpReason": null,
+      "dreb": 0,
+      "fga": 0,
+      "fgm": 0,
+      "fta": 0,
+      "ftm": 0,
+      "gameId": "401910221",
+      "gameScore": 0,
+      "home": true,
+      "min": 0,
+      "opp": "WSH",
+      "oreb": 0,
+      "pf": 0,
+      "played": false,
+      "plusMinus": 0,
+      "pts": 0,
+      "reb": 0,
+      "score": "113-100",
+      "starter": false,
+      "stl": 0,
+      "tov": 0,
+      "tpa": 0,
+      "tpm": 0,
+      "win": true
      }
     ],
     "pct": {
@@ -13720,6 +14006,35 @@
       "tpa": 0,
       "tpm": 0,
       "win": true
+     },
+     {
+      "ast": 0,
+      "blk": 0,
+      "date": "2026-12-31T00:30Z",
+      "dnpReason": "COACH'S DECISION",
+      "dreb": 0,
+      "fga": 0,
+      "fgm": 0,
+      "fta": 0,
+      "ftm": 0,
+      "gameId": "401910221",
+      "gameScore": 0,
+      "home": true,
+      "min": 0,
+      "opp": "WSH",
+      "oreb": 0,
+      "pf": 0,
+      "played": false,
+      "plusMinus": 0,
+      "pts": 0,
+      "reb": 0,
+      "score": "113-100",
+      "starter": false,
+      "stl": 0,
+      "tov": 0,
+      "tpa": 0,
+      "tpm": 0,
+      "win": true
      }
     ],
     "pct": {
@@ -13815,7 +14130,7 @@
     },
     "td": 0,
     "teamRank": {
-     "ast": 11,
+     "ast": 12,
      "blk": 12,
      "min": 15,
      "pts": 15,
@@ -13904,32 +14219,32 @@
    "slug": "jaden-bradley",
    "stats": {
     "adv": {
-     "astTo": 1.29,
-     "gameScore": 1.2,
-     "stocks": 0.3,
-     "usg": 15.3
+     "astTo": 1.57,
+     "gameScore": 1.5,
+     "stocks": 0.4,
+     "usg": 14.2
     },
     "avg": {
      "ast": 0.8,
      "blk": 0,
-     "dreb": 0.4,
-     "fga": 0.8,
-     "fgm": 0.3,
-     "fta": 1.3,
-     "ftm": 1,
-     "min": 5.1,
+     "dreb": 0.6,
+     "fga": 0.9,
+     "fgm": 0.4,
+     "fta": 1.2,
+     "ftm": 0.9,
+     "min": 5.8,
      "oreb": 0.1,
-     "pf": 0.7,
-     "plusMinus": 1.3,
-     "pts": 1.5,
-     "reb": 0.5,
-     "stl": 0.3,
-     "tov": 0.6,
+     "pf": 0.6,
+     "plusMinus": 2.2,
+     "pts": 1.7,
+     "reb": 0.7,
+     "stl": 0.4,
+     "tov": 0.5,
      "tpa": 0,
      "tpm": 0
     },
     "dd": 0,
-    "gp": 12,
+    "gp": 13,
     "gs": 0,
     "highs": {
      "ast": {
@@ -13938,16 +14253,16 @@
      },
      "blk": null,
      "min": {
-      "gameId": "401910088",
-      "value": 13
+      "gameId": "401910221",
+      "value": 14
      },
      "pts": {
       "gameId": "401909864",
       "value": 6
      },
      "reb": {
-      "gameId": "401910088",
-      "value": 1
+      "gameId": "401910221",
+      "value": 3
      },
      "stl": {
       "gameId": "401909885",
@@ -13956,12 +14271,12 @@
      "tpm": null
     },
     "last5": {
-     "ast": 0.8,
-     "fgPct": 0,
+     "ast": 0.6,
+     "fgPct": 40,
      "gp": 5,
-     "min": 5.8,
-     "pts": 0.8,
-     "reb": 0.4,
+     "min": 6.8,
+     "pts": 1.6,
+     "reb": 0.8,
      "tpPct": null
     },
     "log": [
@@ -14631,22 +14946,51 @@
       "tpa": 0,
       "tpm": 0,
       "win": true
+     },
+     {
+      "ast": 2,
+      "blk": 0,
+      "date": "2026-12-31T00:30Z",
+      "dnpReason": null,
+      "dreb": 3,
+      "fga": 3,
+      "fgm": 2,
+      "fta": 0,
+      "ftm": 0,
+      "gameId": "401910221",
+      "gameScore": 6,
+      "home": true,
+      "min": 14,
+      "opp": "WSH",
+      "oreb": 0,
+      "pf": 0,
+      "played": true,
+      "plusMinus": 14,
+      "pts": 4,
+      "reb": 3,
+      "score": "113-100",
+      "starter": false,
+      "stl": 1,
+      "tov": 0,
+      "tpa": 0,
+      "tpm": 0,
+      "win": true
      }
     ],
     "pct": {
-     "efg": 33.3,
-     "fg": 33.3,
+     "efg": 41.7,
+     "fg": 41.7,
      "ft": 80,
      "tp": null,
-     "ts": 57.7
+     "ts": 59.1
     },
     "per36": {
      "ast": 5.3,
      "blk": 0,
      "pts": 10.6,
-     "reb": 3.5,
+     "reb": 4.3,
      "stl": 2.4,
-     "tov": 4.1
+     "tov": 3.4
     },
     "splits": {
      "away": {
@@ -14660,11 +15004,11 @@
      },
      "bench": {
       "ast": 0.8,
-      "fgPct": 33.3,
-      "gp": 12,
-      "min": 5.1,
-      "pts": 1.5,
-      "reb": 0.5,
+      "fgPct": 41.7,
+      "gp": 13,
+      "min": 5.8,
+      "pts": 1.7,
+      "reb": 0.7,
       "tpPct": null
      },
      "byMonth": [
@@ -14697,24 +15041,24 @@
       {
        "label": "Dec",
        "line": {
-        "ast": 0.3,
-        "fgPct": 0,
-        "gp": 3,
-        "min": 6,
-        "pts": 1,
-        "reb": 0.3,
+        "ast": 0.8,
+        "fgPct": 40,
+        "gp": 4,
+        "min": 8,
+        "pts": 1.8,
+        "reb": 1,
         "tpPct": null
        },
        "month": "2026-12"
       }
      ],
      "home": {
-      "ast": 1,
-      "fgPct": 0,
-      "gp": 4,
-      "min": 5.5,
-      "pts": 0,
-      "reb": 0.5,
+      "ast": 1.2,
+      "fgPct": 40,
+      "gp": 5,
+      "min": 7.2,
+      "pts": 0.8,
+      "reb": 1,
       "tpPct": null
      },
      "losses": {
@@ -14728,18 +15072,18 @@
      },
      "starter": null,
      "wins": {
-      "ast": 0.4,
-      "fgPct": 25,
-      "gp": 5,
-      "min": 4.4,
-      "pts": 0.6,
-      "reb": 0.2,
+      "ast": 0.7,
+      "fgPct": 42.9,
+      "gp": 6,
+      "min": 6,
+      "pts": 1.2,
+      "reb": 0.7,
       "tpPct": null
      }
     },
     "td": 0,
     "teamRank": {
-     "ast": 13,
+     "ast": 11,
      "blk": 16,
      "min": 17,
      "pts": 16,
@@ -14748,28 +15092,28 @@
      "tpm": 13
     },
     "totals": {
-     "ast": 9,
+     "ast": 11,
      "blk": 0,
-     "dreb": 5,
-     "fga": 9,
-     "fgm": 3,
+     "dreb": 8,
+     "fga": 12,
+     "fgm": 5,
      "fta": 15,
      "ftm": 12,
-     "min": 61,
+     "min": 75,
      "oreb": 1,
      "pf": 8,
-     "plusMinus": 15,
-     "pts": 18,
-     "reb": 6,
-     "stl": 4,
+     "plusMinus": 29,
+     "pts": 22,
+     "reb": 9,
+     "stl": 5,
      "tov": 7,
      "tpa": 0,
      "tpm": 0
     },
     "trend": {
-     "ast": 0,
-     "pts": -0.7,
-     "reb": -0.1
+     "ast": -0.2,
+     "pts": -0.1,
+     "reb": 0.1
     },
     "zones": {
      "above3": [
@@ -14781,16 +15125,16 @@
       0
      ],
      "mid": [
-      1,
-      1
+      2,
+      3
      ],
      "paint": [
       0,
       4
      ],
      "ra": [
-      2,
-      4
+      3,
+      5
      ]
     }
    }
@@ -15819,6 +16163,35 @@
       "tpa": 0,
       "tpm": 0,
       "win": true
+     },
+     {
+      "ast": 0,
+      "blk": 0,
+      "date": "2026-12-31T00:30Z",
+      "dnpReason": "COACH'S DECISION",
+      "dreb": 0,
+      "fga": 0,
+      "fgm": 0,
+      "fta": 0,
+      "ftm": 0,
+      "gameId": "401910221",
+      "gameScore": 0,
+      "home": true,
+      "min": 0,
+      "opp": "WSH",
+      "oreb": 0,
+      "pf": 0,
+      "played": false,
+      "plusMinus": 0,
+      "pts": 0,
+      "reb": 0,
+      "score": "113-100",
+      "starter": false,
+      "stl": 0,
+      "tov": 0,
+      "tpa": 0,
+      "tpm": 0,
+      "win": true
      }
     ],
     "pct": {
@@ -16030,5 +16403,5 @@
   }
  ],
  "schema": 1,
- "teamGames": 32
+ "teamGames": 33
 }

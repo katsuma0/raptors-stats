@@ -1,13 +1,13 @@
 {
  "articles": [
   {
-   "description": "Washington Wizards (12-21, 14th in the Eastern Conference) vs. Toronto Raptors (13-19, 12th in the Eastern Conference)",
-   "headline": "Toronto takes home win streak into matchup with Washington",
-   "id": "50907430",
+   "description": "RJ Barrett scored a season-high 35 points, Jamal Shead had 17 points and 10 assists and the Toronto Raptors beat the short-handed Washington Wizards 113-100 on Wednesday night.",
+   "headline": "RJ Barrett scores season-high 35 points as Raptors beat short-handed Wizards 113-100",
+   "id": "50926154",
    "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910221.png?templateId=espn.all.awayhome.16x9.1",
-   "published": "2026-12-29T07:04:33Z",
-   "type": "Preview",
-   "url": "https://www.espn.com/nba/preview?gameId=401910221"
+   "published": "2026-12-31T03:18:32Z",
+   "type": "Recap",
+   "url": "https://www.espn.com/nba/recap?gameId=401910221"
   },
   {
    "description": "RJ Barrett scored 27 points, Immanuel Quickley had 15 of his 23 in a decisive third quarter and the Toronto Raptors beat New Orleans 108-95 on Monday night, handing the slumping Pelicans their eighth straight loss and 11th in 12 games.",
@@ -109,6 +109,6 @@
    "url": "https://www.espn.com/nba/recap?gameId=401910104"
   }
  ],
- "generatedAt": "2026-12-29T08:18:21Z",
+ "generatedAt": "2026-12-31T03:55:46Z",
  "schema": 1
 }
