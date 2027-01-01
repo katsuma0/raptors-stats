@@ -2713,7 +2713,8 @@
   },
   {
    "broadcasts": [
-    "NBA League Pass"
+    "NBA League Pass",
+    "ABC24"
    ],
    "countsForStats": true,
    "date": "2026-12-24T01:00Z",
@@ -5420,6 +5421,6 @@
    }
   }
  ],
- "generatedAt": "2026-12-31T12:16:25Z",
+ "generatedAt": "2027-01-01T08:52:02Z",
  "schema": 1
 }

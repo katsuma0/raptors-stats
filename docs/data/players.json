@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T20:07:59Z",
+ "generatedAt": "2027-01-01T08:52:02Z",
  "players": [
   {
    "bio": {
@@ -4423,7 +4423,11 @@
    "first": "Jakob",
    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3134908.png",
    "id": "3134908",
-   "injury": null,
+   "injury": {
+    "date": "2026-12-31T21:19Z",
+    "detail": "Right ribs bruise",
+    "status": "Day-To-Day"
+   },
    "jersey": "19",
    "last": "Poeltl",
    "links": {

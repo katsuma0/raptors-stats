@@ -1,6 +1,15 @@
 {
  "articles": [
   {
+   "description": "Los Angeles Clippers (6-27, 14th in the Western Conference) vs. Toronto Raptors (14-19, 11th in the Eastern Conference)",
+   "headline": "Toronto takes home win streak into matchup with Los Angeles",
+   "id": "50936029",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910237.png?templateId=espn.all.awayhome.16x9.1",
+   "published": "2027-01-01T07:04:36Z",
+   "type": "Preview",
+   "url": "https://www.espn.com/nba/preview?gameId=401910237"
+  },
+  {
    "description": "RJ Barrett scored a season-high 35 points, Jamal Shead had 17 points and 10 assists and the Toronto Raptors beat the short-handed Washington Wizards 113-100 on Wednesday night.",
    "headline": "RJ Barrett scores season-high 35 points as Raptors beat short-handed Wizards 113-100",
    "id": "50926154",
@@ -98,17 +107,8 @@
    "published": "2026-12-17T03:07:32Z",
    "type": "Recap",
    "url": "https://www.espn.com/nba/recap?gameId=401910123"
-  },
-  {
-   "description": "Brandon Miller overcame a scoreless first quarter to finish with 23 points, Coby White added 21 and the Charlotte Hornets opened a five-game homestand with a 110-99 win over the Toronto Raptors on Monday night.",
-   "headline": "Brandon Miller scores 23 as Hornets beat Raptors 110-99 for 1st win streak since October",
-   "id": "50785460",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910104.png?templateId=espn.all.awayhome.16x9.1",
-   "published": "2026-12-15T03:00:33Z",
-   "type": "Recap",
-   "url": "https://www.espn.com/nba/recap?gameId=401910104"
   }
  ],
- "generatedAt": "2026-12-31T03:55:46Z",
+ "generatedAt": "2027-01-01T08:52:02Z",
  "schema": 1
 }
