@@ -305,9 +305,9 @@
    "settled": true
   }
  },
- "lastFullRefreshAt": "2027-01-01T08:52:02Z",
- "lastHeartbeatAt": "2027-01-01T08:52:02Z",
- "lastSuccessAt": "2027-01-01T08:52:02Z",
+ "lastFullRefreshAt": "2027-01-01T17:00:05Z",
+ "lastHeartbeatAt": "2027-01-01T17:00:05Z",
+ "lastSuccessAt": "2027-01-01T17:00:05Z",
  "schema": 1,
  "seasonYear": 2027
 }
