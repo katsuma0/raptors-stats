@@ -1,7 +1,84 @@
 {
- "generatedAt": "2026-12-31T12:16:25Z",
+ "generatedAt": "2027-01-02T10:16:22Z",
  "schema": 1,
  "videos": [
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401910237",
+   "id": "heBD5BdcdG8",
+   "kind": "postgame",
+   "provider": "youtube",
+   "publishedAt": "2027-01-02T04:28:04Z",
+   "thumb": "https://i.ytimg.com/vi/heBD5BdcdG8/hqdefault.jpg",
+   "title": "Toronto Raptors Full Media Availability | Post Game vs Clippers | January 1, 2027",
+   "url": "https://www.youtube.com/watch?v=heBD5BdcdG8"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401910237",
+   "id": "Yn7Vn2vCqqE",
+   "kind": "postgame",
+   "provider": "youtube",
+   "publishedAt": "2027-01-02T04:12:40Z",
+   "thumb": "https://i.ytimg.com/vi/Yn7Vn2vCqqE/hqdefault.jpg",
+   "title": "Collin Murray-Boyles | Post Game vs Clippers | January 01, 2027",
+   "url": "https://www.youtube.com/watch?v=Yn7Vn2vCqqE"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": null,
+   "id": "7lf7PJPDwZI",
+   "kind": "other",
+   "provider": "youtube",
+   "publishedAt": "2027-01-02T04:06:15Z",
+   "thumb": "https://i.ytimg.com/vi/7lf7PJPDwZI/hqdefault.jpg",
+   "title": "Ja'Kobi Walter | Post Game vs Wizards | January 1, 2027",
+   "url": "https://www.youtube.com/watch?v=7lf7PJPDwZI"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401910237",
+   "id": "dGooIC1vh-4",
+   "kind": "postgame",
+   "provider": "youtube",
+   "publishedAt": "2027-01-02T04:01:45Z",
+   "thumb": "https://i.ytimg.com/vi/dGooIC1vh-4/hqdefault.jpg",
+   "title": "Darko Rajakovic | Post Game vs Clippers | January 1, 2027",
+   "url": "https://www.youtube.com/watch?v=dGooIC1vh-4"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": "401910237",
+   "id": "doQK78tsXkY",
+   "kind": "game",
+   "provider": "youtube",
+   "publishedAt": "2027-01-02T03:37:09Z",
+   "thumb": "https://i.ytimg.com/vi/doQK78tsXkY/hqdefault.jpg",
+   "title": "Raptors vs. Clippers | Game Highlights | January 1, 2027",
+   "url": "https://www.youtube.com/watch?v=doQK78tsXkY"
+  },
+  {
+   "channel": "NBA",
+   "gameId": "401910237",
+   "id": "UqLUqdkWj9c",
+   "kind": "game",
+   "provider": "youtube",
+   "publishedAt": "2027-01-02T03:17:07Z",
+   "thumb": "https://i.ytimg.com/vi/UqLUqdkWj9c/hqdefault.jpg",
+   "title": "CLIPPERS at RAPTORS | FULL GAME HIGHLIGHTS | January 1, 2027",
+   "url": "https://www.youtube.com/watch?v=UqLUqdkWj9c"
+  },
+  {
+   "channel": "Toronto Raptors",
+   "gameId": null,
+   "id": "NCCSd7r2vE4",
+   "kind": "other",
+   "provider": "youtube",
+   "publishedAt": "2027-01-02T02:58:54Z",
+   "thumb": "https://i.ytimg.com/vi/NCCSd7r2vE4/hqdefault.jpg",
+   "title": "Kyle Lowry and the 2019 Championship | Open Gym Revisited presented by Bell",
+   "url": "https://www.youtube.com/watch?v=NCCSd7r2vE4"
+  },
   {
    "channel": "Toronto Raptors",
    "gameId": "401910221",

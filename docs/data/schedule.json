@@ -3247,13 +3247,85 @@
    ],
    "countsForStats": true,
    "date": "2027-01-02T00:30Z",
-   "hasDetail": false,
-   "highlights": [],
+   "hasDetail": true,
+   "highlights": [
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910237",
+     "id": "doQK78tsXkY",
+     "kind": "game",
+     "provider": "youtube",
+     "publishedAt": "2027-01-02T03:37:09Z",
+     "thumb": "https://i.ytimg.com/vi/doQK78tsXkY/hqdefault.jpg",
+     "title": "Raptors vs. Clippers | Game Highlights | January 1, 2027",
+     "url": "https://www.youtube.com/watch?v=doQK78tsXkY"
+    },
+    {
+     "channel": "NBA",
+     "gameId": "401910237",
+     "id": "UqLUqdkWj9c",
+     "kind": "game",
+     "provider": "youtube",
+     "publishedAt": "2027-01-02T03:17:07Z",
+     "thumb": "https://i.ytimg.com/vi/UqLUqdkWj9c/hqdefault.jpg",
+     "title": "CLIPPERS at RAPTORS | FULL GAME HIGHLIGHTS | January 1, 2027",
+     "url": "https://www.youtube.com/watch?v=UqLUqdkWj9c"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910237",
+     "id": "dGooIC1vh-4",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2027-01-02T04:01:45Z",
+     "thumb": "https://i.ytimg.com/vi/dGooIC1vh-4/hqdefault.jpg",
+     "title": "Darko Rajakovic | Post Game vs Clippers | January 1, 2027",
+     "url": "https://www.youtube.com/watch?v=dGooIC1vh-4"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910237",
+     "id": "Yn7Vn2vCqqE",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2027-01-02T04:12:40Z",
+     "thumb": "https://i.ytimg.com/vi/Yn7Vn2vCqqE/hqdefault.jpg",
+     "title": "Collin Murray-Boyles | Post Game vs Clippers | January 01, 2027",
+     "url": "https://www.youtube.com/watch?v=Yn7Vn2vCqqE"
+    },
+    {
+     "channel": "Toronto Raptors",
+     "gameId": "401910237",
+     "id": "heBD5BdcdG8",
+     "kind": "postgame",
+     "provider": "youtube",
+     "publishedAt": "2027-01-02T04:28:04Z",
+     "thumb": "https://i.ytimg.com/vi/heBD5BdcdG8/hqdefault.jpg",
+     "title": "Toronto Raptors Full Media Availability | Post Game vs Clippers | January 1, 2027",
+     "url": "https://www.youtube.com/watch?v=heBD5BdcdG8"
+    }
+   ],
    "home": true,
    "id": "401910237",
-   "leaders": null,
+   "leaders": {
+    "ast": {
+     "id": "4395724",
+     "name": "Immanuel Quickley",
+     "value": 8
+    },
+    "pts": {
+     "id": "5093267",
+     "name": "Collin Murray-Boyles",
+     "value": 28
+    },
+    "reb": {
+     "id": "5149115",
+     "name": "Allen Graves",
+     "value": 14
+    }
+   },
    "links": {
-    "espn": "https://www.espn.com/nba/game/_/gameId/401910237",
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910237/clippers-raptors",
     "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Clippers%20game%20highlights%20January%201%2C%202027"
    },
    "neutral": false,
@@ -3268,16 +3340,22 @@
     "name": "LA Clippers",
     "short": "Clippers"
    },
-   "recordAfter": null,
-   "result": null,
+   "recordAfter": "15-19",
+   "result": {
+    "margin": 35,
+    "opp": 95,
+    "ot": 0,
+    "tor": 130,
+    "win": true
+   },
    "seasonType": 2,
    "seasonTypeName": "Regular Season",
-   "settled": false,
+   "settled": true,
    "status": {
-    "completed": false,
-    "detail": "Fri, January 1st at 7:30 PM EST",
+    "completed": true,
+    "detail": "Final",
     "postponed": false,
-    "state": "pre"
+    "state": "post"
    },
    "timeTBD": false,
    "venue": {
@@ -5421,6 +5499,6 @@
    }
   }
  ],
- "generatedAt": "2027-01-02T02:57:37Z",
+ "generatedAt": "2027-01-02T10:16:22Z",
  "schema": 1
 }

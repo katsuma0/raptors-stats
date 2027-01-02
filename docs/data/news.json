@@ -1,13 +1,13 @@
 {
  "articles": [
   {
-   "description": "Los Angeles Clippers (6-27, 14th in the Western Conference) vs. Toronto Raptors (14-19, 11th in the Eastern Conference)",
-   "headline": "Toronto takes home win streak into matchup with Los Angeles",
-   "id": "50936029",
+   "description": "Collin Murray-Boyles set career-highs with 28 points and nine steals, RJ Barrett scored 25 points and the Toronto Raptors won three consecutive games for the first time this season by routing the slumping Los Angeles Clippers 130-95 on Friday night.",
+   "headline": "Murray-Boyles scores career-high 28, Raptors beat Clippers 130-95 for first 3-game winning streak",
+   "id": "50942589",
    "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910237.png?templateId=espn.all.awayhome.16x9.1",
-   "published": "2027-01-01T07:04:36Z",
-   "type": "Preview",
-   "url": "https://www.espn.com/nba/preview?gameId=401910237"
+   "published": "2027-01-02T03:47:32Z",
+   "type": "Recap",
+   "url": "https://www.espn.com/nba/recap?gameId=401910237"
   },
   {
    "description": "RJ Barrett scored a season-high 35 points, Jamal Shead had 17 points and 10 assists and the Toronto Raptors beat the short-handed Washington Wizards 113-100 on Wednesday night.",
@@ -109,6 +109,6 @@
    "url": "https://www.espn.com/nba/recap?gameId=401910123"
   }
  ],
- "generatedAt": "2027-01-01T08:52:02Z",
+ "generatedAt": "2027-01-02T10:16:22Z",
  "schema": 1
 }
