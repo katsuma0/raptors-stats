@@ -3253,7 +3253,7 @@
    "id": "401910237",
    "leaders": null,
    "links": {
-    "espn": "https://www.espn.com/nba/game/_/gameId/401910237/clippers-raptors",
+    "espn": "https://www.espn.com/nba/game/_/gameId/401910237",
     "youtubeSearch": "https://www.youtube.com/results?search_query=Raptors%20vs%20Clippers%20game%20highlights%20January%201%2C%202027"
    },
    "neutral": false,
@@ -5421,6 +5421,6 @@
    }
   }
  ],
- "generatedAt": "2027-01-01T08:52:02Z",
+ "generatedAt": "2027-01-02T02:57:37Z",
  "schema": 1
 }
